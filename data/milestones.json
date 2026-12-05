@@ -1,0 +1,75 @@
+{
+  "hub": {
+    "title": "Reach the Hub",
+    "body": "Use the starting oak to craft planks. Bridge to Jerry’s island, make a wooden pickaxe and take the portal to the Hub.",
+    "source": "island",
+    "requires": {},
+    "upgrade": null
+  },
+  "gold": {
+    "title": "Enter the Gold Mine",
+    "body": "Start in the Hub Coal Mine. Mine coal until Mining I, then take the launch pad to the Gold Mine.",
+    "source": "gold",
+    "requires": {
+      "Mining": 1
+    },
+    "upgrade": null
+  },
+  "pick": {
+    "title": "Recover the iron pickaxe",
+    "body": "Speak to the Lazy Miner in the Gold Mine. Descend to −18, 24, −305 and interact with the lost pickaxe. You get to keep it.",
+    "source": "miner",
+    "requires": {},
+    "upgrade": "Iron Pickaxe"
+  },
+  "caverns": {
+    "title": "Reach the Deep Caverns",
+    "body": "Mine coal, iron or gold in the Gold Mine. At Mining V, use the launch pad to enter the Deep Caverns.",
+    "source": "caverns",
+    "requires": {
+      "Mining": 5
+    },
+    "upgrade": null
+  },
+  "sword": {
+    "title": "Buy an Undead Sword",
+    "body": "Set aside 100 coins and buy the Undead Sword from the Weaponsmith. Skip this purchase if your current weapon already handles Graveyard Zombies comfortably.",
+    "source": "sword",
+    "requires": {
+      "coins": 100
+    },
+    "upgrade": "Undead Sword"
+  },
+  "grave": {
+    "title": "Fight Graveyard Zombies",
+    "body": "Head past the Hub’s Combat Settlement to the Graveyard. Fight one zombie at a time until you reach Combat I.",
+    "source": "grave",
+    "requires": {},
+    "upgrade": null
+  },
+  "den": {
+    "title": "Enter the Spider’s Den",
+    "body": "Use the portal in the Graveyard after reaching Combat I. Test a single spider before taking on a group.",
+    "source": "den",
+    "requires": {
+      "Combat": 1
+    },
+    "upgrade": null
+  },
+  "market": {
+    "title": "Compare a Bazaar purchase",
+    "body": "At SkyBlock Level 7, visit Bazaar Alley. Compare the price of a material for your next craft with the time it takes you to gather it.",
+    "source": "bazaar",
+    "requires": {
+      "SkyBlock": 7
+    },
+    "upgrade": null
+  },
+  "self": {
+    "title": "Plan a self-sourced upgrade",
+    "body": "Pick the iron pickaxe as your first tool target. Use its quest route. For combat, save coins for the Weaponsmith. Ironman restricts ordinary Bazaar purchases and trading outside your co-op.",
+    "source": "ironman",
+    "requires": {},
+    "upgrade": null
+  }
+}

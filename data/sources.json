@@ -1,0 +1,82 @@
+{
+  "island": {
+    "title": "Private Island",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Private_Island",
+    "revision": null,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Starting islands, Jerry and the Hub portal"
+  },
+  "skills": {
+    "title": "Skills",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Skills",
+    "revision": 890768,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Skill roster and training activities"
+  },
+  "ironman": {
+    "title": "Ironman",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Ironman",
+    "revision": 868102,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Co-op trading and market restrictions"
+  },
+  "bazaar": {
+    "title": "Bazaar",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Bazaar",
+    "revision": 871925,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Commodity trading and SkyBlock Level 7"
+  },
+  "gold": {
+    "title": "Gold Mine",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Gold_Mine",
+    "revision": 860092,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Mining I entry gate and ores"
+  },
+  "caverns": {
+    "title": "Deep Caverns",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Deep_Caverns",
+    "revision": 832411,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Mining V entry gate"
+  },
+  "miner": {
+    "title": "Lazy Miner",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Lazy_Miner",
+    "revision": 882196,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Quest order, pickaxe coordinates and ownership"
+  },
+  "grave": {
+    "title": "Graveyard",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Graveyard",
+    "revision": 843103,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Starter zombies and portal location"
+  },
+  "sword": {
+    "title": "Undead Sword",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Undead_Sword",
+    "revision": 884341,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Weaponsmith price"
+  },
+  "den": {
+    "title": "Spider's Den",
+    "url": "https://hypixelskyblock.minecraft.wiki/w/Spider's_Den",
+    "revision": 866765,
+    "checked": "2026-12-05",
+    "publisher": "Hypixel SkyBlock Wiki (community)",
+    "scope": "Combat I entry gate"
+  }
+}
