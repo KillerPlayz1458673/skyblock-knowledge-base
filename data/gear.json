@@ -1,0 +1,532 @@
+{
+  "Farming": {
+    "summary": "Build around one crop first. Tool experience follows the crop, while the armor line serves multiple crops.",
+    "normal": "Compare a ready-made armor piece with the cost of upgrading your existing piece. Invest in the tool for the crop you actually farm.",
+    "ironman": "Spend your first specialist-tool Copper on one crop. Keep each armor piece and reserve its rare crop drops for the next recipe.",
+    "stages": [
+      {
+        "title": "Choose a crop tool",
+        "gate": "SkyMart",
+        "body": "Start with a Basic Gardening Hoe or Axe. For wheat, work toward Euclid’s Wheat Sickle for 250 Copper. Melon Dicer and Turing Sugar Cane Cutter serve different crops. Harvest the matching mature crop to level its tool.",
+        "refs": [
+          "Farming Tools"
+        ]
+      },
+      {
+        "title": "Build the early farming sets",
+        "gate": "Farmhand at III · Sprout at XV · Tater at XX",
+        "body": "Start with Farmhand Armor from Wheat III. Upgrade through Haymaker to Sprout (Carrot VIII recipe), then Tater (Potato IX). Keep the Tater pieces for Cropie Armor at Farming 30.",
+        "refs": [
+          "Farmhand Armor",
+          "Haymaker Armor",
+          "Sprout Armor",
+          "Tater Armor",
+          "Cropie Armor"
+        ]
+      },
+      {
+        "title": "Upgrade through Squash and Fermento",
+        "gate": "Farming 35 → 40",
+        "body": "Move from Cropie to Squash at 35 and Fermento at 40. Check each piece’s ingredients before selling surplus crop materials.",
+        "refs": [
+          "Squash Armor",
+          "Fermento Armor"
+        ]
+      },
+      {
+        "title": "Finish the flower upgrade",
+        "gate": "Farming 50",
+        "body": "Upgrade Fermento into Helianthus with Condensed Helianthus and the listed compacted crops. On a frequently used level-40 tool, Overclocker 3000s can open the final ten levels.",
+        "refs": [
+          "Helianthus Armor",
+          "Farming Tools"
+        ]
+      }
+    ]
+  },
+  "Mining": {
+    "summary": "Use breaking power to decide whether a tool opens new blocks. Invest in the drill line once you expect to keep mining.",
+    "normal": "Compare a used drill with its forge inputs. Verify Heart of the Mountain before paying for the next model.",
+    "ironman": "Start with the free quest pick. Keep the previous drill for the Forge and gather the next recipe while the current forge job runs.",
+    "stages": [
+      {
+        "title": "Recover the quest pickaxe",
+        "gate": "Gold Mine · Mining I",
+        "body": "Speak to the Lazy Miner, then recover the iron pickaxe at −18, 24, −305. Use it to get through the early ore islands.",
+        "refs": [
+          "Gold Mine",
+          "Lazy Miner"
+        ]
+      },
+      {
+        "title": "Build a reusable Dwarven tool",
+        "gate": "Heart of the Mountain III",
+        "body": "Use a Mithril Pickaxe at HotM II. At III, trade Bubu a Rusty Titanium Pickaxe, four Enchanted Titanium and a Bejeweled Handle for the Titanium Pickaxe (breaking power 6). At IV, Pickonimbus is an optional 2,000-use bridge.",
+        "refs": [
+          "Mithril Pickaxe",
+          "Titanium Pickaxe",
+          "Pickonimbus 2000"
+        ]
+      },
+      {
+        "title": "Forge the titanium drill line",
+        "gate": "DR-X355 at HotM V · DR-X655 at VI",
+        "body": "Start with the DR-X355, then upgrade through DR-X455 and DR-X555 to DR-X655. Pair the tool with mining armor as your budget allows. Armor of Divan is a separate investment.",
+        "refs": [
+          "Titanium Drill DR-X355",
+          "Titanium Drill DR-X455",
+          "Titanium Drill DR-X555",
+          "Titanium Drill DR-X655",
+          "Armor of Divan"
+        ]
+      },
+      {
+        "title": "Decide whether to spend the alloy",
+        "gate": "Heart of the Mountain VII",
+        "body": "Divan’s Drill upgrades the DR-X655 with Divan’s Alloy and 50 million coins. Keep using the 655 while you work toward the alloy.",
+        "refs": [
+          "Divan's Drill"
+        ]
+      }
+    ]
+  },
+  "Combat": {
+    "summary": "Choose a weapon by encounter. The End supplies a self-contained melee kit, while later bows and dungeon weapons have independent unlocks.",
+    "normal": "Check the dungeon completion or Slayer requirement before buying a weapon. Keep a cheaper working set while earning that unlock.",
+    "ironman": "Start with the Weaponsmith and the Lone Adventurer. Farm the Ender pieces yourself, then pick one dungeon or Slayer weapon goal.",
+    "stages": [
+      {
+        "title": "Start with the Undead Sword",
+        "gate": "100 coins",
+        "body": "Buy it from the Weaponsmith for Graveyard Zombies. Save your coins once that encounter is comfortable.",
+        "refs": [
+          "Undead Sword"
+        ]
+      },
+      {
+        "title": "Pair Ender Armor with the Void Sword",
+        "gate": "Combat XII for Ender gear",
+        "body": "Collect the set in The End. Its eight pieces include equipment slots. After killing five Endermen, buy the Void Sword from the Lone Adventurer for 200,000 coins. Its Strength scales with worn Ender pieces.",
+        "refs": [
+          "Ender Armor",
+          "Void Sword"
+        ]
+      },
+      {
+        "title": "Choose a dungeon armor target",
+        "gate": "Floor V → Floor VII completions",
+        "body": "Shadow Assassin is a physical-damage target after Floor V. Later, consider Necron’s Armor for a physical build after Floor VII. For a mage, follow the Dungeoneering route instead.",
+        "refs": [
+          "Shadow Assassin Armor",
+          "Necron's Armor"
+        ]
+      },
+      {
+        "title": "Branch into shortbows",
+        "gate": "Enderman Slayer V → VII",
+        "body": "Choose Juju Shortbow at Slayer V if ranged damage fits your activity. Terminator is a later Slayer VII project. Check the separate dungeon requirements before moving either into the Catacombs.",
+        "refs": [
+          "Juju Shortbow",
+          "Terminator"
+        ]
+      }
+    ]
+  },
+  "Foraging": {
+    "summary": "Separate traditional log chopping from Galatea’s Sweep axes. Once you reach Galatea, your wood collections determine which axe you can craft.",
+    "normal": "Compare a crafted axe with its ingredients, checking the Foraging use level first. Buy the next tier when you can put its Sweep to work.",
+    "ironman": "Retain the Fig Hew for its upgrade. Gather Fig Logs and Stretching Sticks before switching your collection target to Helix Logs.",
+    "stages": [
+      {
+        "title": "Choose an early chopping axe",
+        "gate": "Before Galatea",
+        "body": "Use a basic axe to start your wood collections. The Treecapitator recipe is at Jungle Log VII and follows the Spruce Axe. Consider it if you still spend time on traditional logs.",
+        "refs": [
+          "Treecapitator"
+        ]
+      },
+      {
+        "title": "Enter Galatea and make Fig Hew",
+        "gate": "Foraging XII · Fig Log IV recipe",
+        "body": "Visit Amaury at SwampCut Inc. for the Decent Axe and Canopy Armor options. Work toward Fig Hew as your first axe in the Fig collection line.",
+        "refs": [
+          "SwampCut Inc.",
+          "Fig Hew"
+        ]
+      },
+      {
+        "title": "Upgrade to Figstone Splitter",
+        "gate": "Foraging XV · Fig Log VI recipe",
+        "body": "Use your Fig Hew in the Splitter recipe. Its 25 Sweep and 35 Foraging Fortune make it a tangible upgrade. Fig Armor also becomes wearable at Foraging XV.",
+        "refs": [
+          "Figstone Splitter",
+          "Fig Armor"
+        ]
+      },
+      {
+        "title": "Craft Helix Chopper",
+        "gate": "Foraging XX · Helix Log VI recipe",
+        "body": "Retain the Splitter as the predecessor to Helix Chopper. Switch to Helix collection when you want the next upgrade in this line.",
+        "refs": [
+          "Helix Chopper"
+        ]
+      }
+    ]
+  },
+  "Fishing": {
+    "summary": "Water and lava use different rod lines. Keep a water rod when you start lava fishing so you can return for festivals.",
+    "normal": "Check both Fishing level and water/lava type. Compare festival materials with a finished Rod of the Sea before buying.",
+    "ironman": "Keep each predecessor. Plan around the Fishing Festival for water upgrades, and farm lava materials separately.",
+    "stages": [
+      {
+        "title": "Start with a water rod",
+        "gate": "Early water fishing",
+        "body": "Use an ordinary fishing rod, then consider a Prismarine Rod while working toward the challenging rod line. Keep upgrades modest until you can equip the Rod of Champions.",
+        "refs": [
+          "Fishing Rod",
+          "Prismarine Rod"
+        ]
+      },
+      {
+        "title": "Progress the water rod line",
+        "gate": "Fishing 15 → 20 → 24",
+        "body": "Move from Challenging Rod to Rod of Champions at 15 and Rod of Legends at 20. At 24, Rod of the Sea uses the Legends rod and festival materials. Shark Scale Armor is a matching level-24 armor target.",
+        "refs": [
+          "Rod of Champions",
+          "Rod of Legends",
+          "Rod of the Sea",
+          "Shark Scale Armor"
+        ]
+      },
+      {
+        "title": "Branch into Trophy Frogs",
+        "gate": "Lotus collection I → IV → VII → XI",
+        "body": "For Lotus Atoll fishing, target Froggles, then Silver, Golden and Diamond Froggles. Build Lotus collection from catches and filleted Trophy Frogs. Keep this gear goal separate from your sea-creature armor.",
+        "refs": [
+          "Lotus",
+          "Froggles"
+        ]
+      },
+      {
+        "title": "Build a separate lava rod",
+        "gate": "Fishing 27 → 35",
+        "body": "For an early lava setup, use the Starter Lava Rod. At Fishing 27, start the Magma Rod line. Upgrade through Inferno Rod to Hellfire Rod at 35.",
+        "refs": [
+          "Starter Lava Rod",
+          "Magma Rod",
+          "Inferno Rod",
+          "Hellfire Rod"
+        ]
+      },
+      {
+        "title": "Upgrade lava armor",
+        "gate": "Fishing 36 → 45",
+        "body": "Thunder Armor becomes available at 36. Set Magma Lord Armor as a later target at 45 if lava sea creatures are a regular activity.",
+        "refs": [
+          "Thunder Armor",
+          "Magma Lord Armor"
+        ]
+      }
+    ]
+  },
+  "Hunting": {
+    "summary": "Choose the capture method that matches the shard. Lassos are active forest tools, while Huntraps catch eligible creatures over time.",
+    "normal": "Compare the cost of an upgraded tool with the value of repeated hunts. A Hunting Toolkit is a storage purchase.",
+    "ironman": "Collect Vinesap for lassos and Tender Wood for traps. Prioritize the collection used by the creatures you actually hunt.",
+    "stages": [
+      {
+        "title": "Start forest hunts",
+        "gate": "Abysmal Lasso · Auryon or Vinesap I",
+        "body": "Use the Abysmal Lasso on a forest creature. Keep it attached, watch the stamina prompt, and reel when prompted.",
+        "refs": [
+          "Lassos"
+        ]
+      },
+      {
+        "title": "Improve the lasso",
+        "gate": "Vinesap II → IV → VI",
+        "body": "Upgrade to Vinerip, then Entangler, then Everstretch. Choose this line if active forest captures occupy most of your hunting time.",
+        "refs": [
+          "Lassos"
+        ]
+      },
+      {
+        "title": "Set a passive trap",
+        "gate": "Tender Wood I → III → V → VII → IX",
+        "body": "Place a Small Huntrap where the target shard can be trapped. Medium, Large, Greater and Astral shorten capture time. Astral has a 50% base reduction.",
+        "refs": [
+          "Huntraps"
+        ]
+      },
+      {
+        "title": "Organize multiple tools",
+        "gate": "1 million coins",
+        "body": "Buy the Hunting Toolkit from David Hunterborough when switching between tools becomes inconvenient. Consuming it opens the permanent toolkit menu.",
+        "refs": [
+          "Hunting Toolkit"
+        ]
+      }
+    ]
+  },
+  "Enchanting": {
+    "summary": "Build your private-island experiment station first. A pet and permanent experiment upgrades become valuable once you use the table regularly.",
+    "normal": "Price a Guardian with the Wisdom perk against the number of experiments you expect to do. The inexpensive table is the first priority.",
+    "ironman": "Craft the table yourself. Run experiments for Guardian and serum drops while accumulating books for your other loadouts.",
+    "stages": [
+      {
+        "title": "Enchant your working equipment",
+        "gate": "Before Enchanting X",
+        "body": "Use ordinary enchanting to reach level 10. Save an Experience Bottle and eight Oak Logs for the experiment station.",
+        "refs": [
+          "Experimentation Table"
+        ]
+      },
+      {
+        "title": "Place an Experimentation Table",
+        "gate": "Enchanting X recipe",
+        "body": "Craft the table and place it on your private island. Use its regular charge for experiments. Add-on games can improve the following Superpairs session.",
+        "refs": [
+          "Experimentation Table",
+          "Experiments"
+        ]
+      },
+      {
+        "title": "Equip a Guardian Pet",
+        "gate": "Experimentation Table drop",
+        "body": "Choose a rarity with Enchanting Wisdom and level it during experiments. A Mythic Guardian adds Lucky Seven for ultra-rare books. The pet now comes from experiments.",
+        "refs": [
+          "Guardian Pet"
+        ]
+      },
+      {
+        "title": "Use Metaphysical Serums",
+        "gate": "Grand experiments or higher",
+        "body": "Serums are permanent one-use upgrades. Each shortens the required add-on chain by one. Consuming all three grants two extra Superpairs clicks.",
+        "refs": [
+          "Metaphysical Serum"
+        ]
+      }
+    ]
+  },
+  "Alchemy": {
+    "summary": "For brewing, the meaningful upgrades are your workstations and ingredients. Decide what to brew by comparing the ingredient cost with XP per finished batch.",
+    "normal": "Compare the current cost per batch of Enchanted Sugar Cane and other high-XP ingredients. Test one stand before buying a large quantity.",
+    "ironman": "Farm the ingredient you can replenish. Sugar Cane VIII unlocks the enchanted cane recipe, so a cane farming tool can support both skills.",
+    "stages": [
+      {
+        "title": "Set up a Brewing Stand",
+        "gate": "Private island",
+        "body": "Stock water bottles and Nether Wart. Brew Awkward Potions, add sugar for Speed, and remove the finished potions yourself to collect Alchemy XP.",
+        "refs": [
+          "Brewing Stand",
+          "Alchemy",
+          "Potions"
+        ]
+      },
+      {
+        "title": "Scale ingredient quality",
+        "gate": "Repeatable brewing",
+        "body": "Move from regular sugar to enchanted ingredients when your supply can support repeated batches. Compare XP per potion as well as the resources consumed.",
+        "refs": [
+          "Alchemy"
+        ]
+      },
+      {
+        "title": "Batch Enchanted Sugar Cane",
+        "gate": "Sugar Cane VIII recipe",
+        "body": "Use enchanted cane in Awkward Potions for Speed. Add more stands only once filling and collecting them saves time. Brewing XP is collected on removal.",
+        "refs": [
+          "Enchanted Sugar Cane",
+          "Alchemy"
+        ]
+      }
+    ]
+  },
+  "Carpentry": {
+    "summary": "Unlock the Carpenter’s recipe, then choose between furniture and manual crafting for XP. Inventory automation serves a different purpose.",
+    "normal": "Check an eligible recipe’s input cost and output resale value before buying stacks. Test the XP with one craft first.",
+    "ironman": "Pick a craft fed by an existing farm or mining session. Keep those inputs out of automatic compaction until you perform the craft.",
+    "stages": [
+      {
+        "title": "Unlock the workbench",
+        "gate": "64 Wool",
+        "body": "Give the Carpenter a stack of Wool to unlock Carpentry and the Carpentry Table recipe. Place the table on your private island for furniture recipes.",
+        "refs": [
+          "Carpentry",
+          "Carpentry Table"
+        ]
+      },
+      {
+        "title": "Choose a repeatable manual craft",
+        "gate": "An unlocked, XP-eligible recipe",
+        "body": "Use materials you already produce and manually craft a test batch. Carpentry XP depends on the NPC value of inputs. Most vanilla crafts award none.",
+        "refs": [
+          "Carpentry"
+        ]
+      },
+      {
+        "title": "Separate storage from XP",
+        "gate": "Personal Compactor 4000 · Redstone VI",
+        "body": "A Personal Compactor can save inventory space between training sessions. Remove the training recipe from its configuration before gathering materials for manual crafts. Automatic enchanted-item crafts grant no Carpentry XP.",
+        "refs": [
+          "Personal Compactor 4000"
+        ]
+      }
+    ]
+  },
+  "Taming": {
+    "summary": "The active pet, its held item and your Exp Share slots are your loadout. Match the pet to the activity you can sustain.",
+    "normal": "Compare a low-level pet with a leveled one. If Taming XP is your goal, choose a pet you still have room to level.",
+    "ironman": "Collect the free Grandma Wolf in the Spider’s Den, then target a pet that matches your main training skill. Keep spare pets for George’s late cap upgrades.",
+    "stages": [
+      {
+        "title": "Equip a training pet",
+        "gate": "First pet",
+        "body": "Speak to Grandma Wolf for the Common pet. Keep a pet equipped during skill training. Matching the pet type to your activity affects Taming XP.",
+        "refs": [
+          "Grandma Wolf Pet",
+          "Taming"
+        ]
+      },
+      {
+        "title": "Match the held XP boost",
+        "gate": "Zog in the Hub",
+        "body": "For a combat session, Zog’s Common Combat Exp Boost costs 60,000 coins and gives the pet 20% more Combat pet XP. Choose the corresponding boost for another activity.",
+        "refs": [
+          "Pet Items",
+          "Zog"
+        ]
+      },
+      {
+        "title": "Level a second pet",
+        "gate": "Exp Share slot",
+        "body": "Place a second pet in an Exp Share slot. For a further 15% Exp Share Rate, equip that pet with an Exp Share item. Craft one from an Exp Share Core and 72 Enchanted Gold Ingots.",
+        "refs": [
+          "Exp Share"
+        ]
+      },
+      {
+        "title": "Extend the Taming cap",
+        "gate": "Beyond level 50",
+        "body": "George accepts specific pets at qualifying rarities to raise the cap toward 60. The pets are consumed. Use a spare low-level copy when possible.",
+        "refs": [
+          "Taming"
+        ]
+      }
+    ]
+  },
+  "Dungeoneering": {
+    "summary": "Choose a class before committing to expensive floor gear. Advance when you can survive the floor and contribute to your party.",
+    "normal": "Verify completion gates before buying dungeon drops. Compare the cost of making a weapon with the price of one that already has upgrades.",
+    "ironman": "Budget coins for reward chests, target the floor that drops the component, and keep serviceable dungeon drops while collecting a full setup.",
+    "stages": [
+      {
+        "title": "Gear up on early floors",
+        "gate": "Entrance → Floor I",
+        "body": "Use equipment from dungeon mob drops and rewards. A starting Mage can target Bonzo’s Staff from Floor I. Keep enough defense to finish runs reliably.",
+        "refs": [
+          "Dungeons",
+          "Bonzo's Staff"
+        ]
+      },
+      {
+        "title": "Match gear to the party role",
+        "gate": "Floors III–V",
+        "body": "Adaptive Armor is an option after III. Healers can buy a Mender Fedora from Ophelia after III with a Mender Helmet and 800,000 coins. Mages can target Spirit Sceptre after IV. Berserkers can target Shadow Assassin after V.",
+        "refs": [
+          "Adaptive Armor",
+          "Mender Fedora",
+          "Spirit Sceptre",
+          "Shadow Assassin Armor"
+        ]
+      },
+      {
+        "title": "Specialize Wither Armor",
+        "gate": "Floor VII completion",
+        "body": "Choose Necron’s for physical damage, Storm’s for intelligence-based damage, or Goldor’s for tanking. Acquire Wither pieces and the corresponding upgrade materials. Upgrade the slots you intend to keep.",
+        "refs": [
+          "Necron's Armor",
+          "Storm's Armor",
+          "Goldor's Armor"
+        ]
+      },
+      {
+        "title": "Choose a late weapon",
+        "gate": "Mage or Archer",
+        "body": "For Mage, Hyperion is a Floor VII project. Budget separately for its scrolls. For Archer, progress from Juju to Terminator when you meet the Enderman Slayer and dungeon requirements.",
+        "refs": [
+          "Hyperion",
+          "Juju Shortbow",
+          "Terminator"
+        ]
+      }
+    ]
+  },
+  "Runecrafting": {
+    "summary": "Your combat kit earns the drops. The upgrades here are cosmetic runes, their fusion tier, and the equipment that can show each effect.",
+    "normal": "For a particular effect, compare a finished rune with the cost of duplicates for fusion. Fusion can fail.",
+    "ironman": "Fight purple-named Runic Mobs for drops. For a specific effect, check its listed source and equipment slot before farming duplicates.",
+    "stages": [
+      {
+        "title": "Collect a compatible rune",
+        "gate": "Runic mob drop",
+        "body": "Use your ordinary combat kit. Pick an effect for equipment you use often. For example, the level-3 Lava Rune applies to bows.",
+        "refs": [
+          "Runes",
+          "Runecrafting"
+        ]
+      },
+      {
+        "title": "Fuse duplicates at Dusk’s pedestal",
+        "gate": "Hub · behind the Blacksmith",
+        "body": "Bring matching runes. Fusion can raise a rune to tier II and then III. The second rune is consumed even if the attempt fails.",
+        "refs": [
+          "Runes"
+        ]
+      },
+      {
+        "title": "Apply the cosmetic",
+        "gate": "Rune’s skill and item requirements",
+        "body": "Check the rune’s required skill level and slot before applying it to gear. Accounts without a rank cap at Runecrafting III. Spend on higher tiers only when the cosmetic is useful to you.",
+        "refs": [
+          "Runecrafting",
+          "Runes"
+        ]
+      }
+    ]
+  },
+  "Social": {
+    "summary": "Social upgrades are island fixtures. Select the installation your visitors will actually use, and earn Social XP through visits.",
+    "normal": "Buy unlocked fixtures from Amelia. Spend on a playable activity before adding decorative displays.",
+    "ironman": "The same NPC-shop route works on Ironman. Earn the level through visits and buy the fixtures directly from Amelia.",
+    "stages": [
+      {
+        "title": "Open a parkour course",
+        "gate": "Social I",
+        "body": "Buy Parkour Start/End from Amelia. Add checkpoints for longer courses and Parkour Times if you want a leaderboard.",
+        "refs": [
+          "Social",
+          "Amelia"
+        ]
+      },
+      {
+        "title": "Give visitors another activity",
+        "gate": "Social II → III",
+        "body": "Social Display unlocks at II and Egg Hunt at III. Choose the hunt for an activity or the display for showing progress. Island points from games are cosmetic.",
+        "refs": [
+          "Social",
+          "Amelia"
+        ]
+      },
+      {
+        "title": "Build out the island",
+        "gate": "Social V → X",
+        "body": "Island NPC unlocks at V, Tic Tac Toe at VI and Four in a Row at VII. At X, Showcase Block gives you a display option. Pick the fixtures that fit how you host visitors.",
+        "refs": [
+          "Social",
+          "Amelia"
+        ]
+      }
+    ]
+  }
+}

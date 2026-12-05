@@ -38,4 +38,12 @@ query.value='Deep Caverns'; query.input();
 assert.ok(results.items.some(item=>item.href==='mining.html'));
 query.value='no-such-location'; query.input();
 assert.equal(results.textContent,'No matching guides.');
+for (const skill of JSON.parse(read('data/skills.json'))) {
+  const url = 'gear-'+skill.toLowerCase()+'.html';
+  for (const hub of ['gear','skills']) assert.ok(read('site/'+hub+'.html').includes('href="'+url+'"'));
+  const html=read('site/'+url);
+  for(const marker of ['<h2>Normal</h2>','<h2>Ironman</h2>','?oldid=','0.27.3','data-key=']) assert.ok(html.includes(marker),skill+' '+marker);
+}
+query.value='Everstretch'; query.input();
+assert.ok(results.items.some(item=>item.href==='gear-hunting.html'));
 console.log(pages.length+' pages reachable. Navigation, assets, anchors, 13 skills, search and persistent checklists passed.');

@@ -1,1 +1,67 @@
-:root{color-scheme:dark;--paper:#101a1a;--panel:#1a2a28;--ink:#f4f2df;--soft:#b9ccc3;--mint:#9ce2bd;--line:#384a44}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI",sans-serif}header,footer{border-block-end:1px solid var(--line)}.bar,main,footer{width:min(1080px,92%);margin:auto}.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}.bar{padding:1rem 0}nav{gap:1rem}.brand{font-weight:750;color:var(--ink);text-decoration:none}.brand b{color:var(--mint)}.brand span{font-weight:400;color:var(--soft)}a{color:var(--mint);text-underline-offset:.2em}a:hover{color:white}main{padding:clamp(2rem,5vw,4rem) 0}h1,h2,strong{line-height:1.15}h1{font:600 clamp(2.4rem,6vw,4.8rem)/1.05 Georgia,serif;letter-spacing:-.045em;max-width:19ch;margin:.4rem 0 1rem}h2{font:500 1.8rem/1.2 Georgia,serif;margin:2rem 0 1rem}.lead,p{max-width:68ch}.lead{font-size:1.18rem;color:var(--soft);margin-bottom:2rem}.eyebrow,small{color:var(--soft)}.eyebrow,.card small{text-transform:uppercase;letter-spacing:.13em;font:bold .76rem/1.5 monospace;color:var(--mint)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:1rem}.card,.row,article,li{border:1px solid var(--line);border-radius:.4rem;background:var(--panel);padding:1.3rem}.card,.row{display:grid;gap:.5rem;text-decoration:none}.card:hover,.row:hover{border-color:var(--mint)}.card strong{font:500 1.65rem Georgia,serif;color:var(--ink)}.card span,li p{color:var(--soft)}.row{display:flex;justify-content:space-between;align-items:center}.row small{font-size:.8rem}ol{padding:0;list-style:none;counter-reset:step}li,article{margin:.75rem 0}li{counter-increment:step}li:before{content:counter(step,decimal-leading-zero);margin-right:.8rem;color:var(--mint);font:1rem monospace}li label{font-weight:700;cursor:pointer}li small{display:block}article h2{margin:.2rem 0}input{accent-color:var(--mint)}input[type=search]{display:block;width:min(36rem,100%);padding:.8rem;background:var(--panel);border:1px solid var(--line);border-radius:.3rem;color:var(--ink);font:inherit;margin:.35rem 0}footer{padding:1.5rem 0;color:var(--soft);border-top:1px solid var(--line)}:focus-visible{outline:3px solid #ffd38b;outline-offset:3px}.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem}#results{max-width:36rem}.row:focus-visible{outline-offset:0}@media(max-width:600px){nav{font-size:.92rem;gap:.75rem}.bar{gap:.65rem}}
+:root {
+  color-scheme: dark;
+  --night: #101329;
+  --panel: #202440;
+  --text: #f6f1e8;
+  --muted: #c4c5da;
+  --gold: #ffd38a;
+  --violet: #d0bdff;
+  --line: #464866;
+  font: 17px/1.62 "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: radial-gradient(ellipse at 84% 0, #322849 0, transparent 43rem),var(--night); color: var(--text) }
+header { background: #14172d; border-bottom: 1px solid var(--line) }
+.bar,main,footer { width: min(1090px,92%); margin: auto }
+.bar,nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem }
+.bar { padding: 1rem 0 }
+a { color: var(--violet); text-underline-offset: .2em }
+a:hover { color: var(--gold) }
+nav a,.brand { color: var(--text); text-decoration: none }
+nav a:hover { text-decoration: underline }
+.brand { font-weight: 750 }
+.brand b { display: inline-grid; width: 2rem; height: 2rem; place-items: center; margin-right: .35rem; background: #493956; color: var(--gold); border: 1px solid #786182 }
+.brand span { color: var(--muted); font-weight: 450 }
+main { padding: clamp(2rem,5vw,4.5rem) 0 }
+h1,h2,.card strong { font-family: Georgia,serif; font-weight: 500; line-height: 1.1 }
+h1 { font-size: clamp(2.6rem,6vw,4.8rem); letter-spacing: -.047em; margin: .35rem 0 .75rem; max-width: 24ch }
+h2 { font-size: 1.85rem; margin: 2.2rem 0 1rem }
+p { max-width: 72ch }
+.lead { font-size: 1.18rem; color: var(--muted); margin-bottom: 1.6rem }
+.eyebrow,.card small,.gate { color: var(--gold); font: 650 .79rem/1.5 "Consolas",monospace; letter-spacing: .07em }
+.eyebrow,.card small { text-transform: uppercase }
+.grid,.directory,.profiles { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,275px),1fr)) }
+.card,.row,li,article,.profiles section,aside { border: 1px solid var(--line); background: var(--panel); border-radius: .45rem; padding: 1.2rem }
+.card,.row { text-decoration: none; display: flex; gap: .7rem }
+.card { flex-direction: column; border-top: 3px solid #a78ccf; background: linear-gradient(125deg,#302b49,#202440) }
+.card:first-child { border-top-color: var(--gold) }
+.card strong { font-size: 1.65rem; color: var(--text) }
+.card span,small,li p,article p { color: var(--muted) }
+.card:hover,.row:hover { border-color: var(--gold); background: #302d49 }
+.row { justify-content: space-between; align-items: center; color: var(--text) }
+.row small { font-size: .8rem }
+.patch { font-size: .87rem; color: var(--muted); border-block: 1px solid var(--line); padding: .7rem 0; max-width: none }
+.profiles section { border-left: 3px solid var(--gold) }
+.profiles section+section { border-left-color: var(--violet) }
+.profiles h2,article h2 { margin: 0; font-size: 1.45rem }
+.profiles p { margin: .5rem 0 0 }
+aside { margin: 1rem 0; background: #302a40 }
+ol { padding: 0; list-style: none; counter-reset: step }
+li,article { margin: .8rem 0 }
+li { counter-increment: step }
+li:before { content: counter(step,decimal-leading-zero); margin-right: .65rem; font: bold .85rem monospace; color: var(--gold) }
+li label { font-weight: 700; cursor: pointer }
+li .gate { margin: .6rem 0 }
+li p { margin: .55rem 0 }
+li small { display: block }
+input { accent-color: var(--gold) }
+input[type=search] { width: min(42rem,100%); display: block; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: .3rem; font: inherit; padding: .8rem; margin: .4rem 0 }
+#results { max-width: 42rem }
+.feature a { color: var(--gold); font-weight: 600 }
+.references { columns: 3 200px }
+.references a { display: block; margin: .3rem 0; break-inside: avoid }
+footer { border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted) }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+.skip { position: absolute; left: -100vw }
+.skip:focus { left: .5rem; top: .5rem; background: var(--night); padding: .6rem }
+@media(max-width:600px) { .bar,nav { gap: .7rem } nav { font-size: .9rem } .row { padding: 1rem } }

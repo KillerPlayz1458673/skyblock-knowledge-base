@@ -14,4 +14,4 @@
   ]
 }
 ---
-Choose the upgrade for the activity you want to do next. The pickaxe costs a trip into the mine. The sword costs coins.
+Follow the equipment route for your skill. Each guide explains what to obtain, when you can use it, and how to approach the upgrade on Normal and Ironman profiles.
