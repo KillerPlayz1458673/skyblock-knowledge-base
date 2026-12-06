@@ -23,15 +23,11 @@ function visit(file) {
 visit('index.html');
 const skills=JSON.parse(read('data/skills.json'));
 const routes=JSON.parse(read('data/profile-routes.json'));
-for(const skill of skills.filter(name=>!routes[name])) {
-  for(const suffix of ['', '-ironman']) {
-    const file='gear-'+skill.toLowerCase()+suffix+'.html';
-    assert.ok(!reachable.has(file));
-    assert.match(read('site/'+file),/No dedicated armor route/);
-    visit(file);
-  }
+for(const file of pages.filter(f=>!reachable.has(f))) {
+  const html=read('site/'+file);
+  const target=html.match(/content="0;url=([^"]+)"/)?.[1];
+  assert.ok(reachable.has(target),'Missing redirect target: '+file);
 }
-assert.equal(reachable.size,pages.length);
 const storage=new Map();
 function run(){
   const box={dataset:{key:'normal.hub'},addEventListener(_,fn){this.change=fn}};
@@ -47,18 +43,15 @@ query.value='Deep Caverns'; query.input();
 assert.ok(results.items.some(item=>item.href==='mining.html'));
 query.value='no-such-location'; query.input();
 assert.equal(results.textContent,'No matching guides.');
-for (const [skill,profiles] of Object.entries(routes)) {
-  for (const [mode,groups] of Object.entries(profiles)) {
-    const file='gear-'+skill.toLowerCase()+(mode==='ironman'?'-ironman':'')+'.html';
-    const html=read('site/'+file);
-    const count=Object.values(groups).flat().length;
-    for(const hub of ['gear','skills','gear-'+mode]) assert.ok(read('site/'+hub+'.html').includes('href="'+file+'"'));
-    assert.equal((html.match(/<img /g)||[]).length,count);
-    assert.equal((html.match(/\?oldid=/g)||[]).length,count);
-    assert.equal((html.match(/data-key=/g)||[]).length,count);
-    if(mode==='ironman') assert.doesNotMatch(html,/Auction House|Bazaar ingredients/);
-  }
+for (const [skill,route] of Object.entries(routes)) {
+  const file='gear-'+skill.toLowerCase()+'.html', html=read('site/'+file);
+  const count=Object.values(route.groups).flat().length;
+  for(const hub of ['gear','skills']) assert.ok(read('site/'+hub+'.html').includes('href="'+file+'"'));
+  assert.equal((html.match(/<img /g)||[]).length,count);
+  assert.equal((html.match(/data-key=/g)||[]).length,count);
+  assert.ok(route.sources.length && html.includes('Guide sources'));
+  assert.doesNotMatch(html,/Ironman|Normal progression/);
 }
 query.value='Abyssal'; query.input();
-assert.ok(results.items.some(item=>item.href==='gear-hunting-ironman.html'));
-console.log(pages.length+' pages reachable. Both profile routes, artwork markup, search and checklist persistence passed.');
+assert.ok(results.items.some(item=>item.href==='gear-hunting.html'));
+console.log('Unified skill guides, legacy redirects, artwork markup, search and checklists passed.');

@@ -1,16 +1,6 @@
 {
   "Farming": {
-    "normal": {
-      "Crop farming": [
-        "Farmhand Armor",
-        "Tater Armor",
-        "Cropie Armor",
-        "Squash Armor",
-        "Fermento Armor",
-        "Helianthus Armor"
-      ]
-    },
-    "ironman": {
+    "groups": {
       "Crop farming": [
         "Farmhand Armor",
         "Haymaker Armor",
@@ -21,69 +11,61 @@
         "Fermento Armor",
         "Helianthus Armor"
       ]
-    }
+    },
+    "sources": [
+      [
+        "Asxent · Farming progression",
+        "https://asxent.gg/guides/farming/farming-progression"
+      ],
+      [
+        "Asxent · video",
+        "https://www.youtube.com/watch?v=x2ol1F4rhtY"
+      ]
+    ],
+    "notes": {}
   },
   "Mining": {
-    "normal": {
-      "Ore and gemstone mining": [
-        "Prospecting Armor",
+    "groups": {
+      "Dwarven Mines to gemstone mining": [
         "Glacite Armor",
-        "Sorrow Armor",
         "Armor of Divan"
       ]
     },
-    "ironman": {
-      "Ore and gemstone mining": [
-        "Prospecting Armor",
-        "Glacite Armor",
-        "Flamebreaker Armor",
-        "Yog Armor",
-        "Armor of Divan"
+    "sources": [
+      [
+        "Asxent · Mining progression",
+        "https://asxent.gg/guides/mining/mining-progression"
       ]
+    ],
+    "notes": {
+      "Glacite Armor": "Use for Dwarven commissions while leveling Heart of the Mountain.",
+      "Armor of Divan": "HotM VI unlock. Target Jaded pieces with gemstone chambers for dedicated mining."
     }
   },
   "Foraging": {
-    "normal": {
-      "Tree cutting": [
+    "groups": {
+      "The Park to Torrhus Canyon": [
         "Park Armor",
-        "Fig Armor",
+        "Canopy Armor",
         "Helix Armor"
       ]
     },
-    "ironman": {
-      "Tree cutting": [
-        "Park Armor",
-        "Canopy Armor",
-        "Fig Armor",
-        "Helix Armor"
+    "sources": [
+      [
+        "Asxent · Foraging progression",
+        "https://asxent.gg/guides/foraging/foraging-progression"
       ]
+    ],
+    "notes": {
+      "Canopy Armor": "Optional at Foraging XII. Keep Park if you are saving for Helix.",
+      "Helix Armor": "Buy the full set at Foraging XXV."
     }
   },
   "Fishing": {
-    "normal": {
-      "Water fishing": [
-        "Angler Armor",
-        "Shark Scale Armor"
-      ],
-      "Lava sea creatures": [
-        "Lava Sea Creature Armor",
-        "Thunder Armor",
-        "Magma Lord Armor"
-      ],
-      "Trophy fishing": [
-        "Bronze Hunter Armor",
-        "Silver Hunter Armor",
-        "Gold Hunter Armor",
-        "Diamond Hunter Armor"
-      ]
-    },
-    "ironman": {
-      "Water fishing": [
-        "Angler Armor",
+    "groups": {
+      "Sea creature fishing": [
         "Sponge Armor",
-        "Shark Scale Armor"
-      ],
-      "Lava sea creatures": [
+        "Shark Scale Armor",
         "Lava Sea Creature Armor",
         "Thunder Armor",
         "Magma Lord Armor"
@@ -94,50 +76,57 @@
         "Gold Hunter Armor",
         "Diamond Hunter Armor"
       ]
-    }
-  },
-  "Hunting": {
-    "normal": {
-      "Underwater shard hunting · pressure resistance": [
-        "Snorkeling Armor",
-        "Diver's Armor",
-        "Abyssal Armor"
-      ]
     },
-    "ironman": {
-      "Underwater shard hunting · pressure resistance": [
-        "Snorkeling Armor",
-        "Diver's Armor",
-        "Abyssal Armor"
+    "sources": [
+      [
+        "Asxent · Fishing progression",
+        "https://asxent.gg/guides/fishing/fishing-progression"
+      ],
+      [
+        "Whami · Hypixel Forums",
+        "https://hypixel.net/threads/the-fishing-guide-is-done.6157484/"
       ]
+    ],
+    "notes": {
+      "Sponge Armor": "Wear at XVII. Start the Precursor Remnants worm route at Fishing XIX.",
+      "Lava Sea Creature Armor": "Replace Shark Scale one slot at a time: Slug Boots, Moogma Leggings, Flaming Chestplate, Taurus Helmet.",
+      "Bronze Hunter Armor": "Aim for Novice before Fishing XXVII to avoid lava sea creature spawns."
     }
   },
   "Combat": {
-    "normal": {
-      "Melee damage": [
-        "Squire Armor",
+    "groups": {
+      "Melee": [
+        "Ender Armor",
         "Strong Dragon Armor",
         "Shadow Assassin Armor",
         "Necron's Armor"
       ],
-      "Kuudra melee set": [
+      "Crimson Isle melee": [
         "Crimson Armor"
       ]
     },
-    "ironman": {
-      "Melee damage": [
-        "Squire Armor",
-        "Ender Armor",
-        "Shadow Assassin Armor",
-        "Necron's Armor"
+    "sources": [
+      [
+        "Hypixel Forums · Dungeon shopping list",
+        "https://hypixel.net/threads/dungeon-%E2%80%9Cguide%E2%80%9D-shopping-list.5621912/"
       ],
-      "Kuudra melee set": [
-        "Crimson Armor"
+      [
+        "Community armor guide",
+        "https://hypixelskyblock.minecraft.wiki/w/Tutorial:Armor_Guide"
+      ],
+      [
+        "Asxent · Blaze Slayer",
+        "https://asxent.gg/guides/combat-slayer/blaze-slayer"
       ]
+    ],
+    "notes": {
+      "Ender Armor": "First End set. Its stats double on the End island.",
+      "Shadow Assassin Armor": "Budget option: three pieces with a Zombie Knight Chestplate once its Catacombs requirement is met.",
+      "Crimson Armor": "Base set for the Kuudra branch. For advanced Blaze Slayer, target Burning Crimson with a Warden Helmet."
     }
   },
   "Dungeoneering": {
-    "normal": {
+    "groups": {
       "Berserk and Archer": [
         "Strong Dragon Armor",
         "Shadow Assassin Armor",
@@ -155,23 +144,48 @@
         "Mender Fedora"
       ]
     },
-    "ironman": {
-      "Berserk and Archer": [
-        "Adaptive Armor",
-        "Shadow Assassin Armor",
-        "Necron's Armor"
+    "sources": [
+      [
+        "Hypixel Forums · Dungeon shopping list",
+        "https://hypixel.net/threads/dungeon-%E2%80%9Cguide%E2%80%9D-shopping-list.5621912/"
       ],
-      "Mage": [
-        "Adaptive Armor",
-        "Storm's Armor"
+      [
+        "Asxent · first dungeon run",
+        "https://asxent.gg/guides/dungeons/your-first-dungeon-run"
       ],
-      "Tank": [
-        "Heavy Armor",
-        "Goldor's Armor"
-      ],
-      "Healer helmet": [
-        "Mender Fedora"
+      [
+        "Community armor guide",
+        "https://hypixelskyblock.minecraft.wiki/w/Tutorial:Armor_Guide"
       ]
+    ],
+    "notes": {
+      "Shadow Assassin Armor": "F5 budget: keep a Zombie Knight chestplate for Berserk or Skeleton Master chestplate for Archer.",
+      "Wise Dragon Armor": "Use three pieces with Dark Goggles, then Shadow Goggles.",
+      "Storm's Armor": "Use chestplate, leggings and boots with Wither Goggles once unlocked.",
+      "Goldor's Armor": "Use chestplate, leggings and boots with a Reaper Mask.",
+      "Heavy Armor": "Early defense. After F6, Necromancer Lord pieces can bridge the gap to Goldor."
+    }
+  },
+  "Hunting": {
+    "groups": {
+      "Moonglade Marsh · underwater shard hunting": [
+        "Snorkeling Armor",
+        "Diver's Armor",
+        "Abyssal Armor"
+      ]
+    },
+    "sources": [
+      [
+        "Moonglade Marsh hunting · video",
+        "https://www.youtube.com/watch?v=BdTD0jJTXJ4"
+      ],
+      [
+        "Moonglade Marsh · underwater areas",
+        "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh"
+      ]
+    ],
+    "notes": {
+      "Snorkeling Armor": "For net hunting in the Murkwater Depths. Land hunts do not need this set."
     }
   }
 }

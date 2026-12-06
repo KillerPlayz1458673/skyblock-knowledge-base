@@ -1,389 +1,260 @@
 {
   "Prospecting Armor": {
     "requirement": "Starting set",
-    "methods": {
-      "normal": "Iron Ingot II recipe",
-      "ironman": "Iron Ingot II recipe"
-    },
     "source": "Prospecting Armor",
-    "image": "Prospecting Armor.png"
+    "image": "Prospecting Armor.png",
+    "obtain": "Iron Ingot II recipe"
   },
   "Glacite Armor": {
     "requirement": "Early mining speed and fortune",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Glacite Walkers at the Great Ice Wall"
-    },
     "source": "Glacite Armor",
-    "image": "Glacite Armor.png"
+    "image": "Glacite Armor.png",
+    "obtain": "Glacite Walkers at the Great Ice Wall"
   },
   "Flamebreaker Armor": {
     "requirement": "Hard Stone V",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Hard Stone V · 480 Enchanted Hard Stone"
-    },
     "source": "Flamebreaker Armor",
-    "image": "Chainmail Armor.png"
+    "image": "Chainmail Armor.png",
+    "obtain": "Hard Stone V · 480 Enchanted Hard Stone"
   },
   "Yog Armor": {
     "requirement": "Hard Stone V",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Upgrade Flamebreaker pieces with Yoggies"
-    },
     "source": "Yog Armor",
-    "image": "Yog Armor.png"
+    "image": "Yog Armor.png",
+    "obtain": "Upgrade Flamebreaker pieces with Yoggies"
   },
   "Sorrow Armor": {
     "requirement": "Heart of the Mountain V",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Craft from Sorrows dropped by Ghosts"
-    },
     "source": "Sorrow Armor",
-    "image": "Sorrow Armor.png"
+    "image": "Sorrow Armor.png",
+    "obtain": "Craft from Sorrows dropped by Ghosts"
   },
   "Park Armor": {
     "requirement": "Park quests",
-    "methods": {
-      "normal": "Into the Woods, A Helping Hand, The Rebuild and Mole Problems",
-      "ironman": "Into the Woods, A Helping Hand, The Rebuild and Mole Problems"
-    },
     "source": "Park Armor",
-    "image": "Park Armor.png"
+    "image": "Park Armor.png",
+    "obtain": "Into the Woods, A Helping Hand, The Rebuild and Mole Problems"
   },
   "Canopy Armor": {
     "requirement": "Foraging XII",
-    "methods": {
-      "normal": "Amaury · 500,000 coins for the set",
-      "ironman": "Amaury · 500,000 coins for the set"
-    },
     "source": "Canopy Armor",
-    "image": "Canopy Armor.png"
+    "image": "Canopy Armor.png",
+    "obtain": "Amaury · 500,000 coins for the set"
   },
   "Helix Armor": {
     "requirement": "Foraging XXV",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Helix Log VIII · upgrade Fig Armor"
-    },
     "source": "Helix Armor",
-    "image": "Helix Armor.png"
+    "image": "Helix Armor.png",
+    "obtain": "Helix Log VIII · upgrade Fig Armor"
   },
   "Angler Armor": {
     "requirement": "Starter sea creature set",
-    "methods": {
-      "normal": "Fishing Merchant · Fishing Outpost",
-      "ironman": "Fishing Merchant · Fishing Outpost"
-    },
     "source": "Angler Armor",
-    "image": "Angler Armor.png"
+    "image": "Angler Armor.png",
+    "obtain": "Fishing Merchant · Fishing Outpost"
   },
   "Sponge Armor": {
     "requirement": "Fishing XVII",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Sponge IX · 24 Enchanted Wet Sponges"
-    },
     "source": "Sponge Armor",
-    "image": "Sponge Armor.png"
+    "image": "Sponge Armor.png",
+    "obtain": "Sponge IX · 24 Enchanted Wet Sponges"
   },
   "Lava Sea Creature Armor": {
     "requirement": "Fishing XXVII–XXXV by piece",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Magma Slug, Moogma, Lava Flame and Taurus drops"
-    },
     "source": "Lava Sea Creature Armor",
-    "image": "Lava Sea Creature Armor.png"
+    "image": "Lava Sea Creature Armor.png",
+    "obtain": "Magma Slug, Moogma, Lava Flame and Taurus drops"
   },
   "Bronze Hunter Armor": {
     "requirement": "15 different Bronze or better Trophy Fish",
-    "methods": {
-      "normal": "Odger · Crimson Isle",
-      "ironman": "Odger · Crimson Isle"
-    },
     "source": "Bronze Hunter Armor",
-    "image": "Leather Armor.png"
+    "image": "Leather Armor.png",
+    "obtain": "Odger · Crimson Isle"
   },
   "Silver Hunter Armor": {
     "requirement": "All 18 Silver or better Trophy Fish",
-    "methods": {
-      "normal": "Odger · Crimson Isle",
-      "ironman": "Odger · Crimson Isle"
-    },
     "source": "Silver Hunter Armor",
-    "image": "Iron Armor.png"
+    "image": "Iron Armor.png",
+    "obtain": "Odger · Crimson Isle"
   },
   "Gold Hunter Armor": {
     "requirement": "All 18 Gold or better Trophy Fish",
-    "methods": {
-      "normal": "Odger · Crimson Isle",
-      "ironman": "Odger · Crimson Isle"
-    },
     "source": "Gold Hunter Armor",
-    "image": "Gold Armor.png"
+    "image": "Gold Armor.png",
+    "obtain": "Odger · Crimson Isle"
   },
   "Diamond Hunter Armor": {
     "requirement": "All 18 Diamond Trophy Fish",
-    "methods": {
-      "normal": "Odger · Crimson Isle",
-      "ironman": "Odger · Crimson Isle"
-    },
     "source": "Diamond Hunter Armor",
-    "image": "Diamond Armor.png"
+    "image": "Diamond Armor.png",
+    "obtain": "Odger · Crimson Isle"
   },
   "Squire Armor": {
     "requirement": "Combat IV to wear",
-    "methods": {
-      "normal": "Rosetta · Combat V to buy",
-      "ironman": "Rosetta · Combat V to buy"
-    },
     "source": "Squire Armor",
-    "image": "Squire Armor.png"
+    "image": "Squire Armor.png",
+    "obtain": "Rosetta · Combat V to buy"
   },
   "Strong Dragon Armor": {
     "requirement": "Combat XVI · Catacombs XII when dungeonized",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Strong Dragon drops or Strong Dragon Fragments"
-    },
     "source": "Strong Dragon Armor",
-    "image": "Strong Dragon Armor.png"
+    "image": "Strong Dragon Armor.png",
+    "obtain": "Strong Dragon drops or Strong Dragon Fragments"
   },
   "Wise Dragon Armor": {
     "requirement": "Combat XVI · Catacombs XII when dungeonized",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Wise Dragon drops or Wise Dragon Fragments"
-    },
     "source": "Wise Dragon Armor",
-    "image": "Wise Dragon Armor.png"
+    "image": "Wise Dragon Armor.png",
+    "obtain": "Wise Dragon drops or Wise Dragon Fragments"
   },
   "Crimson Armor": {
     "requirement": "Combat XXII + Basic Kuudra clear",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Kuudra reward chest"
-    },
     "source": "Crimson Armor",
-    "image": "Crimson Armor.png"
+    "image": "Crimson Armor.png",
+    "obtain": "Kuudra reward chest"
   },
   "Heavy Armor": {
     "requirement": "Catacombs II",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Tank Zombie drops in the Catacombs"
-    },
     "source": "Heavy Armor",
-    "image": "Heavy Armor.png"
+    "image": "Heavy Armor.png",
+    "obtain": "Tank Zombie drops in the Catacombs"
   },
   "Snorkeling Armor": {
     "requirement": "Foraging XVI",
-    "methods": {
-      "normal": "Nemo · Moonglade Marsh",
-      "ironman": "Nemo · Moonglade Marsh"
-    },
     "source": "Snorkeling Armor",
-    "image": "Snorkeling Armor.png"
+    "image": "Snorkeling Armor.png",
+    "obtain": "Nemo · Moonglade Marsh"
   },
   "Diver's Armor": {
     "requirement": "Fishing XX",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Upgrade Snorkeling pieces with Enchanted Sea Lumies and Gill Membranes"
-    },
     "source": "Diver's Armor",
-    "image": "Diver's Armor.png"
+    "image": "Diver's Armor.png",
+    "obtain": "Upgrade Snorkeling pieces with Enchanted Sea Lumies and Gill Membranes"
   },
   "Abyssal Armor": {
     "requirement": "Fishing XXII",
-    "methods": {
-      "normal": "Auction House",
-      "ironman": "Upgrade Diver’s pieces with Emperor’s Skulls, Enchanted Sea Lumies and Gill Membranes"
-    },
     "source": "Abyssal Armor",
-    "image": "Abyssal Armor.png"
+    "image": "Abyssal Armor.png",
+    "obtain": "Upgrade Diver’s pieces with Emperor’s Skulls, Enchanted Sea Lumies and Gill Membranes"
   },
   "Farmhand Armor": {
     "requirement": "Farming 3",
-    "methods": {
-      "ironman": "Wheat III · 192 Wheat",
-      "normal": "Wheat III recipe or Auction House"
-    },
     "source": "Farmhand Armor",
-    "image": "Farmhand Armor.png"
+    "image": "Farmhand Armor.png",
+    "obtain": "Wheat III · 192 Wheat"
   },
   "Tater Armor": {
     "requirement": "Farming 20",
-    "methods": {
-      "ironman": "Potato IX · upgrade Sprout",
-      "normal": "Auction House"
-    },
     "source": "Tater Armor",
-    "image": "Tater Armor.png"
+    "image": "Tater Armor.png",
+    "obtain": "Potato IX · upgrade Sprout"
   },
   "Cropie Armor": {
     "requirement": "Farming 30",
-    "methods": {
-      "ironman": "Upgrade Tater · Cropies",
-      "normal": "Auction House"
-    },
     "source": "Cropie Armor",
-    "image": "Cropie Armor.png"
+    "image": "Cropie Armor.png",
+    "obtain": "Upgrade Tater · Cropies"
   },
   "Squash Armor": {
     "requirement": "Farming 35",
-    "methods": {
-      "ironman": "Upgrade Cropie · Squashes",
-      "normal": "Auction House"
-    },
     "source": "Squash Armor",
-    "image": "Squash Armor.png"
+    "image": "Squash Armor.png",
+    "obtain": "Upgrade Cropie · Squashes"
   },
   "Fermento Armor": {
     "requirement": "Farming 40",
-    "methods": {
-      "ironman": "Upgrade Squash · Condensed Fermento",
-      "normal": "Auction House"
-    },
     "source": "Fermento Armor",
-    "image": "Fermento Armor.png"
+    "image": "Fermento Armor.png",
+    "obtain": "Upgrade Squash · Condensed Fermento"
   },
   "Helianthus Armor": {
     "requirement": "Farming 50",
-    "methods": {
-      "ironman": "Upgrade Fermento · Condensed Helianthus",
-      "normal": "Auction House"
-    },
     "source": "Helianthus Armor",
-    "image": "Helianthus Armor.png"
+    "image": "Helianthus Armor.png",
+    "obtain": "Upgrade Fermento · Condensed Helianthus"
   },
   "Haymaker Armor": {
     "requirement": "Farming 10",
-    "methods": {
-      "ironman": "Wheat VI · upgrade Farmhand",
-      "normal": "Auction House"
-    },
     "source": "Haymaker Armor",
-    "image": "Haymaker Armor.png"
+    "image": "Haymaker Armor.png",
+    "obtain": "Wheat VI · upgrade Farmhand"
   },
   "Sprout Armor": {
     "requirement": "Farming 15",
-    "methods": {
-      "ironman": "Carrot VIII · upgrade Haymaker",
-      "normal": "Auction House"
-    },
     "source": "Sprout Armor",
-    "image": "Sprout Armor.png"
+    "image": "Sprout Armor.png",
+    "obtain": "Carrot VIII · upgrade Haymaker"
   },
   "Armor of Divan": {
     "requirement": "Heart of the Mountain VI",
-    "methods": {
-      "ironman": "Forge · Divan Fragments, Gemstone Mixtures and Flawless Rubies",
-      "normal": "Auction House"
-    },
     "source": "Armor of Divan",
-    "image": "Divan Armor.png"
+    "image": "Divan Armor.png",
+    "obtain": "Forge · Divan Fragments, Gemstone Mixtures and Flawless Rubies"
   },
   "Fig Armor": {
     "requirement": "Foraging XV",
-    "methods": {
-      "ironman": "Fig Log VIII · upgrade Canopy Armor",
-      "normal": "Auction House"
-    },
     "source": "Fig Armor",
-    "image": "Fig Armor.png"
+    "image": "Fig Armor.png",
+    "obtain": "Fig Log VIII · upgrade Canopy Armor"
   },
   "Shark Scale Armor": {
     "requirement": "Fishing XXIV",
-    "methods": {
-      "ironman": "Sponge Armor + 8 Enchanted Shark Fins from Fishing Festivals",
-      "normal": "Auction House"
-    },
     "source": "Shark Scale Armor",
-    "image": "Shark Scale Armor.png"
+    "image": "Shark Scale Armor.png",
+    "obtain": "Sponge Armor + 8 Enchanted Shark Fins from Fishing Festivals"
   },
   "Thunder Armor": {
     "requirement": "Fishing XXXVI",
-    "methods": {
-      "ironman": "Craft Thunder Fragments from Thunder · Novice Trophy Hunter",
-      "normal": "Auction House"
-    },
     "source": "Thunder Armor",
-    "image": "Thunder Armor.png"
+    "image": "Thunder Armor.png",
+    "obtain": "Craft Thunder Fragments from Thunder · Novice Trophy Hunter"
   },
   "Magma Lord Armor": {
     "requirement": "Fishing XLV",
-    "methods": {
-      "ironman": "Craft Magma Lord Fragments from Lord Jawbus · Adept Trophy Hunter",
-      "normal": "Auction House"
-    },
     "source": "Magma Lord Armor",
-    "image": "Magma Lord Armor.png"
+    "image": "Magma Lord Armor.png",
+    "obtain": "Craft Magma Lord Fragments from Lord Jawbus · Adept Trophy Hunter"
   },
   "Shadow Assassin Armor": {
     "requirement": "Catacombs F5 completion",
-    "methods": {
-      "ironman": "Floor V reward chests",
-      "normal": "Auction House"
-    },
     "source": "Shadow Assassin Armor",
-    "image": "Shadow Assassin Armor.png"
+    "image": "Shadow Assassin Armor.png",
+    "obtain": "Floor V reward chests"
   },
   "Necron's Armor": {
     "requirement": "Catacombs F7 completion",
-    "methods": {
-      "ironman": "Wither Armor + Diamante’s Handles",
-      "normal": "Auction House"
-    },
     "source": "Necron's Armor",
-    "image": "Necron's Armor.png"
+    "image": "Necron's Armor.png",
+    "obtain": "Wither Armor + Diamante’s Handles"
   },
   "Ender Armor": {
     "requirement": "Combat XII",
-    "methods": {
-      "ironman": "Endermen · The End",
-      "normal": "Endermen · The End"
-    },
     "source": "Ender Armor",
-    "image": "Ender Armor.png"
+    "image": "Ender Armor.png",
+    "obtain": "Endermen · The End"
   },
   "Adaptive Armor": {
     "requirement": "Catacombs F3 completion",
-    "methods": {
-      "ironman": "Floor III reward chests",
-      "normal": "Auction House"
-    },
     "source": "Adaptive Armor",
-    "image": "Adaptive Armor.png"
+    "image": "Adaptive Armor.png",
+    "obtain": "Floor III reward chests"
   },
   "Storm's Armor": {
     "requirement": "Catacombs F7 completion",
-    "methods": {
-      "ironman": "Wither Armor + L.A.S.R.’s Eyes",
-      "normal": "Auction House"
-    },
     "source": "Storm's Armor",
-    "image": "Storm's Armor.png"
+    "image": "Storm's Armor.png",
+    "obtain": "Wither Armor + L.A.S.R.’s Eyes"
   },
   "Goldor's Armor": {
     "requirement": "Catacombs F7 completion",
-    "methods": {
-      "ironman": "Wither Armor + Jolly Pink Rocks",
-      "normal": "Auction House"
-    },
     "source": "Goldor's Armor",
-    "image": "Goldor's Armor.png"
+    "image": "Goldor's Armor.png",
+    "obtain": "Wither Armor + Jolly Pink Rocks"
   },
   "Mender Fedora": {
     "requirement": "Healer · Ophelia after F3",
-    "methods": {
-      "ironman": "Mender Helmet + 800,000 coins",
-      "normal": "Ophelia · Mender Helmet + 800,000 coins"
-    },
     "source": "Mender Fedora",
-    "image": "Mender Fedora.png"
+    "image": "Mender Fedora.png",
+    "obtain": "Mender Helmet + 800,000 coins"
   }
 }

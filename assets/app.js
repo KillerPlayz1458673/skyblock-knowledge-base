@@ -1,6 +1,14 @@
 for (const box of document.querySelectorAll('[data-key]')) {
   const key = 'skyblock-knowledge-base.v1.' + box.dataset.key;
-  try { box.checked = localStorage.getItem(key) === '1'; } catch {}
+  try {
+    let value = localStorage.getItem(key);
+    if (value === null && box.dataset.key.startsWith('gear-')) {
+      const legacyKey = key.replace(/(gear-[a-z]+)\./, '$1-ironman.');
+      value = localStorage.getItem(legacyKey);
+      if (value === '1') localStorage.setItem(key, value);
+    }
+    box.checked = value === '1';
+  } catch {}
   box.addEventListener('change', () => {
     try { localStorage.setItem(key, box.checked ? '1' : '0'); } catch {}
   });
