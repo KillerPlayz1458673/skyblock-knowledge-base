@@ -21,6 +21,16 @@ function visit(file) {
   }
 }
 visit('index.html');
+const skills=JSON.parse(read('data/skills.json'));
+const routes=JSON.parse(read('data/profile-routes.json'));
+for(const skill of skills.filter(name=>!routes[name])) {
+  for(const suffix of ['', '-ironman']) {
+    const file='gear-'+skill.toLowerCase()+suffix+'.html';
+    assert.ok(!reachable.has(file));
+    assert.match(read('site/'+file),/No dedicated armor route/);
+    visit(file);
+  }
+}
 assert.equal(reachable.size,pages.length);
 const storage=new Map();
 function run(){
@@ -37,7 +47,6 @@ query.value='Deep Caverns'; query.input();
 assert.ok(results.items.some(item=>item.href==='mining.html'));
 query.value='no-such-location'; query.input();
 assert.equal(results.textContent,'No matching guides.');
-const routes=JSON.parse(read('data/profile-routes.json'));
 for (const [skill,profiles] of Object.entries(routes)) {
   for (const [mode,groups] of Object.entries(profiles)) {
     const file='gear-'+skill.toLowerCase()+(mode==='ironman'?'-ironman':'')+'.html';
@@ -50,6 +59,6 @@ for (const [skill,profiles] of Object.entries(routes)) {
     if(mode==='ironman') assert.doesNotMatch(html,/Auction House|Bazaar ingredients/);
   }
 }
-query.value='Everstretch'; query.input();
+query.value='Abyssal'; query.input();
 assert.ok(results.items.some(item=>item.href==='gear-hunting-ironman.html'));
 console.log(pages.length+' pages reachable. Both profile routes, artwork markup, search and checklist persistence passed.');

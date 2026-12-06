@@ -1,57 +1,219 @@
 {
-  "Rookie Hoe": {
-    "requirement": "Farming I",
+  "Prospecting Armor": {
+    "requirement": "Starting set",
     "methods": {
-      "ironman": "Farm Merchant · 10 coins",
-      "normal": "Farm Merchant · 10 coins"
+      "normal": "Iron Ingot II recipe",
+      "ironman": "Iron Ingot II recipe"
     },
-    "source": "Farming Tools",
-    "image": "Rookie Hoe.png"
+    "source": "Prospecting Armor",
+    "image": "Prospecting Armor.png"
   },
-  "Basic Gardening Hoe": {
-    "requirement": "Farming V",
+  "Glacite Armor": {
+    "requirement": "Early mining speed and fortune",
     "methods": {
-      "ironman": "SkyMart · 5 Copper",
-      "normal": "SkyMart · 5 Copper"
+      "normal": "Auction House",
+      "ironman": "Glacite Walkers at the Great Ice Wall"
     },
-    "source": "Farming Tools",
-    "image": "Basic Gardening Hoe.png"
+    "source": "Glacite Armor",
+    "image": "Glacite Armor.png"
   },
-  "Euclid's Wheat Sickle": {
-    "requirement": "Farming X",
+  "Flamebreaker Armor": {
+    "requirement": "Hard Stone V",
     "methods": {
-      "ironman": "SkyMart · 250 Copper",
-      "normal": "SkyMart · 250 Copper"
+      "normal": "Auction House",
+      "ironman": "Hard Stone V · 480 Enchanted Hard Stone"
     },
-    "source": "Farming Tools",
-    "image": "Euclid's Wheat Sickle Mk. I.png"
+    "source": "Flamebreaker Armor",
+    "image": "Chainmail Armor.png"
+  },
+  "Yog Armor": {
+    "requirement": "Hard Stone V",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Upgrade Flamebreaker pieces with Yoggies"
+    },
+    "source": "Yog Armor",
+    "image": "Yog Armor.png"
+  },
+  "Sorrow Armor": {
+    "requirement": "Heart of the Mountain V",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Craft from Sorrows dropped by Ghosts"
+    },
+    "source": "Sorrow Armor",
+    "image": "Sorrow Armor.png"
+  },
+  "Park Armor": {
+    "requirement": "Park quests",
+    "methods": {
+      "normal": "Into the Woods, A Helping Hand, The Rebuild and Mole Problems",
+      "ironman": "Into the Woods, A Helping Hand, The Rebuild and Mole Problems"
+    },
+    "source": "Park Armor",
+    "image": "Park Armor.png"
+  },
+  "Canopy Armor": {
+    "requirement": "Foraging XII",
+    "methods": {
+      "normal": "Amaury · 500,000 coins for the set",
+      "ironman": "Amaury · 500,000 coins for the set"
+    },
+    "source": "Canopy Armor",
+    "image": "Canopy Armor.png"
+  },
+  "Helix Armor": {
+    "requirement": "Foraging XXV",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Helix Log VIII · upgrade Fig Armor"
+    },
+    "source": "Helix Armor",
+    "image": "Helix Armor.png"
+  },
+  "Angler Armor": {
+    "requirement": "Starter sea creature set",
+    "methods": {
+      "normal": "Fishing Merchant · Fishing Outpost",
+      "ironman": "Fishing Merchant · Fishing Outpost"
+    },
+    "source": "Angler Armor",
+    "image": "Angler Armor.png"
+  },
+  "Sponge Armor": {
+    "requirement": "Fishing XVII",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Sponge IX · 24 Enchanted Wet Sponges"
+    },
+    "source": "Sponge Armor",
+    "image": "Sponge Armor.png"
+  },
+  "Lava Sea Creature Armor": {
+    "requirement": "Fishing XXVII–XXXV by piece",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Magma Slug, Moogma, Lava Flame and Taurus drops"
+    },
+    "source": "Lava Sea Creature Armor",
+    "image": "Lava Sea Creature Armor.png"
+  },
+  "Bronze Hunter Armor": {
+    "requirement": "15 different Bronze or better Trophy Fish",
+    "methods": {
+      "normal": "Odger · Crimson Isle",
+      "ironman": "Odger · Crimson Isle"
+    },
+    "source": "Bronze Hunter Armor",
+    "image": "Leather Armor.png"
+  },
+  "Silver Hunter Armor": {
+    "requirement": "All 18 Silver or better Trophy Fish",
+    "methods": {
+      "normal": "Odger · Crimson Isle",
+      "ironman": "Odger · Crimson Isle"
+    },
+    "source": "Silver Hunter Armor",
+    "image": "Iron Armor.png"
+  },
+  "Gold Hunter Armor": {
+    "requirement": "All 18 Gold or better Trophy Fish",
+    "methods": {
+      "normal": "Odger · Crimson Isle",
+      "ironman": "Odger · Crimson Isle"
+    },
+    "source": "Gold Hunter Armor",
+    "image": "Gold Armor.png"
+  },
+  "Diamond Hunter Armor": {
+    "requirement": "All 18 Diamond Trophy Fish",
+    "methods": {
+      "normal": "Odger · Crimson Isle",
+      "ironman": "Odger · Crimson Isle"
+    },
+    "source": "Diamond Hunter Armor",
+    "image": "Diamond Armor.png"
+  },
+  "Squire Armor": {
+    "requirement": "Combat IV to wear",
+    "methods": {
+      "normal": "Rosetta · Combat V to buy",
+      "ironman": "Rosetta · Combat V to buy"
+    },
+    "source": "Squire Armor",
+    "image": "Squire Armor.png"
+  },
+  "Strong Dragon Armor": {
+    "requirement": "Combat XVI · Catacombs XII when dungeonized",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Strong Dragon drops or Strong Dragon Fragments"
+    },
+    "source": "Strong Dragon Armor",
+    "image": "Strong Dragon Armor.png"
+  },
+  "Wise Dragon Armor": {
+    "requirement": "Combat XVI · Catacombs XII when dungeonized",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Wise Dragon drops or Wise Dragon Fragments"
+    },
+    "source": "Wise Dragon Armor",
+    "image": "Wise Dragon Armor.png"
+  },
+  "Crimson Armor": {
+    "requirement": "Combat XXII + Basic Kuudra clear",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Kuudra reward chest"
+    },
+    "source": "Crimson Armor",
+    "image": "Crimson Armor.png"
+  },
+  "Heavy Armor": {
+    "requirement": "Catacombs II",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Tank Zombie drops in the Catacombs"
+    },
+    "source": "Heavy Armor",
+    "image": "Heavy Armor.png"
+  },
+  "Snorkeling Armor": {
+    "requirement": "Foraging XVI",
+    "methods": {
+      "normal": "Nemo · Moonglade Marsh",
+      "ironman": "Nemo · Moonglade Marsh"
+    },
+    "source": "Snorkeling Armor",
+    "image": "Snorkeling Armor.png"
+  },
+  "Diver's Armor": {
+    "requirement": "Fishing XX",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Upgrade Snorkeling pieces with Enchanted Sea Lumies and Gill Membranes"
+    },
+    "source": "Diver's Armor",
+    "image": "Diver's Armor.png"
+  },
+  "Abyssal Armor": {
+    "requirement": "Fishing XXII",
+    "methods": {
+      "normal": "Auction House",
+      "ironman": "Upgrade Diver’s pieces with Emperor’s Skulls, Enchanted Sea Lumies and Gill Membranes"
+    },
+    "source": "Abyssal Armor",
+    "image": "Abyssal Armor.png"
   },
   "Farmhand Armor": {
     "requirement": "Farming 3",
     "methods": {
-      "ironman": "Wheat III · craft",
-      "normal": "Auction House"
+      "ironman": "Wheat III · 192 Wheat",
+      "normal": "Wheat III recipe or Auction House"
     },
     "source": "Farmhand Armor",
     "image": "Farmhand Armor.png"
-  },
-  "Haymaker Armor": {
-    "requirement": "Farming 10",
-    "methods": {
-      "ironman": "Wheat VI · upgrade Farmhand",
-      "normal": "Auction House"
-    },
-    "source": "Haymaker Armor",
-    "image": "Haymaker Armor.png"
-  },
-  "Sprout Armor": {
-    "requirement": "Farming 15",
-    "methods": {
-      "ironman": "Carrot VIII · upgrade Haymaker",
-      "normal": "Auction House"
-    },
-    "source": "Sprout Armor",
-    "image": "Sprout Armor.png"
   },
   "Tater Armor": {
     "requirement": "Farming 20",
@@ -83,7 +245,7 @@
   "Fermento Armor": {
     "requirement": "Farming 40",
     "methods": {
-      "ironman": "Upgrade Squash · Fermentos",
+      "ironman": "Upgrade Squash · Condensed Fermento",
       "normal": "Auction House"
     },
     "source": "Fermento Armor",
@@ -98,140 +260,68 @@
     "source": "Helianthus Armor",
     "image": "Helianthus Armor.png"
   },
-  "Iron Pickaxe": {
-    "requirement": "Mining I · Gold Mine",
+  "Haymaker Armor": {
+    "requirement": "Farming 10",
     "methods": {
-      "ironman": "Lazy Miner · Lost and Found",
-      "normal": "Lazy Miner · Lost and Found"
-    },
-    "source": "Lazy Miner",
-    "image": "Iron Pickaxe.png"
-  },
-  "Mithril Pickaxe": {
-    "requirement": "HotM II",
-    "methods": {
-      "ironman": "Bubu · Dwarven Mines",
+      "ironman": "Wheat VI · upgrade Farmhand",
       "normal": "Auction House"
     },
-    "source": "Mithril Pickaxe",
-    "image": "Mithril Pickaxe.png"
+    "source": "Haymaker Armor",
+    "image": "Haymaker Armor.png"
   },
-  "Titanium Pickaxe": {
-    "requirement": "HotM III",
+  "Sprout Armor": {
+    "requirement": "Farming 15",
     "methods": {
-      "ironman": "Bubu · Rusty Titanium Pickaxe + materials",
+      "ironman": "Carrot VIII · upgrade Haymaker",
       "normal": "Auction House"
     },
-    "source": "Titanium Pickaxe",
-    "image": "Titanium Pickaxe.png"
-  },
-  "Pickonimbus 2000": {
-    "requirement": "HotM IV · 2,000 uses",
-    "methods": {
-      "ironman": "Crystal Hollows",
-      "normal": "Auction House"
-    },
-    "source": "Pickonimbus 2000",
-    "image": "Pickonimbus 2000.gif"
-  },
-  "Titanium Drill DR-X355": {
-    "requirement": "HotM V",
-    "methods": {
-      "ironman": "Forge",
-      "normal": "Auction House"
-    },
-    "source": "Titanium Drill DR-X355",
-    "image": "Titanium Drill DR-X355.png"
-  },
-  "Titanium Drill DR-X455": {
-    "requirement": "HotM V",
-    "methods": {
-      "ironman": "Forge · upgrade DR-X355",
-      "normal": "Auction House"
-    },
-    "source": "Titanium Drill DR-X455",
-    "image": "Titanium Drill DR-X455.png"
-  },
-  "Titanium Drill DR-X555": {
-    "requirement": "HotM V",
-    "methods": {
-      "ironman": "Forge · upgrade DR-X455",
-      "normal": "Auction House"
-    },
-    "source": "Titanium Drill DR-X555",
-    "image": "Titanium Drill DR-X555.png"
-  },
-  "Titanium Drill DR-X655": {
-    "requirement": "HotM VI",
-    "methods": {
-      "ironman": "Forge · upgrade DR-X555",
-      "normal": "Auction House"
-    },
-    "source": "Titanium Drill DR-X655",
-    "image": "Titanium Drill DR-X655.gif"
-  },
-  "Divan's Drill": {
-    "requirement": "HotM VII",
-    "methods": {
-      "ironman": "Forge · DR-X655 + Divan’s Alloy + 50M coins",
-      "normal": "Forge or Auction House"
-    },
-    "source": "Divan's Drill",
-    "image": "Divan's Drill.gif"
+    "source": "Sprout Armor",
+    "image": "Sprout Armor.png"
   },
   "Armor of Divan": {
-    "requirement": "HotM VI forge",
+    "requirement": "Heart of the Mountain VI",
     "methods": {
-      "ironman": "Forge · Divan Fragments",
+      "ironman": "Forge · Divan Fragments, Gemstone Mixtures and Flawless Rubies",
       "normal": "Auction House"
     },
     "source": "Armor of Divan",
     "image": "Divan Armor.png"
   },
-  "Undead Sword": {
-    "requirement": "Starter weapon",
+  "Fig Armor": {
+    "requirement": "Foraging XV",
     "methods": {
-      "ironman": "Bartender · first conversation",
-      "normal": "Bartender · first conversation"
-    },
-    "source": "Undead Sword",
-    "image": "Undead Sword.png"
-  },
-  "Ender Armor": {
-    "requirement": "Combat XII",
-    "methods": {
-      "ironman": "Endermen · The End",
-      "normal": "Endermen · The End"
-    },
-    "source": "Ender Armor",
-    "image": "Ender Armor.png"
-  },
-  "Void Sword": {
-    "requirement": "5 Endermen defeated",
-    "methods": {
-      "ironman": "Lone Adventurer · 200,000 coins",
-      "normal": "Lone Adventurer · 200,000 coins"
-    },
-    "source": "Void Sword",
-    "image": "Void Sword.png"
-  },
-  "Aspect of the Dragons": {
-    "requirement": "Combat XVIII",
-    "methods": {
-      "ironman": "Ender Dragon drop",
+      "ironman": "Fig Log VIII · upgrade Canopy Armor",
       "normal": "Auction House"
     },
-    "source": "Aspect of the Dragons",
-    "image": "Aspect of the Dragons.png"
+    "source": "Fig Armor",
+    "image": "Fig Armor.png"
   },
-  "Young Dragon Armor": {
-    "requirement": "Combat XVI",
+  "Shark Scale Armor": {
+    "requirement": "Fishing XXIV",
     "methods": {
-      "ironman": "Young Dragon Fragments",
+      "ironman": "Sponge Armor + 8 Enchanted Shark Fins from Fishing Festivals",
       "normal": "Auction House"
     },
-    "source": "Young Dragon Armor",
-    "image": "Young Dragon Armor.png"
+    "source": "Shark Scale Armor",
+    "image": "Shark Scale Armor.png"
+  },
+  "Thunder Armor": {
+    "requirement": "Fishing XXXVI",
+    "methods": {
+      "ironman": "Craft Thunder Fragments from Thunder · Novice Trophy Hunter",
+      "normal": "Auction House"
+    },
+    "source": "Thunder Armor",
+    "image": "Thunder Armor.png"
+  },
+  "Magma Lord Armor": {
+    "requirement": "Fishing XLV",
+    "methods": {
+      "ironman": "Craft Magma Lord Fragments from Lord Jawbus · Adept Trophy Hunter",
+      "normal": "Auction House"
+    },
+    "source": "Magma Lord Armor",
+    "image": "Magma Lord Armor.png"
   },
   "Shadow Assassin Armor": {
     "requirement": "Catacombs F5 completion",
@@ -251,392 +341,23 @@
     "source": "Necron's Armor",
     "image": "Necron's Armor.png"
   },
-  "Juju Shortbow": {
-    "requirement": "Enderman Slayer V",
+  "Ender Armor": {
+    "requirement": "Combat XII",
     "methods": {
-      "ironman": "Craft · Null Ovoids + materials",
+      "ironman": "Endermen · The End",
+      "normal": "Endermen · The End"
+    },
+    "source": "Ender Armor",
+    "image": "Ender Armor.png"
+  },
+  "Adaptive Armor": {
+    "requirement": "Catacombs F3 completion",
+    "methods": {
+      "ironman": "Floor III reward chests",
       "normal": "Auction House"
     },
-    "source": "Juju Shortbow",
-    "image": "Juju Shortbow.png"
-  },
-  "Terminator": {
-    "requirement": "Enderman Slayer VII",
-    "methods": {
-      "ironman": "Craft · Judgment Core + materials",
-      "normal": "Auction House"
-    },
-    "source": "Terminator",
-    "image": "Terminator.png"
-  },
-  "Treecapitator": {
-    "requirement": "Jungle Log VII recipe",
-    "methods": {
-      "ironman": "Spruce Axe + 32 Enchanted Jungle Logs",
-      "normal": "Auction House"
-    },
-    "source": "Treecapitator",
-    "image": "Treecapitator.png"
-  },
-  "Decent Axe": {
-    "requirement": "Galatea · Foraging XII",
-    "methods": {
-      "ironman": "Amaury · SwampCut Inc.",
-      "normal": "Amaury · SwampCut Inc."
-    },
-    "source": "SwampCut Inc.",
-    "image": "Decent Axe.png"
-  },
-  "Fig Hew": {
-    "requirement": "Foraging XII",
-    "methods": {
-      "ironman": "Fig Log IV · craft",
-      "normal": "Auction House"
-    },
-    "source": "Fig Hew",
-    "image": "Fig Hew.png"
-  },
-  "Figstone Splitter": {
-    "requirement": "Foraging XV",
-    "methods": {
-      "ironman": "Fig Log VI · upgrade Fig Hew",
-      "normal": "Auction House"
-    },
-    "source": "Figstone Splitter",
-    "image": "Figstone Splitter.png"
-  },
-  "Helix Chopper": {
-    "requirement": "Foraging XX",
-    "methods": {
-      "ironman": "Helix Log VI · upgrade Figstone Splitter",
-      "normal": "Auction House"
-    },
-    "source": "Helix Chopper",
-    "image": "Helix Chopper.png"
-  },
-  "Fig Armor": {
-    "requirement": "Foraging XV",
-    "methods": {
-      "ironman": "Fig Log VIII · craft",
-      "normal": "Auction House"
-    },
-    "source": "Fig Armor",
-    "image": "Fig Armor.png"
-  },
-  "Challenging Rod": {
-    "requirement": "Fishing V",
-    "methods": {
-      "ironman": "Junker Joel · Fishing Rod + 8 Rusty Coins",
-      "normal": "Auction House"
-    },
-    "source": "Challenging Rod",
-    "image": "Challenging Rod.png"
-  },
-  "Rod of Champions": {
-    "requirement": "Fishing XV",
-    "methods": {
-      "ironman": "Lily Pad VII · upgrade Challenging Rod",
-      "normal": "Auction House"
-    },
-    "source": "Rod of Champions",
-    "image": "Rod of Champions.png"
-  },
-  "Rod of Legends": {
-    "requirement": "Fishing XX",
-    "methods": {
-      "ironman": "Lily Pad IX · upgrade Rod of Champions",
-      "normal": "Auction House"
-    },
-    "source": "Rod of Legends",
-    "image": "Rod of Legends.png"
-  },
-  "Rod of the Sea": {
-    "requirement": "Fishing XXIV",
-    "methods": {
-      "ironman": "Rod of Legends + festival shark teeth",
-      "normal": "Auction House"
-    },
-    "source": "Rod of the Sea",
-    "image": "Rod of the Sea.png"
-  },
-  "Froggles": {
-    "requirement": "Fishing V",
-    "methods": {
-      "ironman": "Lotus I · craft",
-      "normal": "Lotus I · craft"
-    },
-    "source": "Froggles",
-    "image": "Froggles.png"
-  },
-  "Magma Rod": {
-    "requirement": "Fishing XXVII",
-    "methods": {
-      "ironman": "Magmafish collection · craft",
-      "normal": "Auction House"
-    },
-    "source": "Magma Rod",
-    "image": "Magma Rod.png"
-  },
-  "Inferno Rod": {
-    "requirement": "Fishing XXX",
-    "methods": {
-      "ironman": "Upgrade Magma Rod",
-      "normal": "Auction House"
-    },
-    "source": "Inferno Rod",
-    "image": "Inferno Rod.png"
-  },
-  "Hellfire Rod": {
-    "requirement": "Fishing XXXV",
-    "methods": {
-      "ironman": "Upgrade Inferno Rod",
-      "normal": "Auction House"
-    },
-    "source": "Hellfire Rod",
-    "image": "Hellfire Rod.png"
-  },
-  "Shark Scale Armor": {
-    "requirement": "Fishing XXIV",
-    "methods": {
-      "ironman": "Sponge Armor + Shark Fins",
-      "normal": "Auction House"
-    },
-    "source": "Shark Scale Armor",
-    "image": "Shark Scale Armor.png"
-  },
-  "Thunder Armor": {
-    "requirement": "Fishing XXXVI",
-    "methods": {
-      "ironman": "Thunder Shards · craft",
-      "normal": "Auction House"
-    },
-    "source": "Thunder Armor",
-    "image": "Thunder Armor.png"
-  },
-  "Magma Lord Armor": {
-    "requirement": "Fishing XLV",
-    "methods": {
-      "ironman": "Magma Lord Fragments · craft",
-      "normal": "Auction House"
-    },
-    "source": "Magma Lord Armor",
-    "image": "Magma Lord Armor.png"
-  },
-  "Abysmal Lasso": {
-    "requirement": "Forest hunts",
-    "methods": {
-      "ironman": "Auryon or Vinesap I",
-      "normal": "Auryon"
-    },
-    "source": "Lassos",
-    "image": "Abysmal Lasso.png"
-  },
-  "Vinerip Lasso": {
-    "requirement": "Forest hunts",
-    "methods": {
-      "ironman": "Vinesap II · craft",
-      "normal": "Auction House"
-    },
-    "source": "Lassos",
-    "image": "Vinerip Lasso.png"
-  },
-  "Entangler Lasso": {
-    "requirement": "Forest hunts",
-    "methods": {
-      "ironman": "Vinesap IV · craft",
-      "normal": "Auction House"
-    },
-    "source": "Lassos",
-    "image": "Entangler Lasso.png"
-  },
-  "Everstretch Lasso": {
-    "requirement": "Forest hunts",
-    "methods": {
-      "ironman": "Vinesap VI · craft",
-      "normal": "Auction House"
-    },
-    "source": "Lassos",
-    "image": "Everstretch Lasso.png"
-  },
-  "Small Huntrap": {
-    "requirement": "Passive captures",
-    "methods": {
-      "ironman": "Tender Wood I · craft",
-      "normal": "Auction House"
-    },
-    "source": "Huntraps",
-    "image": "Small Huntrap.png"
-  },
-  "Medium Huntrap": {
-    "requirement": "Passive captures",
-    "methods": {
-      "ironman": "Tender Wood III · craft",
-      "normal": "Auction House"
-    },
-    "source": "Huntraps",
-    "image": "Medium Huntrap.png"
-  },
-  "Large Huntrap": {
-    "requirement": "Passive captures",
-    "methods": {
-      "ironman": "Tender Wood V · craft",
-      "normal": "Auction House"
-    },
-    "source": "Huntraps",
-    "image": "Large Huntrap.png"
-  },
-  "Greater Huntrap": {
-    "requirement": "Passive captures",
-    "methods": {
-      "ironman": "Tender Wood VII · craft",
-      "normal": "Auction House"
-    },
-    "source": "Huntraps",
-    "image": "Greater Huntrap.png"
-  },
-  "Astral Huntrap": {
-    "requirement": "Passive captures",
-    "methods": {
-      "ironman": "Tender Wood IX · craft",
-      "normal": "Auction House"
-    },
-    "source": "Huntraps",
-    "image": "Astral Huntrap.png"
-  },
-  "Experimentation Table": {
-    "requirement": "Enchanting X",
-    "methods": {
-      "ironman": "8 Oak Logs + 1 Experience Bottle",
-      "normal": "Craft · 8 Oak Logs + 1 Experience Bottle"
-    },
-    "source": "Experimentation Table",
-    "image": "Experimentation Table.png"
-  },
-  "Guardian Pet": {
-    "requirement": "Experiment pet",
-    "methods": {
-      "ironman": "Experimentation Table · Superpairs",
-      "normal": "Auction House"
-    },
-    "source": "Guardian Pet",
-    "image": "Guardian Pet.png"
-  },
-  "Metaphysical Serum": {
-    "requirement": "Permanent · up to 3",
-    "methods": {
-      "ironman": "Grand or higher Superpairs",
-      "normal": "Superpairs or Bazaar"
-    },
-    "source": "Metaphysical Serum",
-    "image": "Metaphysical Serum.png"
-  },
-  "Brewing Stand": {
-    "requirement": "Private island",
-    "methods": {
-      "ironman": "Craft · Blaze Rod + Cobblestone",
-      "normal": "Craft · Blaze Rod + Cobblestone"
-    },
-    "source": "Brewing Stand",
-    "image": "Brewing Stand.png"
-  },
-  "Sugar": {
-    "requirement": "Speed potions",
-    "methods": {
-      "ironman": "Craft · Sugar Cane",
-      "normal": "Bazaar"
-    },
-    "source": "Alchemy",
-    "image": "Sugar.png"
-  },
-  "Enchanted Sugar": {
-    "requirement": "Speed potions",
-    "methods": {
-      "ironman": "Sugar Cane III · craft",
-      "normal": "Bazaar"
-    },
-    "source": "Enchanted Sugar",
-    "image": "Enchanted Sugar.png"
-  },
-  "Enchanted Sugar Cane": {
-    "requirement": "Speed potions",
-    "methods": {
-      "ironman": "Sugar Cane VIII · craft",
-      "normal": "Bazaar"
-    },
-    "source": "Enchanted Sugar Cane",
-    "image": "Enchanted Sugar Cane.png"
-  },
-  "Carpentry Table": {
-    "requirement": "64 Wool to the Carpenter",
-    "methods": {
-      "ironman": "Carpenter’s recipe · craft",
-      "normal": "Carpenter’s recipe · craft"
-    },
-    "source": "Carpentry Table",
-    "image": "Carpentry Table.png"
-  },
-  "Enchanted Diamond Block": {
-    "requirement": "Manual craft · Diamond VIII",
-    "methods": {
-      "ironman": "160 Enchanted Diamonds",
-      "normal": "Bazaar ingredients · manual craft"
-    },
-    "source": "Enchanted Diamond Block",
-    "image": "Enchanted Block of Diamond.png"
-  },
-  "Grandma Wolf Pet": {
-    "requirement": "Combat pet",
-    "methods": {
-      "ironman": "Grandma Wolf · Spider’s Den",
-      "normal": "Grandma Wolf · Spider’s Den"
-    },
-    "source": "Grandma Wolf Pet",
-    "image": "Grandma Wolf Pet.png"
-  },
-  "Rock Pet": {
-    "requirement": "Mining pet",
-    "methods": {
-      "ironman": "2,500 ores mined · Common",
-      "normal": "Auction House"
-    },
-    "source": "Rock Pet",
-    "image": "Rock Pet.png"
-  },
-  "Exp Share": {
-    "requirement": "Pet in an Exp Share slot",
-    "methods": {
-      "ironman": "Exp Share Core + 72 Enchanted Gold Ingots",
-      "normal": "Auction House"
-    },
-    "source": "Exp Share",
-    "image": "Enchanted Dandelion.png"
-  },
-  "Bonzo's Staff": {
-    "requirement": "Catacombs F1 completion",
-    "methods": {
-      "ironman": "Floor I reward chests",
-      "normal": "Auction House"
-    },
-    "source": "Bonzo's Staff",
-    "image": "Bonzo's Staff.png"
-  },
-  "Spirit Sceptre": {
-    "requirement": "Catacombs F4 completion",
-    "methods": {
-      "ironman": "Spirit Wings · Floor IV + Enchanted Lapis Blocks",
-      "normal": "Auction House"
-    },
-    "source": "Spirit Sceptre",
-    "image": "Spirit Sceptre.png"
-  },
-  "Hyperion": {
-    "requirement": "Catacombs F7 completion",
-    "methods": {
-      "ironman": "Necron’s Blade + L.A.S.R.’s Eyes",
-      "normal": "Auction House"
-    },
-    "source": "Hyperion",
-    "image": "Hyperion.png"
+    "source": "Adaptive Armor",
+    "image": "Adaptive Armor.png"
   },
   "Storm's Armor": {
     "requirement": "Catacombs F7 completion",
@@ -664,95 +385,5 @@
     },
     "source": "Mender Fedora",
     "image": "Mender Fedora.png"
-  },
-  "Adaptive Armor": {
-    "requirement": "Catacombs F3 completion",
-    "methods": {
-      "ironman": "Floor III reward chests",
-      "normal": "Auction House"
-    },
-    "source": "Adaptive Armor",
-    "image": "Adaptive Armor.png"
-  },
-  "Blood Rune": {
-    "requirement": "Runecrafting I · weapon",
-    "methods": {
-      "ironman": "Runic mobs",
-      "normal": "Auction House"
-    },
-    "source": "Runes",
-    "image": "Blood Rune.png"
-  },
-  "Lava Rune": {
-    "requirement": "Runecrafting III · bow",
-    "methods": {
-      "ironman": "Runic mobs",
-      "normal": "Auction House"
-    },
-    "source": "Runes",
-    "image": "Lava Rune.png"
-  },
-  "Slimy Rune": {
-    "requirement": "Runecrafting V · bow",
-    "methods": {
-      "ironman": "Rain Slimes or Emerald Slimes",
-      "normal": "Auction House"
-    },
-    "source": "Runes",
-    "image": "Pestilence Rune.png"
-  },
-  "Magical Rune": {
-    "requirement": "Runecrafting XII · bow",
-    "methods": {
-      "ironman": "Ender Nodes",
-      "normal": "Auction House"
-    },
-    "source": "Runes",
-    "image": "Magical Rune.png"
-  },
-  "Parkour Checkpoint": {
-    "requirement": "Social I",
-    "methods": {
-      "ironman": "Amelia · Hub",
-      "normal": "Amelia · Hub"
-    },
-    "source": "Social",
-    "image": "Heavy Weighted Pressure Plate.png"
-  },
-  "Social Display": {
-    "requirement": "Social II",
-    "methods": {
-      "ironman": "Amelia · Hub",
-      "normal": "Amelia · Hub"
-    },
-    "source": "Social",
-    "image": "Block of Gold.png"
-  },
-  "Egg Hunt": {
-    "requirement": "Social III",
-    "methods": {
-      "ironman": "Amelia · Hub",
-      "normal": "Amelia · Hub"
-    },
-    "source": "Social",
-    "image": "Egg Hunt.png"
-  },
-  "Island NPC": {
-    "requirement": "Social V",
-    "methods": {
-      "ironman": "Amelia · Hub",
-      "normal": "Amelia · Hub"
-    },
-    "source": "Social",
-    "image": "Wandering Trader Spawn Egg.png"
-  },
-  "Showcase Block": {
-    "requirement": "Social X",
-    "methods": {
-      "ironman": "Amelia · Hub",
-      "normal": "Amelia · Hub"
-    },
-    "source": "Social",
-    "image": "Glass.png"
   }
 }

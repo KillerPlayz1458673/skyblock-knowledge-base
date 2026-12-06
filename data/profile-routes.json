@@ -1,25 +1,17 @@
 {
   "Farming": {
     "normal": {
-      "Crop tools": [
-        "Rookie Hoe",
-        "Euclid's Wheat Sickle"
-      ],
-      "Armor": [
+      "Crop farming": [
         "Farmhand Armor",
         "Tater Armor",
         "Cropie Armor",
+        "Squash Armor",
         "Fermento Armor",
         "Helianthus Armor"
       ]
     },
     "ironman": {
-      "Crop tools": [
-        "Rookie Hoe",
-        "Basic Gardening Hoe",
-        "Euclid's Wheat Sickle"
-      ],
-      "Armor": [
+      "Crop farming": [
         "Farmhand Armor",
         "Haymaker Armor",
         "Sprout Armor",
@@ -33,292 +25,152 @@
   },
   "Mining": {
     "normal": {
-      "Tools": [
-        "Iron Pickaxe",
-        "Pickonimbus 2000",
-        "Titanium Drill DR-X655",
-        "Divan's Drill"
-      ],
-      "Armor": [
+      "Ore and gemstone mining": [
+        "Prospecting Armor",
+        "Glacite Armor",
+        "Sorrow Armor",
         "Armor of Divan"
       ]
     },
     "ironman": {
-      "Tools": [
-        "Iron Pickaxe",
-        "Mithril Pickaxe",
-        "Titanium Pickaxe",
-        "Titanium Drill DR-X355",
-        "Titanium Drill DR-X455",
-        "Titanium Drill DR-X555",
-        "Titanium Drill DR-X655",
-        "Divan's Drill"
-      ],
-      "Armor": [
+      "Ore and gemstone mining": [
+        "Prospecting Armor",
+        "Glacite Armor",
+        "Flamebreaker Armor",
+        "Yog Armor",
         "Armor of Divan"
-      ]
-    }
-  },
-  "Combat": {
-    "normal": {
-      "Melee": [
-        "Undead Sword",
-        "Aspect of the Dragons"
-      ],
-      "Armor": [
-        "Young Dragon Armor",
-        "Shadow Assassin Armor",
-        "Necron's Armor"
-      ],
-      "Bows": [
-        "Juju Shortbow",
-        "Terminator"
-      ]
-    },
-    "ironman": {
-      "Melee": [
-        "Undead Sword",
-        "Void Sword"
-      ],
-      "Armor": [
-        "Ender Armor",
-        "Shadow Assassin Armor",
-        "Necron's Armor"
-      ],
-      "Bows": [
-        "Juju Shortbow",
-        "Terminator"
       ]
     }
   },
   "Foraging": {
     "normal": {
-      "Axes": [
-        "Treecapitator",
-        "Decent Axe",
-        "Figstone Splitter",
-        "Helix Chopper"
-      ],
-      "Armor": [
-        "Fig Armor"
+      "Tree cutting": [
+        "Park Armor",
+        "Fig Armor",
+        "Helix Armor"
       ]
     },
     "ironman": {
-      "Axes": [
-        "Decent Axe",
-        "Fig Hew",
-        "Figstone Splitter",
-        "Helix Chopper"
-      ],
-      "Armor": [
-        "Fig Armor"
+      "Tree cutting": [
+        "Park Armor",
+        "Canopy Armor",
+        "Fig Armor",
+        "Helix Armor"
       ]
     }
   },
   "Fishing": {
     "normal": {
-      "Water rods": [
-        "Challenging Rod",
-        "Rod of Legends",
-        "Rod of the Sea"
+      "Water fishing": [
+        "Angler Armor",
+        "Shark Scale Armor"
       ],
-      "Lava rods": [
-        "Magma Rod",
-        "Hellfire Rod"
-      ],
-      "Armor": [
-        "Shark Scale Armor",
+      "Lava sea creatures": [
+        "Lava Sea Creature Armor",
         "Thunder Armor",
         "Magma Lord Armor"
       ],
-      "Trophy frogs": [
-        "Froggles"
+      "Trophy fishing": [
+        "Bronze Hunter Armor",
+        "Silver Hunter Armor",
+        "Gold Hunter Armor",
+        "Diamond Hunter Armor"
       ]
     },
     "ironman": {
-      "Water rods": [
-        "Challenging Rod",
-        "Rod of Champions",
-        "Rod of Legends",
-        "Rod of the Sea"
+      "Water fishing": [
+        "Angler Armor",
+        "Sponge Armor",
+        "Shark Scale Armor"
       ],
-      "Lava rods": [
-        "Magma Rod",
-        "Inferno Rod",
-        "Hellfire Rod"
-      ],
-      "Armor": [
-        "Shark Scale Armor",
+      "Lava sea creatures": [
+        "Lava Sea Creature Armor",
         "Thunder Armor",
         "Magma Lord Armor"
       ],
-      "Trophy frogs": [
-        "Froggles"
+      "Trophy fishing": [
+        "Bronze Hunter Armor",
+        "Silver Hunter Armor",
+        "Gold Hunter Armor",
+        "Diamond Hunter Armor"
       ]
     }
   },
   "Hunting": {
     "normal": {
-      "Lassos": [
-        "Abysmal Lasso",
-        "Everstretch Lasso"
+      "Underwater shard hunting · pressure resistance": [
+        "Snorkeling Armor",
+        "Diver's Armor",
+        "Abyssal Armor"
+      ]
+    },
+    "ironman": {
+      "Underwater shard hunting · pressure resistance": [
+        "Snorkeling Armor",
+        "Diver's Armor",
+        "Abyssal Armor"
+      ]
+    }
+  },
+  "Combat": {
+    "normal": {
+      "Melee damage": [
+        "Squire Armor",
+        "Strong Dragon Armor",
+        "Shadow Assassin Armor",
+        "Necron's Armor"
       ],
-      "Traps": [
-        "Small Huntrap",
-        "Greater Huntrap",
-        "Astral Huntrap"
+      "Kuudra melee set": [
+        "Crimson Armor"
       ]
     },
     "ironman": {
-      "Lassos": [
-        "Abysmal Lasso",
-        "Vinerip Lasso",
-        "Entangler Lasso",
-        "Everstretch Lasso"
+      "Melee damage": [
+        "Squire Armor",
+        "Ender Armor",
+        "Shadow Assassin Armor",
+        "Necron's Armor"
       ],
-      "Traps": [
-        "Small Huntrap",
-        "Medium Huntrap",
-        "Large Huntrap",
-        "Greater Huntrap",
-        "Astral Huntrap"
-      ]
-    }
-  },
-  "Enchanting": {
-    "normal": {
-      "Experiment setup": [
-        "Experimentation Table",
-        "Guardian Pet",
-        "Metaphysical Serum"
-      ]
-    },
-    "ironman": {
-      "Experiment setup": [
-        "Experimentation Table",
-        "Guardian Pet",
-        "Metaphysical Serum"
-      ]
-    }
-  },
-  "Alchemy": {
-    "normal": {
-      "Brewing": [
-        "Brewing Stand",
-        "Enchanted Sugar Cane"
-      ]
-    },
-    "ironman": {
-      "Brewing": [
-        "Brewing Stand",
-        "Sugar",
-        "Enchanted Sugar",
-        "Enchanted Sugar Cane"
-      ]
-    }
-  },
-  "Carpentry": {
-    "normal": {
-      "Crafting": [
-        "Carpentry Table",
-        "Enchanted Diamond Block"
-      ]
-    },
-    "ironman": {
-      "Crafting": [
-        "Carpentry Table",
-        "Enchanted Diamond Block"
-      ]
-    }
-  },
-  "Taming": {
-    "normal": {
-      "Training": [
-        "Rock Pet",
-        "Exp Share"
-      ]
-    },
-    "ironman": {
-      "Training": [
-        "Grandma Wolf Pet",
-        "Rock Pet",
-        "Exp Share"
+      "Kuudra melee set": [
+        "Crimson Armor"
       ]
     }
   },
   "Dungeoneering": {
     "normal": {
-      "Mage": [
-        "Bonzo's Staff",
-        "Spirit Sceptre",
-        "Storm's Armor",
-        "Hyperion"
-      ],
-      "Berserk & Archer": [
+      "Berserk and Archer": [
+        "Strong Dragon Armor",
         "Shadow Assassin Armor",
-        "Juju Shortbow",
-        "Necron's Armor",
-        "Terminator"
+        "Necron's Armor"
       ],
-      "Healer & Tank": [
-        "Mender Fedora",
+      "Mage": [
+        "Wise Dragon Armor",
+        "Storm's Armor"
+      ],
+      "Tank": [
+        "Heavy Armor",
         "Goldor's Armor"
+      ],
+      "Healer helmet": [
+        "Mender Fedora"
       ]
     },
     "ironman": {
-      "Mage": [
-        "Bonzo's Staff",
-        "Spirit Sceptre",
-        "Storm's Armor",
-        "Hyperion"
-      ],
-      "Berserk & Archer": [
+      "Berserk and Archer": [
         "Adaptive Armor",
         "Shadow Assassin Armor",
-        "Juju Shortbow",
-        "Necron's Armor",
-        "Terminator"
+        "Necron's Armor"
       ],
-      "Healer & Tank": [
-        "Mender Fedora",
+      "Mage": [
+        "Adaptive Armor",
+        "Storm's Armor"
+      ],
+      "Tank": [
+        "Heavy Armor",
         "Goldor's Armor"
-      ]
-    }
-  },
-  "Runecrafting": {
-    "normal": {
-      "Cosmetic runes": [
-        "Blood Rune",
-        "Lava Rune",
-        "Magical Rune"
-      ]
-    },
-    "ironman": {
-      "Cosmetic runes": [
-        "Blood Rune",
-        "Lava Rune",
-        "Slimy Rune",
-        "Magical Rune"
-      ]
-    }
-  },
-  "Social": {
-    "normal": {
-      "Island furnishings": [
-        "Parkour Checkpoint",
-        "Social Display",
-        "Egg Hunt",
-        "Island NPC",
-        "Showcase Block"
-      ]
-    },
-    "ironman": {
-      "Island furnishings": [
-        "Parkour Checkpoint",
-        "Social Display",
-        "Egg Hunt",
-        "Island NPC",
-        "Showcase Block"
+      ],
+      "Healer helmet": [
+        "Mender Fedora"
       ]
     }
   }
