@@ -22,7 +22,6 @@ function visit(file) {
 }
 visit('index.html');
 assert.equal(reachable.size,pages.length);
-assert.equal((read('site/skills.html').match(/class="row"/g)||[]).length,13);
 const storage=new Map();
 function run(){
   const box={dataset:{key:'normal.hub'},addEventListener(_,fn){this.change=fn}};
@@ -38,12 +37,19 @@ query.value='Deep Caverns'; query.input();
 assert.ok(results.items.some(item=>item.href==='mining.html'));
 query.value='no-such-location'; query.input();
 assert.equal(results.textContent,'No matching guides.');
-for (const skill of JSON.parse(read('data/skills.json'))) {
-  const url = 'gear-'+skill.toLowerCase()+'.html';
-  for (const hub of ['gear','skills']) assert.ok(read('site/'+hub+'.html').includes('href="'+url+'"'));
-  const html=read('site/'+url);
-  for(const marker of ['<h2>Normal</h2>','<h2>Ironman</h2>','?oldid=','0.27.3','data-key=']) assert.ok(html.includes(marker),skill+' '+marker);
+const routes=JSON.parse(read('data/profile-routes.json'));
+for (const [skill,profiles] of Object.entries(routes)) {
+  for (const [mode,groups] of Object.entries(profiles)) {
+    const file='gear-'+skill.toLowerCase()+(mode==='ironman'?'-ironman':'')+'.html';
+    const html=read('site/'+file);
+    const count=Object.values(groups).flat().length;
+    for(const hub of ['gear','skills','gear-'+mode]) assert.ok(read('site/'+hub+'.html').includes('href="'+file+'"'));
+    assert.equal((html.match(/<img /g)||[]).length,count);
+    assert.equal((html.match(/\?oldid=/g)||[]).length,count);
+    assert.equal((html.match(/data-key=/g)||[]).length,count);
+    if(mode==='ironman') assert.doesNotMatch(html,/Auction House|Bazaar ingredients/);
+  }
 }
 query.value='Everstretch'; query.input();
-assert.ok(results.items.some(item=>item.href==='gear-hunting.html'));
-console.log(pages.length+' pages reachable. Navigation, assets, anchors, 13 skills, search and persistent checklists passed.');
+assert.ok(results.items.some(item=>item.href==='gear-hunting-ironman.html'));
+console.log(pages.length+' pages reachable. Both profile routes, artwork markup, search and checklist persistence passed.');
