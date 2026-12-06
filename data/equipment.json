@@ -132,7 +132,7 @@
       "normal": "Auction House"
     },
     "source": "Pickonimbus 2000",
-    "image": "Pickonimbus 2000.png"
+    "image": "Pickonimbus 2000.gif"
   },
   "Titanium Drill DR-X355": {
     "requirement": "HotM V",
@@ -168,7 +168,7 @@
       "normal": "Auction House"
     },
     "source": "Titanium Drill DR-X655",
-    "image": "Titanium Drill DR-X655.png"
+    "image": "Titanium Drill DR-X655.gif"
   },
   "Divan's Drill": {
     "requirement": "HotM VII",
@@ -323,19 +323,10 @@
     "source": "Fig Armor",
     "image": "Fig Armor.png"
   },
-  "Prismarine Rod": {
-    "requirement": "Prismarine Shard IV recipe",
-    "methods": {
-      "ironman": "Craft · shards, crystals and string",
-      "normal": "Craft or Auction House"
-    },
-    "source": "Prismarine Rod",
-    "image": "Prismarine Rod.png"
-  },
   "Challenging Rod": {
     "requirement": "Fishing V",
     "methods": {
-      "ironman": "Fishing Outpost · rod + 8 Rusty Coins",
+      "ironman": "Junker Joel · Fishing Rod + 8 Rusty Coins",
       "normal": "Auction House"
     },
     "source": "Challenging Rod",
@@ -591,16 +582,7 @@
       "normal": "Bazaar ingredients · manual craft"
     },
     "source": "Enchanted Diamond Block",
-    "image": "Enchanted Diamond Block.png"
-  },
-  "Personal Compactor 4000": {
-    "requirement": "Storage only · no crafting XP",
-    "methods": {
-      "ironman": "Redstone VI · craft",
-      "normal": "Redstone VI · Bazaar ingredients + craft"
-    },
-    "source": "Personal Compactor 4000",
-    "image": "Personal Compactor 4000.png"
+    "image": "Enchanted Block of Diamond.png"
   },
   "Grandma Wolf Pet": {
     "requirement": "Combat pet",
@@ -627,7 +609,7 @@
       "normal": "Auction House"
     },
     "source": "Exp Share",
-    "image": "Exp Share.png"
+    "image": "Enchanted Dandelion.png"
   },
   "Bonzo's Staff": {
     "requirement": "Catacombs F1 completion",

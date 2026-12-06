@@ -137,7 +137,6 @@
     },
     "ironman": {
       "Water rods": [
-        "Prismarine Rod",
         "Challenging Rod",
         "Rod of Champions",
         "Rod of Legends",
@@ -223,18 +222,12 @@
       "Crafting": [
         "Carpentry Table",
         "Enchanted Diamond Block"
-      ],
-      "Storage": [
-        "Personal Compactor 4000"
       ]
     },
     "ironman": {
       "Crafting": [
         "Carpentry Table",
         "Enchanted Diamond Block"
-      ],
-      "Storage": [
-        "Personal Compactor 4000"
       ]
     }
   },
