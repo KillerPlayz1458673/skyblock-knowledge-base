@@ -36,7 +36,10 @@ Start at the first incomplete milestone. Activities can overlap; do not max a sk
 
 ## Parallel progression and spending rules
 
-1. Reserve coins for required fees, dungeon reward chests, Forge and planned crafts before discretionary spending.\n2. Assign minions to time-gated or tedious materials rather than solely coin value.\n3. Maintain a bill of materials for each major craft; retain intermediate equipment until its upgrade path is checked.\n4. Use NPC-sale income, not Bazaar market valuations, for cash-flow projections.
+1. Reserve coins for required fees, dungeon reward chests, Forge and planned crafts before discretionary spending.
+2. Assign minions to time-gated or tedious materials rather than solely coin value.
+3. Maintain a bill of materials for each major craft; retain intermediate equipment until its upgrade path is checked.
+4. Use NPC-sale income, not Bazaar market valuations, for cash-flow projections.
 
 ## Recurring activities
 
@@ -47,9 +50,9 @@ Start at the first incomplete milestone. Activities can overlap; do not max a sk
 | Before major grind | Verify requirements, required gear, reserves and next milestone; compare alternatives. |
 | Weekly review | Check accessory bag, missing collections, SkyBlock XP tasks, museum opportunities and bottlenecks. |
 
-## Account-wide milestones to develop
+## Account-wide progression guides
 
-Accessory acquisition order; minion slot and fuel progression; collection priorities; pets and equipment; museum; Rift; bestiary; SkyBlock XP; mayor/event routing. These require dedicated research before precise stage thresholds are finalized. Use Accessory Power (formerly Magical Power) terminology.
+Use the [account-wide systems index](../../systems/) for accessories, pets, equipment, minions, collections, Museum, Rift, Bestiary, SkyBlock Levels, economy, events and recurring activities. These guides are published; quantitative stage thresholds remain subject to validation.
 
 ## Linked skill guides
 
