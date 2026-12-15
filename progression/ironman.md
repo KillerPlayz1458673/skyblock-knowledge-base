@@ -11,6 +11,10 @@ permalink: /progression/ironman/
 
 Start at the first incomplete milestone. Activities can overlap; do not max a skill simply to move to the next row. Check actual item, location and floor requirements before purchasing or grinding. All equipment must be earned through permitted Ironman sources; do not assume Bazaar or Auction House purchases.
 
+## Profile restrictions and permitted exceptions
+
+Ordinary Bazaar purchases/sales, Auction House equipment purchases and trading outside your co-op are unavailable. The Special Bazaar permits instant Booster Cookie purchases; the Auction House permits eligible cosmetic purchases. Gifts may be received from other Ironman players. Ironman Shen's Auction is separate from the ordinary auction. Budget NPC purchases, dungeon chests, Kat and Forge fees from actual liquid coins; do not assume market-priced materials can be sold. [Ironman rules](https://hypixelskyblock.minecraft.wiki/w/Ironman).
+
 ## Roadmap
 
 | Stage | Priority actions | Exit milestone |
@@ -79,4 +83,4 @@ Measure active minutes, net coins per hour, XP per hour, unlock dependencies and
 - [Community ultimate guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Ultimate_Guide)
 - [2026 Ironman community guide (WIP)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
-Community routes are hypotheses, not proof of optimality. Detailed loadouts remain in the skill guides; individual skill and dungeon files are unchanged.
+Community routes are hypotheses, not proof of optimality. Detailed loadouts remain in the skill guides; consult the current linked skill and dungeon files.
