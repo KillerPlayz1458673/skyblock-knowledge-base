@@ -37,7 +37,7 @@ Earn all gear and materials yourself; NPC purchases and earned dungeon rewards r
 | Tier | Suggested loadout and readiness |
 |---|---|
 | 1 | Use earned Dragon/Shadow Assassin or Ender in End, Void Sword/AOTD; grind T1 to Enderman 3 for Voidedge. |
-| 2 | Craft Voidedge; use earned Dragon pieces + healing helmet if eligible, Epic Enderman from Enderman drops/upgrades; craft healing tools. Grind T2 to Enderman 4; T1 fallback if deaths recur. |
+| 2 | Craft Voidedge; use earned Dragon pieces + healing helmet if eligible, Common Enderman from Enderman drops, upgraded to Epic via Kat; craft healing tools. Grind T2 to Enderman 4; T1 fallback if deaths recur. |
 | 3 | Craft all four Final Destination pieces; accumulate kills on ordinary Endermen before bosses. Voidedge until Vorpal at 5. Use earned Necromancer Sword or Reaper Scythe if available; otherwise Soulcry and practice shield timing. |
 | 4 | Craft Atomsplit at 6; farm armor kills to improve defense, acquire Atonement and Mana Flux. Use earned dungeon souls for hitshields and Epic Enderman. Farm T4 to 7 and core; prepare Terminator materials in parallel. |
 
@@ -48,6 +48,10 @@ Earn all gear and materials yourself; NPC purchases and earned dungeon rewards r
 ## Mechanics and fight execution
 
 Hitshields require hits rather than raw damage; use katana ability and legal necromancy summons as appropriate. Retrieve thrown Yang Glyph beacons immediately. Look at Nukekubi heads to remove them. T4 adds rotating radiation beams: move through safe gaps and do not chase damage during invulnerability. T4 shields recur at spawn, 140M and 70M HP; each needs 100 hits. Keep mana for healing, shield tools and movement.
+
+## Pet acquisition checkpoint
+
+Since 0.28, ordinary Enderman pet drops are Common. To reach Epic, reserve 48 Enchanted Ender Pearls and 8 Absolute Ender Pearls across the three Kat steps, plus base fees totaling 400,000 coins and 31 hours of base waiting time. Pet-level discounts may reduce fees. Start Kat early, but do not postpone all Slayer progression while waiting if your existing pet is sufficient. [Official 0.28 pet changes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/).
 
 ## When to move up
 
