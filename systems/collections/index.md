@@ -1,0 +1,51 @@
+---
+title: Collections
+permalink: /systems/collections/
+---
+
+# Collections
+
+> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+[All system guides](../index.md)
+
+## Priority map
+Collection progress unlocks recipes and systems; purchasing materials normally does not itself grant collection credit. Use self-gathered or eligible minion outputs. Check collection menus for exact live thresholds.
+| Resource | Reason to prioritize | Method |
+|---|---|---|
+| Copper | Golemforge chapters and Autostep | Mine Golemforge veins; IV for Autostep |
+| Iron, gold | Chapter progression, equipment and crafts | Golemforge, then minions or mining |
+| Redstone | Accessory capacity and compactor progression | Deep Caverns chapter then redstone minions |
+| Cobblestone | Super Compactor 3000 at X | Mine or cobblestone minion |
+| Coal | Fuel and mining progression | Mining and minions |
+| Diamond | Speckled equipment and later crafts | Diamond chapter, minions |
+| Emerald | Talisman of Coins and collection rewards | Slimehill chapter |
+| Wheat, carrot, potato | Farming recipes, visitor supplies | Garden |
+| Sugar cane | Alchemy materials and recipes | Garden |
+| Ender pearl | End-related recipes and mobility progression | End mobs/minion |
+| Quartz, gravel, ice | Specialized crafts and gear dependencies | Relevant islands or minions |
+| Lily pad, fish, prismarine | Fishing upgrades | Fishing and sea creatures |
+| Wood families | Foraging tools and recipes | Follow Galatea/foraging guide |
+## Standard route
+Unlock cheap recipes when they gate personal crafting or progression. Buy materials for allowed crafts only after checking collection requirements. Rotate minions from redstone to unmet unlocks; do not grind a max collection simply because the product is expensive.
+## Ironman route
+Keep a recipe ledger: target item, collection gate, raw amount, enchanted conversion, stored amount, deficit and source. Assign minions to the slowest passive deficit; gather fast materials actively. Preserve rare drops until all likely upgrades are reviewed.
+## Completion workflow
+Filter incomplete collections in the menu, group by location, use a compatible fortune setup and claim rewards. Stop each resource at the next useful gate unless completing XP goals. Revisit new collections after updates. A full exact tier-by-tier catalogue is delegated to the linked live collection table.
+
+## Related guides
+
+- [All account-wide systems](../index.md)
+- [Standard master progression draft](../../progression/standard.md)
+- [Ironman master progression draft](../../progression/ironman.md)
+
+## Sources
+
+- [Collections](https://hypixelskyblock.minecraft.wiki/w/Collections)
+- [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions)
+- [Tutorial:Ultimate Guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Ultimate_Guide)
+- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+- [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
+
+Use official released changes over stale wiki entries. Live prices, rates, and personal progression data are not verified in this edition.
