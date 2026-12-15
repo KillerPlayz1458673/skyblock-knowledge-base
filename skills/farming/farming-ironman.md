@@ -131,7 +131,7 @@ Do not build a permanent private-island crop farm for profit: Farming Fortune is
 | Resource | Primary use | Early priority |
 |---|---|---|
 | Garden XP | New Garden levels | Claim low milestones across crops, serve affordable visitors |
-| Garden shop currency (Brass in current tool/vacuum tables; Copper in older pages) | SkyMart, crop upgrades | Reserve for primary tool and infrastructure |
+| Brass (called Copper before 0.28) | SkyMart, crop upgrades | Reserve for primary tool and infrastructure |
 | Compost | Plots and upgrades | Keep Composter fueled if resources justify it |
 | Sowdust | Garden Chips | Earn through farming and Greenhouse; invest in active objective |
 | Jacob's Tickets and medals | Anita and contest-related progression | Save for useful upgrades and cap increases |
@@ -682,3 +682,4 @@ Research accessed December 15, 2026. Official release notes take precedence for 
 - Current pages are inconsistent about the shop currency label (Brass versus Copper); the guide uses shop currency when quoting a budget. Confirm live wording and balances. Some armor index pages conflict with individual recipes; individual recipes take precedence.
 - Remaining limitations: not live-play-tested; not every tool recipe, equipment slot cost, advanced mutation layout, event reward threshold or pet acquisition has been independently checked. Linked references cover these instead of guessed numbers. No live NPC price snapshot was taken; no guaranteed profit claims. Ironman routes were checked against profile restrictions and flower bootstrap pages. Community Ironman advice was used for context, not as an authoritative recipe source.
 - Recommendations prioritize early Greenhouse activation, affordable permanent upgrades and measured yield. Creator and community advice differs on when to specialize; these are proposed priorities, not game requirements.
+- [Official SkyBlock 0.28 release notes — Garden currency renamed Brass](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
