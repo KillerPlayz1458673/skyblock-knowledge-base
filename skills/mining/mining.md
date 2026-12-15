@@ -10,6 +10,17 @@ permalink: /skills/mining/normal/
 
 > For practical builds, routes and reward-specific bonuses for all three powders, see the [Powder Mining how-to guide](../powder/).
 
+
+## Related Mining activity guides
+
+- [Commissions and HOTM XP](activities/commissions.md)
+- [Crystal Nucleus runs](activities/crystal-nucleus.md)
+- [Gemstone mining](activities/gemstone-mining.md)
+- [Ore and Dwarven metal mining](activities/ore-mining.md)
+- [Glacite Tunnels and Mineshafts](activities/mineshafts.md)
+- [Fossil excavation](activities/fossil-excavation.md)
+- [Mining events and Fiesta](activities/mining-events.md)
+
 ## Quick start — what should I do next?
 
 Find your first unfinished stage in the table. Follow the matching section, and skip optional purchases that do not help your next objective. If you already have HOTM 7, focus on powder before buying expensive endgame gear. If HOTM 10, choose a mining method and fund its specific perks before chasing max gear.
