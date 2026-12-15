@@ -118,16 +118,16 @@ Initial review means content was fetched and reviewed in full or by excerpt/head
 | `skills/hunting/hunting-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/hunting/hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/hunting/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/commissions.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/commissions.md` | Content screen | Pending | Calculated models added; measured benchmarks pending | Pending |
 | `skills/mining/activities/crystal-nucleus.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/mining/activities/fossil-excavation.md` | Content screen | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/gemstone-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/gemstone-mining.md` | Content screen | Pending | Calculated models added; measured benchmarks pending | Pending |
 | `skills/mining/activities/mineshafts.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/mining/activities/mining-events.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/mining/activities/ore-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/mining/mining-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `skills/mining/mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/powder-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/powder-mining.md` | Content screen | Pending | Calculated models added; measured benchmarks pending | Pending |
 | `systems/accessories/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `systems/bestiary/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 | `systems/collections/index.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
@@ -152,3 +152,7 @@ Mining → Farming → Fishing → Foraging → Hunting → Combat and Slayers �
 - Corrected current Garden currency (Brass), Vampire boss HP and Slayer XP, Wolf equipment and reward gates, Super Compactor collection gate, Drain/Life Steal guidance across combat and dungeon pages, and stale Foraging references to existing Hunting guides.
 - Selected values corroborated against official patch notes and wiki mechanics tables. This is not exhaustive item-by-item source verification; all final acceptance gates remain open. No measured gameplay rates were invented. Rendered-link testing and quantitative route optimization remain pending.
 - API integration, hosting, and deferred guide additions remain outside scope.
+
+## Phase 2 kickoff — 2026-12-15
+
+Phase 1 baseline accepted for advancement by the user; unresolved factual claims remain open, not certified. Phase 2 begins with Mining. Three pages now contain documented-input calculations: commission cycle break-even and daily HOTM XP, gemstone speed/Fortune/Pristine comparisons, and powder time-to-goal and investment models. A pre-0.28 short community powder report is explicitly low-confidence and not a sustained benchmark. Remaining Mining pages and all other categories still need Phase 2 work. No API integration or hosting changes. Sources are linked in the modified pages.
