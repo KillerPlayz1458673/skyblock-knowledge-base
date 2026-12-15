@@ -59,6 +59,22 @@ Pristine increases the quality of gemstone drops; fortune increases yield. Gemst
 
 Profit/hour = (realized sales − consumables and fees) / total hours. Compare NPC proceeds separately for Ironman; reserve gemstones for chambers, drill parts and perfect gemstones first. No static profit ranking is guaranteed.
 
+## Phase 2 — speed, Fortune and Pristine comparisons
+
+The [Mining Speed reference](https://hypixelskyblock.minecraft.wiki/w/Mining_Speed) gives raw break ticks = round(30 × block strength / effective Mining Speed), subject to the four-tick softcap and separate instant-break threshold. For ordinary non-instant blocks, model cycle seconds = 0.05 × max(4, raw ticks) + overhead seconds. Include movement, latency and refuel downtime separately. A sufficient integer speed to reach target t ≥ 4 is floor(30 × strength / (t + 0.5)) + 1; check the live block threshold and effective buffs. Do not extrapolate the four-tick model to instant mining.
+
+The [Pristine reference](https://hypixelskyblock.minecraft.wiki/w/Pristine) models expected rough-equivalent yield per block as base drops × (1 + 0.79 × Pristine) × (1 + applicable Fortune/100). Fortune here includes Mining and Gemstone Fortune. This is an expectation, not a guaranteed drop. Model valid spread and special effects separately.
+
+| Example change | Relative expected output, other inputs unchanged |
+|---|---:|
+| 6 ticks → 5 ticks, zero overhead | +20.0% |
+| 6 ticks → 5 ticks, 0.10 s overhead | +14.3% |
+| Fortune 1000 → 1100 | +9.1% |
+| Pristine 10 → 11 | +8.9% |
+
+At 1,000 Fortune, Pristine 10 and 6 ticks with 0.10 s overhead, a true one-tick improvement beats either listed stat increase in isolation. If extra speed fails to cross a breakpoint, its direct break-time gain is zero. Choose cheaper upgrades by incremental output, then include actual costs and uptime in the later market model. Use the same yield equation for Ironman recipe deficits rather than market revenue. These are calculated scenarios, not live benchmarks.
+
+
 ## Sources
 
 - [Gemstones and block requirements](https://hypixelskyblock.minecraft.wiki/w/Gemstone)
