@@ -16,7 +16,7 @@ Build each minion's indicated work area, typically 5×5 for basic resource minio
 |---|---|---|
 | First slots | Redstone, cobblestone, coal | Redstone, cobblestone, coal; add iron/gold for crafts |
 | Growing | Cheap unique tiers, redstone until bag goal, then compare output | Rotate collection minions: emerald, quartz, gravel, ice, ender pearl, animal drops as needed |
-| Established | Super Compactor 3000 + appropriate fuel, compare sale routes | Craft compactors from Cobblestone X; prioritize long material grinds and fuel supplies |
+| Established | Super Compactor 3000 + appropriate fuel, compare sale routes | Craft compactors from Cobblestone IX; prioritize long material grinds and fuel supplies |
 | Advanced | Compare slime, sheep, tarantula, or other candidates using current net prices | Maintain ice, iron, gold, quartz or other minions against actual recipe deficits; use passive NPC revenue only if resources covered |
 | Endgame | Upgrade tiers and fuel only when payback beats alternatives | Finish unique tiers and collections; dedicate slots to major craft bottlenecks |
 ## Upgrade loadouts
@@ -33,7 +33,7 @@ All slots operating, no capacity loss, free slot upgrades queued where available
 
 ## December 15 mechanics audit
 
-Start with five slots; the documented maximum is 32 including Elizabeth upgrades. Compactor unlocks at Cobblestone V; Super Compactor 3000 at X (70,000 collection on the wiki). Automated shipping activates only after internal and attached storage fill. Check current collection thresholds after 0.28.
+Start with five slots; the documented maximum is 32 including Elizabeth upgrades. Compactor unlocks at Cobblestone V; Super Compactor 3000 at IX after 0.28; verify the revised collection XP threshold in the live menu. Automated shipping activates only after internal and attached storage fill. Check current collection thresholds after 0.28.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
 
