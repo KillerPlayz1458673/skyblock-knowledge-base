@@ -5,7 +5,7 @@ permalink: /systems/skyblock-levels/
 
 # SkyBlock Levels
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -27,6 +27,12 @@ Record task, remaining requirement, XP reward, active minutes, waiting time, coi
 ## Exit checklist
 Every feasible low-effort task reviewed; remaining high-cost and time-gated tasks queued. No dedicated Taming, Runecrafting, Carpentry or Social progression is included.
 
+## December 15 mechanics audit
+
+100 XP equals one level; the eight Rift charms total 800 XP. Jacobus purchases no longer directly grant XP after 0.27.3. Use live task totals rather than copying pre-update maximum levels. Track skill XP separately from SkyBlock XP.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -38,7 +44,7 @@ Every feasible low-effort task reviewed; remaining high-cost and time-gated task
 - [SkyBlock Levels](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Levels)
 - [SkyBlock Guide](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide)
 - [SkyBlock Guide/Tasks/Skilled](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide/Tasks/Skilled)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
