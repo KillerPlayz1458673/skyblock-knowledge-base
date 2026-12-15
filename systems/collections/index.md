@@ -5,7 +5,7 @@ permalink: /systems/collections/
 
 # Collections
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -33,6 +33,12 @@ Keep a recipe ledger: target item, collection gate, raw amount, enchanted conver
 ## Completion workflow
 Filter incomplete collections in the menu, group by location, use a compatible fortune setup and claim rewards. Stop each resource at the next useful gate unless completing XP goals. Revisit new collections after updates. A full exact tier-by-tier catalogue is delegated to the linked live collection table.
 
+## December 15 mechanics audit
+
+0.28 changed Redstone II to Personal Mining Compactor, V to Enchanted Redstone Block, VI to Redstone Repulsor, VIII to Magnetic Talisman. Emerald III gives Ore Laser and enchanted emerald, IV Slimerald, V Emerald Talisman, VI Trade Token, VII Emerald Ring and Personal Bank access. Personal Bank upgrades now use emeralds. Review the released patch before relying on older collection tables.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -44,7 +50,7 @@ Filter incomplete collections in the menu, group by location, use a compatible f
 - [Collections](https://hypixelskyblock.minecraft.wiki/w/Collections)
 - [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions)
 - [Tutorial:Ultimate Guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Ultimate_Guide)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
