@@ -28,6 +28,10 @@ Build each minion's indicated work area, typically 5×5 for basic resource minio
 - Premium: compare Flycatcher, better fuel and higher tiers by incremental production, not prestige.
 ## Measurement
 Collect after a known interval; record every output, fuel cost, sell price and overflow. Net daily profit = realizable output value minus consumables and fees. Payback days = setup cost / extra daily profit versus current setup. For Ironman use time saved and recipe deficits, not Bazaar value. Check whether compaction changes the best sale form.
+## Early fuel and collection dependency
+
+The 0.28 Coal collection changes moved Enchanted Lava Bucket to Coal VII. Work toward that gate while building redstone and cobblestone collections; use cheaper compatible fuel meanwhile. Enchanted Charcoal is now made from Charcoal and is no longer a sensible default without comparing actual replacement cost. [Official 0.28 release](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/).
+
 ## Exit checklist
 All slots operating, no capacity loss, free slot upgrades queued where available, collection targets recorded, and each expensive upgrade justified. Recheck prices before buying a full fleet; no static best-profit ranking is asserted.
 
