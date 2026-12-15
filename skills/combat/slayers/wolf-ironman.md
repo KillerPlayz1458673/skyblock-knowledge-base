@@ -40,7 +40,7 @@ Earn all gear and materials yourself; NPC purchases and earned dungeon rewards r
 | 1 | Use earned melee and armor; collect Wolf Teeth, do not wait for a rare pet. |
 | 2 | Craft Radiant and Edible Mace as eligible; retain teeth and iron. |
 | 3 | Use Edible Mace; craft Armor of the Pack at Wolf 3. Reserve 12 Wolf Teeth and 64 Enchanted Iron for Shaman at Wolf 4. |
-| 4 | Craft Shaman and Mana Flux at Wolf 4; use Armor of the Pack until Mastiff at Wolf 5. Use Shaman until Pooch is unlocked; Overflux and its capacitor unlock at Wolf 6. Retain Gold Teeth and farm T4 to Wolf 7. |
+| 4 | Craft Shaman and Mana Flux at Wolf 4 (Mana Flux requires 16 Gold Teeth); use Armor of the Pack until Mastiff at Wolf 5. Use Shaman until Pooch is unlocked; Overflux and its capacitor unlock at Wolf 6. Retain Gold Teeth and farm T4 to Wolf 7. |
 | 5 | Use self-crafted Pooch/Mastiff and highest orb; farm T5 for Packmaster Shard, Wolfhound upgrades and Plasma Nucleus. Keep Overflux Capacitors for both orb recipes. |
 
 ## Upgrade order and build details
@@ -50,6 +50,10 @@ Earn all gear and materials yourself; NPC purchases and earned dungeon rewards r
 ## Mechanics and fight execution
 
 Do not use outdated 2M-health T4 assumptions. Dodge Ferocious Charge; Bloodfrenzy punishes repeated hits and killing pups, so handle adds deliberately. T5: identify the possessed Alpha Chief and kill that one to open a damage window; killing an unpossessed chief is penalized. At two-thirds health possession is harder to track; at one-third the boss enters Polterage and attacks directly. Prioritize survival and telegraphs over damage greed.
+
+## Current recipe dependencies
+
+The final 0.28 recipe adjustments supersede earlier bullets in the same patch notes: Armor of the Pack uses ordinary Wolf Teeth (512 for the set), not Gold Teeth. Armor of Growth is unlocked at Dark Wood Logs VI and needs 384 Enchanted Dark Oak Logs for the set. Reserve 256 Enchanted Fig Logs for the Mastiff set; the Pooch upgrade also requires two Grizzly Salmon and 32 Figstones. Mana Flux needs 16 Gold Teeth. Pooch is a Wolf VI target. Start these cross-skill materials while leveling Wolf rather than waiting until the unlock. See the official 0.28 release notes below; verify remaining recipe components at crafting time.
 
 ## When to move up
 
