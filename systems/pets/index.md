@@ -5,7 +5,7 @@ permalink: /systems/pets/
 
 # Pets
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -28,6 +28,12 @@ Use matching skill XP; compare conditional Growth Boost items with performance i
 ## Exit milestones
 One leveled activity pet → correct rarity for key ability → specialized pet presets → rare luxury upgrades and pet score completion. Taming mechanics are covered only as they affect pets; no separate Taming guide.
 
+## December 15 mechanics audit
+
+0.28: buy Common Rock at the Rock Petting Zoo; mining milestones no longer award it. Catch a Common Sea Walker for Angler Marvin to obtain Common Dolphin; progress Hub Fishing Challenges to the Massive Dolphin Charm from Mythic Water Hydra. Old Sea Creature milestones are removed. Diana's Frenzied Growth grants +25 Pet Growth when active. Golden Dragon and Ender Dragon no longer provide their former Magic Find bonuses after 0.27.3.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -39,7 +45,7 @@ One leveled activity pet → correct rarity for key ability → specialized pet 
 - [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets)
 - [Kat](https://hypixelskyblock.minecraft.wiki/w/Kat)
 - [Fann](https://hypixelskyblock.minecraft.wiki/w/Fann)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
