@@ -5,7 +5,7 @@ permalink: /skills/combat/slayers/spider/
 
 # Spider Slayer — Tarantula Broodfather
 
-> Version 1.0 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
 
@@ -31,44 +31,47 @@ Spider's Den early; Burning Desert Flaming Spiders on Crimson Isle once accessib
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Tier-by-tier loadouts
+## Main profile — tier-by-tier loadouts
 
-| Tier | Recommended progression setup |
+AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
+
+| Tier | Suggested loadout and readiness |
 |---|---|
-| 1 | Void Sword / Ender / Enderman |
-| 2 | AOTD or Void Sword / Dragon or Ender / Lion |
-| 3 | Recluse Fang or Scorpion Foil when eligible / Dragon or Tarantula / Tarantula pet |
-| 4 | Scorpion Foil or upgraded spider weapon / Tarantula chestplate with strong physical armor / Tarantula; Spider Shortbow |
-| 5 | Sting-line weapon when eligible / Tarantula or Primordial chestplate with damage armor / Tarantula; upgraded shortbow |
+| 1 | Void Sword + Fierce Hardened Diamond/Glacite or Dragon; Enderman; 100 AP |
+| 2 | AOTD or Void Sword + Strong Dragon; Lion; Wand of Healing; 150 AP |
+| 3 | AOTD + Strong Dragon or Shadow Assassin; Dragon Shortbow for eggs, then Spider Shortbow at Spider 3; Lion; 250 AP |
+| 4 | Tarantula Fang (Spider 4), full Tarantula Armor with accumulated kills; Epic Tarantula; Spider Shortbow, Restoration and Mana Flux; 300–450 AP. Scorpion Foil at 6. |
+| 5 | Scorpion Foil + full Tarantula Armor or damage armor with anti-healing support; Epic/Legendary Tarantula; Spider Shortbow, Restoration/Atonement, Mana Flux, Florid; 450–650 AP. Upgrade to eligible Primordial gear after drops. |
 
-**Shared support:** aim for reliable critical hits on physical builds, improve Accessory Power, balance Strength/Crit Damage, use appropriate mob-type enchants and sustain (Syphon when applicable), healing wand, orb and instant healing as unlocked. Ancient/Fabled or Withered are options when eligible, not mandatory. Bring mobility, adequate mana and arrows if needed. Use the highest affordable relevant healing tools rather than purchasing every intermediate weapon. Do not buy gear before its use requirement.
+## Ironman — tier-by-tier acquisition and loadouts
+
+| Tier | Suggested loadout and readiness |
+|---|---|
+| 1 | Use earned early melee and Glacite/Hardened Diamond; save webs. |
+| 2 | Continue earned Dragon/Glacite and Void Sword; avoid waiting for AOTD RNG. |
+| 3 | Use Dragon Shortbow from End quest for eggs; farm T3 for Spider Catalysts and craft Spider Shortbow at Spider 3. |
+| 4 | Craft Tarantula Fang and armor at Spider 4, accumulate armor kills; craft Scorpion Foil at 6 with Fang, 32 Tarantula Silk and 8 Tarantula Catalysts. |
+| 5 | Use self-crafted Foil and Tarantula set, Epic Tarantula if obtained, Spider Shortbow, healing wand/orb. Earn Primordial upgrades from T5 rather than requiring them for first clear. |
+
+## Upgrade order and build details
+
+**Equipment priority:** Spider Shortbow → Tarantula Fang → Tarantula Armor (build kills) → Scorpion Foil → eligible Primordial upgrades. Use Bane of Arthropods, sustained-hit enchants and available attack speed; keep a quiver stocked. For T5, the November budget community route uses full Tarantula Armor, Epic Tarantula, a healing wand and Mana Flux; it is a survivability-oriented example, not a guaranteed minimum. The Primordial belt is a later account-wide Slayer upgrade.
 
 ## Mechanics and fight execution
 
 Counter healing reduction with Tarantula pet/chestplate and avoid stacked venom. Higher tiers spawn Egg Sacs: destroy with shortbow before hatching; handle bats with physical attacks rather than magic. T5 adds the Conjoined Brood, so conserve healing and bow ammunition for the second phase. Duplex can help Egg Sac damage if available.
 
-## Progression checklist
+## When to move up
 
-- [ ] Unlock the quest and clear Tier I.
-- [ ] Learn each newly introduced mechanic on its first tier.
-- [ ] Obtain the relevant specialist weapon and defensive tools as unlocked.
-- [ ] Establish at least five consecutive successful solo clears before committing to bulk quests.
-- [ ] Upgrade damage only after eliminating recurring deaths, mana shortages and failed mechanics.
-- [ ] Select the highest eligible tier that actually advances your desired reward.
-
-## Normal profile purchase priorities
-
-Buy inexpensive guaranteed upgrades first, then specialist gear as it unlocks. Compare total setup cost, including reforges, enchantments and healing. Reuse Combat gear where possible. Avoid investing heavily into transitional armor. For Vampire, use the Rift-specific acquisition route instead of assuming Auction House access to local equipment.
-
-## Ironman acquisition route
-
-Retain Tarantula Web, Flint and Spider/Tarantula Catalysts. Farm T3 for three Spider Catalysts for Spider Shortbow; do not assume higher tiers are better for this drop. Craft Tarantula pieces as useful, then progress to Primordial items only after earning prerequisites and drops. Spider/Tarantula minions can support materials.
+- Clear the previous tier and verify the next tier gate at Maddox.
+- Obtain the next available specialist upgrade in the tables above; never require a reward from an inaccessible tier.
+- Test five solo clears with enough healing and time remaining. If unreliable, repeat the previous tier for XP/materials instead.
 
 ## Reward targets and RNG meter
 
 Prioritize spider accessories and bow, then level 7 for T5. Digested Mosquito, Vial of Venom and Primordial/Paragon Shards are longer-term goals; check tier and level eligibility.
 
-Set your RNG meter only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
+If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
 ## Efficiency and troubleshooting
 
@@ -82,5 +85,8 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer)
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [November 2026 budget guide](https://hypixel.net/threads/budget-guide-to-tarantula-broodfather.6169717/)
+
+- [Additional loadout or item reference](https://hypixel.net/threads/budget-guide-to-tarantula-broodfather.6169717/)
+- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Scorpion_Foil)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

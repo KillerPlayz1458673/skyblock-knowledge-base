@@ -5,7 +5,7 @@ permalink: /skills/combat/slayers/wolf/
 
 # Wolf Slayer — Sven Packmaster
 
-> Version 1.0 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
 
@@ -31,44 +31,47 @@ Ruins or Howling Cave early; investigate the new Moonglade Marsh wolf area after
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Tier-by-tier loadouts
+## Main profile — tier-by-tier loadouts
 
-| Tier | Recommended progression setup |
+AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
+
+| Tier | Suggested loadout and readiness |
 |---|---|
-| 1 | Void Sword / Ender or Dragon / Lion |
-| 2 | AOTD / Dragon / Lion or Wolf |
-| 3 | Shaman Sword with Mastiff when eligible, or strong general melee / Wolf |
-| 4 | Pooch Sword with Mastiff when eligible or Necron/Crimson melee / Wolf or Lion; Mana Flux |
-| 5 | Pooch + Mastiff budget route or advanced physical gear / Wolf or damage pet; strong healing and orb |
+| 1 | Void Sword or AOTD + Strong Dragon; Lion; Wand of Healing; 150 AP |
+| 2 | AOTD or Edible Mace when unlocked + Strong Dragon; Wolf; Radiant Orb; 200–300 AP |
+| 3 | Shaman Sword + Armor of the Pack (Wolf 3) or Strong Dragon; Wolf; Radiant/Mending; 300–400 AP |
+| 4 | Shaman + Mastiff (Wolf 4) initially; Pooch Sword and Mana Flux/Overflux once eligible; Wolf; Restoration; 400–550 AP |
+| 5 | Pooch Sword + Mastiff, Wolf pet, Mana Flux or Overflux, Atonement and Florid; 500–800 AP. Advanced: Wolfhound Armor when eligible or tested Crimson build with Pooch for Bonk. |
 
-**Shared support:** aim for reliable critical hits on physical builds, improve Accessory Power, balance Strength/Crit Damage, use appropriate mob-type enchants and sustain (Syphon when applicable), healing wand, orb and instant healing as unlocked. Ancient/Fabled or Withered are options when eligible, not mandatory. Bring mobility, adequate mana and arrows if needed. Use the highest affordable relevant healing tools rather than purchasing every intermediate weapon. Do not buy gear before its use requirement.
+## Ironman — tier-by-tier acquisition and loadouts
+
+| Tier | Suggested loadout and readiness |
+|---|---|
+| 1 | Use earned melee and armor; collect Wolf Teeth, do not wait for a rare pet. |
+| 2 | Craft Radiant and Edible Mace as eligible; retain teeth and iron. |
+| 3 | Craft Shaman from Edible Mace, 12 Wolf Teeth and 64 Enchanted Iron; craft Armor of the Pack using Armor of Growth, mutton and Gold Teeth. |
+| 4 | Craft Mastiff at 4; use Shaman until Pooch is unlocked. Craft Mana Flux when eligible; retain Gold Teeth and farm T4 to Wolf 7. |
+| 5 | Use self-crafted Pooch/Mastiff and highest orb; farm T5 for Packmaster Shard, Wolfhound upgrades and Plasma Nucleus. Keep Overflux Capacitors for both orb recipes. |
+
+## Upgrade order and build details
+
+**Patch 0.28:** Bonk on Edible Mace/Shaman/Pooch reduces Bloodfrenzy and interrupts Howl. Keep the appropriate specialist weapon even if another melee weapon has higher sheet damage. Armor of the Pack is now the earlier defensive set. Tune Crit Damage for Mastiff and check the current Furball power distribution. Sven Minion unlocks at Wolf 4 and produces leather, mutton and gold, not teeth. Plasmaflux now requires Overflux, another Overflux Capacitor, Plasma Nucleus, 128 Helixis and 128 Gold Teeth. Plasma Nucleus comes from T5; RNG Meter was disabled initially, check Maddox for reactivation. Obtain Packmaster attribute for Slayer Fragment drops from T4/T5 minibosses; fragment upgrades are post-progression, not starter gear.
 
 ## Mechanics and fight execution
 
 Do not use outdated 2M-health T4 assumptions. Dodge Ferocious Charge; Bloodfrenzy punishes repeated hits and killing pups, so handle adds deliberately. T5: identify the possessed Alpha Chief and kill that one to open a damage window; killing an unpossessed chief is penalized. At two-thirds health possession is harder to track; at one-third the boss enters Polterage and attacks directly. Prioritize survival and telegraphs over damage greed.
 
-## Progression checklist
+## When to move up
 
-- [ ] Unlock the quest and clear Tier I.
-- [ ] Learn each newly introduced mechanic on its first tier.
-- [ ] Obtain the relevant specialist weapon and defensive tools as unlocked.
-- [ ] Establish at least five consecutive successful solo clears before committing to bulk quests.
-- [ ] Upgrade damage only after eliminating recurring deaths, mana shortages and failed mechanics.
-- [ ] Select the highest eligible tier that actually advances your desired reward.
-
-## Normal profile purchase priorities
-
-Buy inexpensive guaranteed upgrades first, then specialist gear as it unlocks. Compare total setup cost, including reforges, enchantments and healing. Reuse Combat gear where possible. Avoid investing heavily into transitional armor. For Vampire, use the Rift-specific acquisition route instead of assuming Auction House access to local equipment.
-
-## Ironman acquisition route
-
-Keep Wolf Teeth for Golden Teeth and orb recipes; there is no wolf minion. Farm ordinary wolves and stable tiers for materials. Build Mastiff/Shaman or Pooch when eligible, saving critical damage for Mastiff synergy. Reserve rare Overflux Capacitor for your own orb. A December 8 community demonstration used Mastiff, Pooch, Mana Flux, healing wand, Florid Zombie Sword and level 100 Wolf; its 500 AP setup had substantial attributes, so do not treat it as a universal minimum.
+- Clear the previous tier and verify the next tier gate at Maddox.
+- Obtain the next available specialist upgrade in the tables above; never require a reward from an inaccessible tier.
+- Test five solo clears with enough healing and time remaining. If unreliable, repeat the previous tier for XP/materials instead.
 
 ## Reward targets and RNG meter
 
-Radiant → Mana Flux → Overflux → Plasmaflux as eligible. Recent patch changed multiple reward gates: consult live Wolf Slayer table before crafting. Packmaster Shard and new T5 drops are advanced targets.
+Radiant → Mana Flux → Overflux → Plasmaflux as eligible. Check the 0.28 reward gates. Recent patch changed multiple reward gates: consult live Wolf Slayer table before crafting. Packmaster Shard and new T5 drops are advanced targets.
 
-Set your RNG meter only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
+If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
 ## Efficiency and troubleshooting
 
@@ -82,5 +85,7 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer)
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [December 8 midgame T5 demonstration](https://www.youtube.com/watch?v=E_ZKia86DTs)
+
+- [Additional loadout or item reference](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

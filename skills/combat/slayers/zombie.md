@@ -5,7 +5,7 @@ permalink: /skills/combat/slayers/zombie/
 
 # Zombie Slayer — Revenant Horror
 
-> Version 1.0 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
 
@@ -31,44 +31,47 @@ Crypt Ghouls in Hub Crypts; use Graveyard zombies initially. Clear minibosses pr
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Tier-by-tier loadouts
+## Main profile — tier-by-tier loadouts
 
-| Tier | Recommended progression setup |
+AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
+
+| Tier | Suggested loadout and readiness |
 |---|---|
-| 1 | Undead Sword / Lapis or Park Armor / any damage pet |
-| 2 | Void Sword or Undead Sword / Ender or Glacite / Enderman |
-| 3 | AOTD or Revenant Falchion when unlocked / Dragon or Revenant armor / Lion |
-| 4 | Revenant Falchion or Reaper Falchion when eligible / Dragon, Reaper or Necron / Lion |
-| 5 | Reaper Falchion or Axe of the Shredded when eligible / Reaper or Necron; advanced Crimson / Lion or Golden Dragon |
+| 1 | Undead Sword (Smite, Sharpness); Lapis Armor (Fierce); any owned combat pet; 50–100 AP |
+| 2 | Void Sword + full Ender set in End only, or Undead Sword + Glacite/Hardened Diamond in Crypts; Enderman; Wand of Healing after Zombie 1; 100–150 AP |
+| 3 | AOTD + Strong Dragon (Fierce); Lion; Wand of Mending at Zombie 3; 200–300 AP. Swap to Revenant Falchion at Zombie 3. |
+| 4 | Revenant Falchion + Strong Dragon or Shadow Assassin (F5); Lion; Mending/Restoration, Radiant or Mana Flux; 300–450 AP. Reaper Falchion at Zombie 6. |
+| 5 | Reaper Falchion + 3/4 Reaper Armor and damage helmet or Necron (F7); Lion; Atonement, Mana Flux/Overflux, Florid; 450–650 AP. Halberd of the Shredded at Zombie 8, then upgraded Crimson as eligible. |
 
-**Shared support:** aim for reliable critical hits on physical builds, improve Accessory Power, balance Strength/Crit Damage, use appropriate mob-type enchants and sustain (Syphon when applicable), healing wand, orb and instant healing as unlocked. Ancient/Fabled or Withered are options when eligible, not mandatory. Bring mobility, adequate mana and arrows if needed. Use the highest affordable relevant healing tools rather than purchasing every intermediate weapon. Do not buy gear before its use requirement.
+## Ironman — tier-by-tier acquisition and loadouts
+
+| Tier | Suggested loadout and readiness |
+|---|---|
+| 1 | Buy Undead Sword from Weaponsmith; collect Lapis pieces or craft Hardened Diamond; use owned pet. |
+| 2 | Craft Hardened Diamond or farm Glacite; obtain Void Sword for general progression, but use Undead Sword if better in Crypts; craft healing wand. |
+| 3 | Use earned AOTD only if already dropped; otherwise craft Revenant Falchion at Zombie 3 with catalyst and flesh. Farm dungeon armor or Dragon pieces naturally. |
+| 4 | Use Falchion, earned Dragon/Shadow Assassin or Revenant pieces; craft chestplate at Zombie 5 (use gate 4). Grind T4 to Zombie 6 for Reaper Falchion and 7 for Reaper Armor. |
+| 5 | Craft Reaper Falchion and Reaper pieces; use earned damage helmet, Lion or owned damage pet; Atonement and Mana Flux. Farm T5 for Shredded Sinew/other ingredients and Warden Heart after eligible; Halberd is a later upgrade. |
+
+## Upgrade order and build details
+
+**Weapon order:** Undead Sword → Revenant Falchion (Zombie 3) → Reaper Falchion (6) → Halberd of the Shredded (8). Use Smite, Drain or Syphon as available, Execute and Triple Strike for sustained fighting; avoid One For All if healing is needed. Reaper Armor is level 7; do not make it a prerequisite to grind level 7. Use Reaper mask only if separately eligible. T5 farming: keep moving around TNT markers; prioritize survival over Warden Helmet or expensive enchants. Reserve 100,000 coins per T5 attempt before discounts.
 
 ## Mechanics and fight execution
 
 Life Drain and Pestilence require steady healing; keep moving during Enrage. T5 is immune to magic damage: use physical attacks, move away from TNT markers and retreat from Thermonuclear charge before re-engaging. Do not rely on a magic clearing weapon to kill T5.
 
-## Progression checklist
+## When to move up
 
-- [ ] Unlock the quest and clear Tier I.
-- [ ] Learn each newly introduced mechanic on its first tier.
-- [ ] Obtain the relevant specialist weapon and defensive tools as unlocked.
-- [ ] Establish at least five consecutive successful solo clears before committing to bulk quests.
-- [ ] Upgrade damage only after eliminating recurring deaths, mana shortages and failed mechanics.
-- [ ] Select the highest eligible tier that actually advances your desired reward.
-
-## Normal profile purchase priorities
-
-Buy inexpensive guaranteed upgrades first, then specialist gear as it unlocks. Compare total setup cost, including reforges, enchantments and healing. Reuse Combat gear where possible. Avoid investing heavily into transitional armor. For Vampire, use the Rift-specific acquisition route instead of assuming Auction House access to local equipment.
-
-## Ironman acquisition route
-
-Build Wand of Healing → Mending → Restoration → Atonement as eligible. Keep Revenant Flesh, Viscera, catalysts and Enchanted String/Diamonds for recipes; use Zombie and Revenant minions when useful. Farm T4 until Zombie 7 rather than buying an unusable T5 weapon. Use Reaper Falchion before an RNG-dependent Axe of the Shredded.
+- Clear the previous tier and verify the next tier gate at Maddox.
+- Obtain the next available specialist upgrade in the tables above; never require a reward from an inaccessible tier.
+- Test five solo clears with enough healing and time remaining. If unreliable, repeat the previous tier for XP/materials instead.
 
 ## Reward targets and RNG meter
 
 Zombie 3–6: healing upgrades and useful recipes; 7: T5 and stronger healing; 8–9: completion and permanent perks. Warden Heart is a long-term T5 target; do not budget on an immediate drop. Check the live reward table for exact recipe and drop gates.
 
-Set your RNG meter only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
+If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
 ## Efficiency and troubleshooting
 
@@ -81,5 +84,9 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Community Slayer guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Slayer_Guide)
 - [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer)
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+
+- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Reaper_Falchion)
+- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Reaper_Armor)
+- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

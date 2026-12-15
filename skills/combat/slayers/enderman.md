@@ -5,7 +5,7 @@ permalink: /skills/combat/slayers/enderman/
 
 # Enderman Slayer — Voidgloom Seraph
 
-> Version 1.0 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
 
@@ -30,43 +30,45 @@ Endermen in The End initially; Void Sepulture once you can handle Voidlings and 
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Tier-by-tier loadouts
+## Main profile — tier-by-tier loadouts
 
-| Tier | Recommended progression setup |
+AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
+
+| Tier | Suggested loadout and readiness |
 |---|---|
-| 1 | Void Sword or Aspect of the Dragons / Ender or Dragon / Enderman |
-| 2 | Voidedge Katana when eligible / strong Dragon or Necron; Final Destination once unlocked / Epic Enderman |
-| 3 | Voidedge then Vorpal at Enderman 5 / Final Destination with accumulated kills / Enderman; summons |
-| 4 | Vorpal then Atomsplit when eligible / high-kill Final Destination or advanced tested setup / Enderman or Ender Dragon; summons, orb, wand |
+| 1 | AOTD or Void Sword + Strong/Unstable Dragon; Epic Enderman if affordable; Wand of Mending; 200–300 AP. Unlock Voidedge at Enderman 3. |
+| 2 | Voidedge + 3/4 Strong/Unstable Dragon and Revived Heart (Zombie 6) or Shadow Assassin; Epic Enderman; Restoration, Mana Flux, Florid; 300–450 AP. Final Destination only after Enderman 4. |
+| 3 | Voidedge + full Final Destination (start 2.5k–10k kills per piece); Epic Enderman; Restoration/Atonement, Mana Flux, necromancy souls; 400–600 AP. Vorpal at 5. |
+| 4 | Vorpal initially only if stable; Atomsplit at 6; full Final Destination 10k–25k+ kills/piece, Epic Enderman, Atonement, Florid, Mana Flux/Overflux, Necromancer Sword/Reaper Scythe with tank souls; 650–850+ AP. Advanced Crimson and damage pet only after survival is solved. |
 
-**Shared support:** aim for reliable critical hits on physical builds, improve Accessory Power, balance Strength/Crit Damage, use appropriate mob-type enchants and sustain (Syphon when applicable), healing wand, orb and instant healing as unlocked. Ancient/Fabled or Withered are options when eligible, not mandatory. Bring mobility, adequate mana and arrows if needed. Use the highest affordable relevant healing tools rather than purchasing every intermediate weapon. Do not buy gear before its use requirement.
+## Ironman — tier-by-tier acquisition and loadouts
+
+| Tier | Suggested loadout and readiness |
+|---|---|
+| 1 | Use earned Dragon/Shadow Assassin or Ender in End, Void Sword/AOTD; grind T1 to Enderman 3 for Voidedge. |
+| 2 | Craft Voidedge; use earned Dragon pieces + healing helmet if eligible, Epic Enderman from Enderman drops/upgrades; craft healing tools. Grind T2 to Enderman 4; T1 fallback if deaths recur. |
+| 3 | Craft all four Final Destination pieces; accumulate kills on ordinary Endermen before bosses. Voidedge until Vorpal at 5. Use earned Necromancer Sword or Reaper Scythe if available; otherwise Soulcry and practice shield timing. |
+| 4 | Craft Atomsplit at 6; farm armor kills to improve defense, acquire Atonement and Mana Flux. Use earned dungeon souls for hitshields and Epic Enderman. Farm T4 to 7 and core; prepare Terminator materials in parallel. |
+
+## Upgrade order and build details
+
+**Hotbar:** clearing weapon, katana, healing wand, orb, instant heal, AOTE/AOTV, summon weapon or eligible shortbow, utility. Soulcry consumes mana; choose Ultimate Wise if uptime is poor, or a damage ultimate if mana is stable. Use Ender Slayer, Drain/Syphon, Execute and Triple Strike; Ancient on FD if available, otherwise Fierce. Add Hot Potato Books before expensive recombs. Use Itchy for attack speed or a defensive power when learning. Shield hits, beacons and heads take priority over DPS. Level 3 = Voidedge; 4 = FD; 5 = Vorpal/Juju; 6 = Atomsplit; 7 = Terminator/Core eligibility. Juju is not required to reach its own unlock.
 
 ## Mechanics and fight execution
 
 Hitshields require hits rather than raw damage; use katana ability and legal necromancy summons as appropriate. Retrieve thrown Yang Glyph beacons immediately. Look at Nukekubi heads to remove them. T4 adds rotating radiation beams: move through safe gaps and do not chase damage during invulnerability. T4 shields recur at spawn, 140M and 70M HP; each needs 100 hits. Keep mana for healing, shield tools and movement.
 
-## Progression checklist
+## When to move up
 
-- [ ] Unlock the quest and clear Tier I.
-- [ ] Learn each newly introduced mechanic on its first tier.
-- [ ] Obtain the relevant specialist weapon and defensive tools as unlocked.
-- [ ] Establish at least five consecutive successful solo clears before committing to bulk quests.
-- [ ] Upgrade damage only after eliminating recurring deaths, mana shortages and failed mechanics.
-- [ ] Select the highest eligible tier that actually advances your desired reward.
-
-## Normal profile purchase priorities
-
-Buy inexpensive guaranteed upgrades first, then specialist gear as it unlocks. Compare total setup cost, including reforges, enchantments and healing. Reuse Combat gear where possible. Avoid investing heavily into transitional armor. For Vampire, use the Rift-specific acquisition route instead of assuming Auction House access to local equipment.
-
-## Ironman acquisition route
-
-Grind T1 until Voidedge is available; use T2 until Final Destination and stable T3 are realistic. Accumulate Null Spheres/Ovoids and armor kills. Stage Quartz, Eyes of Ender and String for Juju; use a necromancer weapon and suitable dungeon souls if available. Do not assume a Hyperion or Ender Dragon is necessary. Save Judgement Core for Terminator and prepare its other recipe materials separately.
+- Clear the previous tier and verify the next tier gate at Maddox.
+- Obtain the next available specialist upgrade in the tables above; never require a reward from an inaccessible tier.
+- Test five solo clears with enough healing and time remaining. If unreliable, repeat the previous tier for XP/materials instead.
 
 ## Reward targets and RNG meter
 
 Enderman 4: Final Destination; 5: Juju and Vorpal; 6: Atomsplit; 7: Terminator and eligible Judgement Core. Use T4 for core only once eligible; lower tiers cannot produce it.
 
-Set your RNG meter only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
+If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
 ## Efficiency and troubleshooting
 
@@ -80,5 +82,9 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer)
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [October 2026 T4 community guide](https://hypixel.net/threads/compact-guide-for-t4-voidgloom.6160829/)
+
+- [Additional loadout or item reference](https://hypixel.net/threads/w-i-p-ironman-friendly-t1-t3-eman-slayer-setups.6028197/)
+- [Additional loadout or item reference](https://hypixel.net/threads/tier-3-solo-voidgloom-as-a-beginner-11-12-2026.6171999/)
+- [Additional loadout or item reference](https://hypixel.net/threads/compact-guide-for-t4-voidgloom.6160829/)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.
