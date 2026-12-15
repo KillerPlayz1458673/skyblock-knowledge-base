@@ -22,126 +22,133 @@ Baseline: `7ff9160e8d6d7ceaf6a43455d732a9a02ba44297` (2026-12-15). Scope: 111 ex
 
 ## Initial review findings
 
-The core guides generally distinguish profile types and explain measurement, but sustained numerical rates are not yet validated. Fishing, Foraging and Hunting need especially strong empirical comparisons. Combat contains an illustrative Zealot/Bruiser break-even calculation; its input values require independent live-patch verification. Farming has unresolved Brass/Copper terminology. Master guides explicitly remain unoptimized; malformed lists and stale systems wording were corrected. Mixed source-relative and published URL links require rendered-site verification. No full mechanics verification or in-game measurements have been completed in this pass.
+The core guides generally distinguish profile types and explain measurement, but sustained numerical rates are not yet validated. Fishing, Foraging and Hunting need especially strong empirical comparisons. Combat contains an illustrative Zealot/Bruiser break-even calculation; its input values require independent live-patch verification. Farming Brass/Copper terminology was subsequently corrected in both progression guides. Master guides explicitly remain unoptimized; malformed lists and stale systems wording were corrected. Mixed source-relative and published URL links require rendered-site verification. No full mechanics verification or in-game measurements have been completed in this pass.
 
 ## Page inventory
 
-Initial review means content was fetched and reviewed in full or by excerpt/heading/rate extraction, not that every claim has been checked. Pending means listed in the baseline inventory only; an earlier bulk fetch exceeded the tool-call limit and is not counted.
+Initial review means content was fetched and reviewed in full or by excerpt/heading/rate extraction, not that every claim has been checked. The initial bulk fetch exceeded the tool-call limit; subsequent smaller batches covered the remaining pages. Content screen means initial review, not exhaustive verification.
 
 | Page | Initial review | Mechanics | Benchmarks | Final pass |
 |---|---|---|---|---|
-| `progression/ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `progression/standard.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/alchemy/alchemy-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/alchemy/alchemy.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/alchemy/brewing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/combat-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/combat.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/entrance.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-1.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-2.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-3.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-4.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-5.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-6.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/floor-7.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/dungeons/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/blaze-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/blaze.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/enderman-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/enderman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/spider-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/spider.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/vampire-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/vampire.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/wolf-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/wolf.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/zombie-ironman.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/combat/slayers/zombie.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/enchanting/activities/experimentation-table.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/enchanting/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/enchanting/ironman/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/enchanting/normal/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/composter-and-plots.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/crop-analyzer.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/crop-farming.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/farming-xp.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/fortune-and-profit.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/garden-chips.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/greenhouse.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/harvest-feasts.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/jacobs-contests.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/pest-farming.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/activities/visitors.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/farming-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/farming/farming.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/fishing-bestiary.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/fishing-festivals.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/hotspot-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/lava-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/spooky-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/treasure-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/trophy-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/trophy-frogs.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/water-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/winter-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/activities/worm-fishing.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/fishing-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/fishing/fishing.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/activities.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/chapters.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/contests.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/dailies.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/essence.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/foraging-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/foraging.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/fortune-profit.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/heart-of-the-forest.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/honeyhives.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/sweep.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/temples.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/tree-cutting.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/tree-gifts.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/foraging/whispers.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/attribute-progression.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/charm-hunting.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/combat-hunting.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/critter-safari.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/forest-hunting.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/hunting-fortune.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/hunting-xp.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/huntraps.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/shard-fusion.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/activities/water-hunting.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/hunting-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/hunting.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/hunting/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/commissions.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/crystal-nucleus.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/fossil-excavation.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/gemstone-mining.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/mineshafts.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/mining-events.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/activities/ore-mining.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/mining-ironman.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/mining.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `skills/mining/powder-mining.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/accessories/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `systems/bestiary/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/collections/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/daily-weekly/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `systems/economy/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `systems/equipment/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/index.md` | Initial review | Pending | Pending / N/A to assess | Pending |
-| `systems/mayors-events/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/minions/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/museum/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/pets/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/rift/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
-| `systems/skyblock-levels/index.md` | Pending | Pending | Pending / N/A to assess | Pending |
+| `progression/ironman.md` | Content screen — corrected | Pending | Pending / N/A to assess | Pending |
+| `progression/standard.md` | Content screen — corrected | Pending | Pending / N/A to assess | Pending |
+| `skills/alchemy/alchemy-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/alchemy/alchemy.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/alchemy/brewing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/combat-ironman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/combat.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/entrance.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-1.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-2.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-3.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-4.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-5.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-6.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/floor-7.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/dungeons/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/blaze-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/blaze.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/enderman-ironman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/enderman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/spider-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/spider.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/vampire-ironman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/vampire.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/wolf-ironman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/wolf.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/zombie-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/combat/slayers/zombie.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/enchanting/activities/experimentation-table.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/enchanting/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/enchanting/ironman/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/enchanting/normal/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/composter-and-plots.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/crop-analyzer.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/crop-farming.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/farming-xp.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/fortune-and-profit.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/garden-chips.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/greenhouse.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/harvest-feasts.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/jacobs-contests.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/pest-farming.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/activities/visitors.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/farming/farming-ironman.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/farming/farming.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/fishing-bestiary.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/fishing-festivals.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/hotspot-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/lava-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/spooky-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/treasure-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/trophy-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/trophy-frogs.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/water-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/winter-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/activities/worm-fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/fishing-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/fishing/fishing.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/activities.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/foraging/chapters.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `skills/foraging/contests.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/dailies.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/essence.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/foraging-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/foraging.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/fortune-profit.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/heart-of-the-forest.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/honeyhives.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/sweep.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/temples.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/tree-cutting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/tree-gifts.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/foraging/whispers.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/attribute-progression.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/charm-hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/combat-hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/critter-safari.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/forest-hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/hunting-fortune.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/hunting-xp.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/huntraps.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/shard-fusion.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/activities/water-hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/hunting-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/hunting.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/hunting/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/commissions.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/crystal-nucleus.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/fossil-excavation.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/gemstone-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/mineshafts.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/mining-events.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/activities/ore-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/mining-ironman.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `skills/mining/powder-mining.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/accessories/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/bestiary/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/collections/index.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `systems/daily-weekly/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/economy/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/equipment/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/mayors-events/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/minions/index.md` | Content screen — corrected | Selected corrections; remaining pending | Pending / N/A to assess | Pending |
+| `systems/museum/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/pets/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/rift/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
+| `systems/skyblock-levels/index.md` | Content screen | Pending | Pending / N/A to assess | Pending |
 
 ## Execution order
 
 Mining → Farming → Fishing → Foraging → Hunting → Combat and Slayers → existing dungeon floors → Enchanting and Alchemy → account-wide systems → master routes. Navigation indexes receive structural rather than gameplay benchmarks. Do not label any entire category optimized until its applicable pages pass.
+
+## Repository-wide content screening update — 2026-12-15
+
+- All 111 baseline pages received an initial content screen, including the earlier 22 pages. 22 distinct guide pages corrected in this pass; two master pages corrected in the preceding pass.
+- Corrected current Garden currency (Brass), Vampire boss HP and Slayer XP, Wolf equipment and reward gates, Super Compactor collection gate, Drain/Life Steal guidance across combat and dungeon pages, and stale Foraging references to existing Hunting guides.
+- Selected values corroborated against official patch notes and wiki mechanics tables. This is not exhaustive item-by-item source verification; all final acceptance gates remain open. No measured gameplay rates were invented. Rendered-link testing and quantitative route optimization remain pending.
+- API integration, hosting, and deferred guide additions remain outside scope.
