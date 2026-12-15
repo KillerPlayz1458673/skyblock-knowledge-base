@@ -9,6 +9,17 @@ permalink: /skills/mining/powder/
 
 [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
+
+## Related Mining activity guides
+
+- [Commissions and HOTM XP](activities/commissions.md)
+- [Crystal Nucleus runs](activities/crystal-nucleus.md)
+- [Gemstone mining](activities/gemstone-mining.md)
+- [Ore and Dwarven metal mining](activities/ore-mining.md)
+- [Glacite Tunnels and Mineshafts](activities/mineshafts.md)
+- [Fossil excavation](activities/fossil-excavation.md)
+- [Mining events and Fiesta](activities/mining-events.md)
+
 ## Quick reference
 
 | Powder | Default repeatable method | Main tool | Pet | Main HOTM priorities |
