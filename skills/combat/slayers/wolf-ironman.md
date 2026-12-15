@@ -39,13 +39,13 @@ Earn all gear and materials yourself; NPC purchases and earned dungeon rewards r
 |---|---|
 | 1 | Use earned melee and armor; collect Wolf Teeth, do not wait for a rare pet. |
 | 2 | Craft Radiant and Edible Mace as eligible; retain teeth and iron. |
-| 3 | Craft Shaman from Edible Mace, 12 Wolf Teeth and 64 Enchanted Iron; craft Armor of the Pack using Armor of Growth, mutton and Gold Teeth. |
-| 4 | Craft Mastiff at 4; use Shaman until Pooch is unlocked. Craft Mana Flux when eligible; retain Gold Teeth and farm T4 to Wolf 7. |
+| 3 | Use Edible Mace; craft Armor of the Pack at Wolf 3. Reserve 12 Wolf Teeth and 64 Enchanted Iron for Shaman at Wolf 4. |
+| 4 | Craft Shaman and Mana Flux at Wolf 4; use Armor of the Pack until Mastiff at Wolf 5. Use Shaman until Pooch is unlocked; Overflux and its capacitor unlock at Wolf 6. Retain Gold Teeth and farm T4 to Wolf 7. |
 | 5 | Use self-crafted Pooch/Mastiff and highest orb; farm T5 for Packmaster Shard, Wolfhound upgrades and Plasma Nucleus. Keep Overflux Capacitors for both orb recipes. |
 
 ## Upgrade order and build details
 
-**Patch 0.28:** Bonk on Edible Mace/Shaman/Pooch reduces Bloodfrenzy and interrupts Howl. Keep the appropriate specialist weapon even if another melee weapon has higher sheet damage. Armor of the Pack is now the earlier defensive set. Tune Crit Damage for Mastiff and check the current Furball power distribution. Sven Minion unlocks at Wolf 4 and produces leather, mutton and gold, not teeth. Plasmaflux now requires Overflux, another Overflux Capacitor, Plasma Nucleus, 128 Helixis and 128 Gold Teeth. Plasma Nucleus comes from T5; RNG Meter was disabled initially, check Maddox for reactivation. Obtain Packmaster attribute for Slayer Fragment drops from T4/T5 minibosses; fragment upgrades are post-progression, not starter gear.
+**Patch 0.28:** Bonk on Edible Mace/Shaman/Pooch reduces Bloodfrenzy and interrupts Howl. Keep the appropriate specialist weapon even if another melee weapon has higher sheet damage. Armor of the Pack is now the earlier defensive set. Tune Crit Damage for Mastiff and check the current Furball power distribution. Sven Minion unlocks at Wolf 4 and produces leather, mutton and gold, not teeth. Plasmaflux now requires Overflux, another Overflux Capacitor, Plasma Nucleus, 128 Helixis and 128 Gold Teeth. Plasma Nucleus comes from T5 at Wolf 8; RNG Meter was disabled initially, check Maddox for reactivation. Obtain Packmaster attribute for Slayer Fragment drops from T4/T5 minibosses; fragment upgrades are post-progression, not starter gear.
 
 ## Mechanics and fight execution
 
@@ -59,7 +59,7 @@ Do not use outdated 2M-health T4 assumptions. Dodge Ferocious Charge; Bloodfrenz
 
 ## Reward targets and RNG meter
 
-Radiant → Mana Flux → Overflux → Plasmaflux as eligible. Check the 0.28 reward gates. Recent patch changed multiple reward gates: consult live Wolf Slayer table before crafting. Packmaster Shard and new T5 drops are advanced targets.
+Radiant → Mana Flux → Overflux → Plasmaflux as eligible. Check the 0.28 reward gates. 0.28 gates: Edible Mace 2, Armor of the Pack 3, Shaman and Mana Flux 4, Mastiff 5, Overflux and its capacitor 6, Plasma Nucleus 8. Consult the live reward table before crafting. Packmaster Shard and new T5 drops are advanced targets.
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
