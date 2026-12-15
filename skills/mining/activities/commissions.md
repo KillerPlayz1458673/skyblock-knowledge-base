@@ -46,6 +46,22 @@ Early on, prioritize break time, mobility and combat survival over max fortune. 
 
 Benchmark two 30-minute loops: HOTM XP/hour = total repeatable XP × 60 / minutes; also track commissions/hour and material gains. For daily-only planning use the actual displayed reward and available bonus count. At HOTM 10, don't grind HOTM XP solely for leveling; focus on reward sources and milestones.
 
+## Phase 2 — quantitative route selection
+
+Documented base HOTM XP per commission: Dwarven 100 at tier 1, 200 at tier 2, 400 at tiers 3–9; Crystal Hollows 400 at tiers 4–9; Glacite 750 at tiers 7–9. The first four daily completions add 900 each (3,600 total), shared across regions. At tier 10 HOTM XP ceases. Source: [commission reward table](https://hypixelskyblock.minecraft.wiki/w/Commissions).
+
+| Mean complete cycle | Dwarven/CH at 400 XP | Glacite at 750 XP |
+|---:|---:|---:|
+| 2 minutes | 12,000 XP/h | 22,500 XP/h |
+| 3 minutes | 8,000 XP/h | 15,000 XP/h |
+| 4 minutes | 6,000 XP/h | 11,250 XP/h |
+| 5 minutes | 4,800 XP/h | 9,000 XP/h |
+
+Calculated scenarios, not observed rates. Include travel, claim, rerouting and blocked tasks. Glacite beats a 400-XP route whenever its mean cycle is less than 1.875 times as long. If your CH cycle is 3 minutes, Glacite can take up to 5.625 minutes and tie. Below HOTM 7, CH and Dwarven have the same repeatable XP per completion at tier 4+, so choose the faster cycle or better overlapping materials. Four daily completions at 400 base give 5,200 XP; at 750 base give 6,600 XP. Do not apply daily bonuses to every hour. Recompute at tier transitions.
+
+For a fixed remaining XP target R within one reward band, n commissions completed per day give daily XP = n × base + 900 × min(n,4). Calendar days ≈ ceiling(R/daily XP); split the calculation if base reward changes. Use the same model for Ironman, but favor parallel recipe materials when the slower route saves more downstream gathering time than it adds now.
+
+
 ## Sources
 
 - [Commissions: reward and milestone tables](https://hypixelskyblock.minecraft.wiki/w/Commissions)
