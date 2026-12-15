@@ -23,7 +23,7 @@ Upgrade payback hours = incremental setup cost / incremental net hourly income. 
 ## Standard trading
 Compare Bazaar instant sell vs orders, and Auction House after fees; check volume and order spread. Avoid speculative price assumptions and manipulation. Keep enough liquid coins for fees and the next upgrade. Compare self-gathering opportunity cost with purchase price.
 ## Ironman cash plan
-NPC sell value is the default liquid value for ordinary drops; regular Bazaar/AH/player trade unavailable. Track permitted exceptions in current rules. Do not sell reserved materials. Budget dungeon chests, Forge, Kat, Slayer quests and NPC purchases. Separate fixed coin requirements from craft materials.
+NPC sell value is the default liquid value for ordinary drops; regular Bazaar/AH/player trade unavailable. Exceptions include instant Booster Cookie purchases from the Special Bazaar, eligible cosmetic AH purchases, co-op trading and the separate Ironman Shen's Auction. None permits ordinary market sales of gathered resources. Do not sell reserved materials. Budget dungeon chests, Forge, Kat, Slayer quests and NPC purchases. Separate fixed coin requirements from craft materials.
 ## Exit checklist
 Reliable repeatable method, reserve for next objective, measured net rates, a reason for every large upgrade. Static coins/hour rankings are not published without live measured data.
 
