@@ -22,4 +22,4 @@ permalink: /skills/foraging/activities/
 - [Daily Foraging Routine](../dailies/)
 - [Foraging Fortune, Wisdom and Profit](../fortune-profit/)
 
-Start with Sweep, contests and daily routine. Hunting-specific activities will live in Hunting; see linked references in the meantime.
+Start with Sweep, contests and daily routine. Hunting-specific activities are covered in the [Hunting guide collection]({{ site.baseurl }}/skills/hunting/), including Critter Safari and shard fusion.
