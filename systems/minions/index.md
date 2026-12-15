@@ -1,0 +1,50 @@
+---
+title: Minions
+permalink: /systems/minions/
+---
+
+# Minions
+
+> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+[All system guides](../index.md)
+
+## Slot and infrastructure progression
+Craft distinct minion tiers to unlock slots; start free profile slot upgrades at Elizabeth as soon as available. Cheap new tiers are often better than expensive upgrades to one minion. Check the crafted-minion menu to avoid duplicates.
+Build each minion's indicated work area, typically 5×5 for basic resource minions, with required surfaces and room for mobs. Inspect layout warnings. Use storage sized to collection interval; test that the minion is working.
+| Stage | Standard | Ironman |
+|---|---|---|
+| First slots | Redstone, cobblestone, coal | Redstone, cobblestone, coal; add iron/gold for crafts |
+| Growing | Cheap unique tiers, redstone until bag goal, then compare output | Rotate collection minions: emerald, quartz, gravel, ice, ender pearl, animal drops as needed |
+| Established | Super Compactor 3000 + appropriate fuel, compare sale routes | Craft compactors from Cobblestone X; prioritize long material grinds and fuel supplies |
+| Advanced | Compare slime, sheep, tarantula, or other candidates using current net prices | Maintain ice, iron, gold, quartz or other minions against actual recipe deficits; use passive NPC revenue only if resources covered |
+| Endgame | Upgrade tiers and fuel only when payback beats alternatives | Finish unique tiers and collections; dedicate slots to major craft bottlenecks |
+## Upgrade loadouts
+- Starter: basic fuel if cheap, storage chest, Compactor when output supports it.
+- Offline collection: Enchanted Lava Bucket, Super Compactor 3000, storage or suitable second upgrade.
+- Iron/gold: Dwarven Super Compactor combines smelting and compaction where required.
+- Farming: compare Berberis Fuel Injector with other compatible upgrades.
+- Automated sales: Enchanted Hopper only if NPC sale revenue is preferable to manual collection; do not use it for required materials.
+- Premium: compare Flycatcher, better fuel and higher tiers by incremental production, not prestige.
+## Measurement
+Collect after a known interval; record every output, fuel cost, sell price and overflow. Net daily profit = realizable output value minus consumables and fees. Payback days = setup cost / extra daily profit versus current setup. For Ironman use time saved and recipe deficits, not Bazaar value. Check whether compaction changes the best sale form.
+## Exit checklist
+All slots operating, no capacity loss, free slot upgrades queued where available, collection targets recorded, and each expensive upgrade justified. Recheck prices before buying a full fleet; no static best-profit ranking is asserted.
+
+## Related guides
+
+- [All account-wide systems](../index.md)
+- [Standard master progression draft](../../progression/standard.md)
+- [Ironman master progression draft](../../progression/ironman.md)
+
+## Sources
+
+- [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions)
+- [Minion Upgrades](https://hypixelskyblock.minecraft.wiki/w/Minion_Upgrades)
+- [Account %26 Profile Upgrades](https://hypixelskyblock.minecraft.wiki/w/Account_%26_Profile_Upgrades)
+- [Tutorial:Minion Farming](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Minion_Farming)
+- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+- [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
+
+Use official released changes over stale wiki entries. Live prices, rates, and personal progression data are not verified in this edition.
