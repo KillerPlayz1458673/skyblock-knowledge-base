@@ -472,7 +472,7 @@ Use the full 20 minutes; choose a mature farm with enough regrowth, correct spee
 | Pest farming | Reliable vacuum, spawn and kill setup | Additional drops and collections | Variable loot and downtime |
 | Harvest Feast / Grand Feast | Seasonal crop or pest setup | Seasonal rewards and rare drops | Event timing and prices |
 | Greenhouse | Established mutation layouts | Low active maintenance relative to crop farming | Offline growth, watering, price changes |
-| Visitor / analyzer progression | Copper demand | Permanent unlocks | Often costs coins instead of generating them |
+| Visitor / analyzer progression | Brass demand | Permanent unlocks | Often costs coins instead of generating them |
 
 Asxent's November 18 guide identifies carrot as a strong base-crop candidate after the 0.27.3 price changes, but this is not a live price audit. Compare carrot, wheat, melon and other available crops with your own tools and current Bazaar/NPC values. [2]
 
@@ -593,7 +593,7 @@ Research accessed December 15, 2026. Official release notes take precedence for 
 ## Maintenance and verification notes
 
 - Expanded audit: armor quantities, wheat tool costs, XP checkpoints, vacuum costs, chip effects and cumulative costs, starter mutation patterns, and Anita budgets checked against current item pages on December 15, 2026.
-- Current pages are inconsistent about the shop currency label (Brass versus Copper); the guide uses shop currency when quoting a budget. Confirm live wording and balances. Some armor index pages conflict with individual recipes; individual recipes take precedence.
+- The live 0.28 release renamed the Garden currency Copper to Brass; older sources still use Copper. Confirm individual prices and balances in the live shop. Some armor index pages conflict with individual recipes; individual recipes take precedence.
 - Remaining limitations: not live-play-tested; not every tool recipe, equipment slot cost, advanced mutation layout, event reward threshold or pet acquisition has been independently checked. Linked references cover these instead of guessed numbers. No live market snapshot was taken; no guaranteed profit claims.
 - Recommendations prioritize early Greenhouse activation, affordable permanent upgrades and measured yield. Creator and community advice differs on when to specialize; these are proposed priorities, not game requirements.
 - [Official SkyBlock 0.28 release notes — Garden currency renamed Brass](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
