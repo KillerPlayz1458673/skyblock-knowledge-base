@@ -231,3 +231,12 @@ Compare current auction listings for tradeable pieces with the opportunity cost 
 - [2026 combat changes](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6), [community melee guide](https://hypixel.net/threads/hypixel-skyblock-melee-damage-guide-for-new-or-returning-players.6056614/).
 
 Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Detailed Slayer and Dungeon loadouts are intentionally deferred.
+
+## Dedicated Slayer guides
+
+- [Zombie Slayer — Revenant Horror]({{ site.baseurl }}/skills/combat/slayers/zombie/)
+- [Spider Slayer — Tarantula Broodfather]({{ site.baseurl }}/skills/combat/slayers/spider/)
+- [Wolf Slayer — Sven Packmaster]({{ site.baseurl }}/skills/combat/slayers/wolf/)
+- [Enderman Slayer — Voidgloom Seraph]({{ site.baseurl }}/skills/combat/slayers/enderman/)
+- [Blaze Slayer — Inferno Demonlord]({{ site.baseurl }}/skills/combat/slayers/blaze/)
+- [Vampire Slayer — Riftstalker Bloodfiend]({{ site.baseurl }}/skills/combat/slayers/vampire/)
