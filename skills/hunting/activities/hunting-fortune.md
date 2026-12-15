@@ -1,0 +1,32 @@
+---
+title: "Hunting Fortune"
+permalink: /skills/hunting/activities/hunting-fortune/
+---
+
+# Hunting Fortune
+
+Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+[Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
+
+## Upgrade ladder
+| Source | Maximum documented bonus |
+|---|---:|
+| Hunting skill | 50 |
+| Hunter's Luck (HOTF) | 50 |
+| David's Cloak | 30 |
+| Safari Belt | 30 |
+| Newt / Salamander | 20 each, rarity-specific |
+| Lizard King / Leviathan | 10 each, rarity-specific |
+| Megalith | 10 before echo boosts |
+| King Cobra | 10% with Black Hole before echoes |
+Expected ordinary shards per successful single-base-shard hunt = 1 + fortune/100. Compare +10 fortune at 50 (about 6.7% more yield) versus 150 (4% more). Speed and travel also matter. Prioritize cheap cloak milestones, skill levels, HOTF and applicable rarity attributes before luxury upgrades. Sticky adds 2.5 water fortune; Majestic scales with belt rarity. Safari only counts belt, Majestic, Hotspot and Eagle flock sources according to the wiki; do not copy the outside total into Safari estimates.
+
+Ironman: invest Forest Whispers into Hunter's Luck and build cloak through attribute stacks. Main: buy only the next efficient attribute tier.
+
+## References
+- [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune)
+- [David%27s Cloak](https://hypixelskyblock.minecraft.wiki/w/David%27s_Cloak)
+- [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)
+
+[All Hunting guides]({{ site.baseurl }}/skills/hunting/)
