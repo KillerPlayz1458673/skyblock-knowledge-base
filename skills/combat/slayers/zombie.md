@@ -40,14 +40,14 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | Tier | Suggested loadout and readiness |
 |---|---|
 | 1 | Undead Sword (Smite, Sharpness); Lapis Armor (Fierce); any owned combat pet; 50–100 AP |
-| 2 | Void Sword + full Ender set in End only, or Undead Sword + Glacite/Hardened Diamond in Crypts; Enderman; Wand of Healing after Zombie 1; 100–150 AP |
+| 2 | Undead Sword + Glacite/Hardened Diamond in Crypts; compare Void Sword with actual outside-End damage; Enderman; Wand of Healing after Zombie 1; 100–150 AP |
 | 3 | AOTD + Strong Dragon (Fierce); Lion; Wand of Mending at Zombie 3; 200–300 AP. Swap to Revenant Falchion at Zombie 3. |
 | 4 | Revenant Falchion + Strong Dragon or Shadow Assassin (F5); Lion; Mending/Restoration, Radiant or Mana Flux; 300–450 AP. Reaper Falchion at Zombie 6. |
 | 5 | Reaper Falchion + 3/4 Reaper Armor and damage helmet or Necron (F7); Lion; Atonement, Mana Flux/Overflux, Florid; 450–650 AP. Halberd of the Shredded at Zombie 8, then upgraded Crimson as eligible. |
 
 ## Upgrade order and build details
 
-**Weapon order:** Undead Sword → Revenant Falchion (Zombie 3) → Reaper Falchion (6) → Halberd of the Shredded (8). Use Smite, Drain or Syphon as available, Execute and Triple Strike for sustained fighting; avoid One For All if healing is needed. Reaper Armor is level 7; do not make it a prerequisite to grind level 7. Use Reaper mask only if separately eligible. T5 farming: keep moving around TNT markers; prioritize survival over Warden Helmet or expensive enchants. Reserve 100,000 coins per T5 attempt before discounts.
+**Weapon order:** Undead Sword → Revenant Falchion (Zombie 3) → Reaper Falchion (6) → Halberd of the Shredded (8). Use Smite, Life Steal for direct HP recovery or Drain for Vitality recovery (mutually exclusive), Execute and Triple Strike for sustained fighting; avoid One For All if healing is needed. Reaper Armor is level 7; do not make it a prerequisite to grind level 7. Use Reaper mask only if separately eligible. T5 farming: keep moving around TNT markers; prioritize survival over Warden Helmet or expensive enchants. Reserve 100,000 coins per T5 attempt before discounts.
 
 ## Mechanics and fight execution
 
