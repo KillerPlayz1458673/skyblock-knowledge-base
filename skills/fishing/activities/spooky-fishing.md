@@ -1,0 +1,42 @@
+---
+title: Spooky Fishing
+permalink: /skills/fishing/activities/spooky-fishing/
+---
+
+# Spooky Fishing
+
+> Activity guide v1.0 | 2026-12-15 | Normal and Ironman
+
+[All fishing activities](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
+
+Halloween event sea creatures and seasonal resources.
+
+
+## Entry and preparation
+
+Fish water while the Fear Mongerer is present in the Hub; inspect the event calendar. Spooky creatures replace some ordinary catches. The pool includes Scarecrow, Nightmare, Werewolf, Phantom Fisher and Grim Reaper; use /scg for the full live list and gates (Phantom Fisher requires Fishing 21).
+
+| Build | Rod / armor | Pet | Parts and bait |
+|---|---|---|---|
+| Budget | Current water rod, early armor | Dolphin | Spooky Bait when available |
+| Intermediate | Champions/Legends, suitable SCC armor | Ammonite/Dolphin | Spooky Hook and Spooky Bait |
+| Optimized | Sea or higher eligible water rod, high SCC armor | Best measured speed/SCC pet | Spooky Hook, Titan Line, Spooky Bait |
+
+Spooky Bait grants +25 speed and improves spooky weighting. Prepare it before the event; compare its benefit when already speed capped. Use a combat setup that handles the highest creature you can catch. Do not waste event time on ordinary collections unless needed.
+
+## Session
+
+Check event window, choose water location, equip spooky hook and bait, confirm a spooky catch, then maintain a consistent catch/kill rhythm. Save Deep Sea Orbs and other unique drops for recipes, check Bestiary credit, and compare remaining event time before relocating. Ironman: stock pumpkin and other bait ingredients ahead of time; prioritize seasonal drops that cannot be reliably replaced outside the event.
+
+
+## References and maintenance
+
+- [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+- [Spooky Festival](https://hypixelskyblock.minecraft.wiki/w/Spooky_Festival)
+- [Spooky Bait](https://hypixelskyblock.minecraft.wiki/w/Spooky_Bait)
+- [Sea Creature Guide](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Guide)
+- [Community fishing tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Fishing_Guide)
+- [Asxent progression guide](https://asxent.gg/guides/fishing/fishing-progression)
+- [Asxent trophy guide](https://asxent.gg/guides/fishing/trophy-fishing)
+
+Builds are recommended starting points, not proven best-in-slot configurations. Creator guides predate 0.28. Verify live tooltips, event windows and exact recipe requirements; no live gameplay benchmarking or complete video transcript audit was performed.

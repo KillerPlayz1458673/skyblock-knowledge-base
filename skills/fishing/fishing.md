@@ -8,6 +8,9 @@ permalink: /skills/fishing/normal/
 > Version 1.2 — patch-audited edition | 2026-12-15 | Normal profile | SkyBlock 0.28
 > See [Ironman Fishing](../ironman/) for self-obtained progression.
 
+
+> For dedicated builds and step-by-step methods, see the [Fishing Activity Guides](../activities/).
+
 ## Contents
 
 - [Quick start — what should I do next?](#quick-start--what-should-i-do-next)
