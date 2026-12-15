@@ -36,7 +36,10 @@ Start at the first incomplete milestone. Activities can overlap; do not max a sk
 
 ## Parallel progression and spending rules
 
-1. Keep a liquid reserve for ongoing fees and upcoming upgrades.\n2. Compare upgrades by time saved or incremental net profit, not rarity or prestige.\n3. Use cheap unique accessories and adequate enchants before expensive marginal weapon upgrades.\n4. Evaluate minions by net output value and collection needs, not headline revenue.
+1. Keep a liquid reserve for ongoing fees and upcoming upgrades.
+2. Compare upgrades by time saved or incremental net profit, not rarity or prestige.
+3. Use cheap unique accessories and adequate enchants before expensive marginal weapon upgrades.
+4. Evaluate minions by net output value and collection needs, not headline revenue.
 
 ## Recurring activities
 
@@ -47,9 +50,9 @@ Start at the first incomplete milestone. Activities can overlap; do not max a sk
 | Before major grind | Verify requirements, required gear, reserves and next milestone; compare alternatives. |
 | Weekly review | Check accessory bag, missing collections, SkyBlock XP tasks, museum opportunities and bottlenecks. |
 
-## Account-wide milestones to develop
+## Account-wide progression guides
 
-Accessory acquisition order; minion slot and fuel progression; collection priorities; pets and equipment; museum; Rift; bestiary; SkyBlock XP; mayor/event routing. These require dedicated research before precise stage thresholds are finalized. Use Accessory Power (formerly Magical Power) terminology.
+Use the [account-wide systems index](../../systems/) for accessories, pets, equipment, minions, collections, Museum, Rift, Bestiary, SkyBlock Levels, economy, events and recurring activities. These guides are published; quantitative stage thresholds remain subject to validation.
 
 ## Linked skill guides
 
