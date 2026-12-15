@@ -5,7 +5,7 @@ permalink: /systems/minions/
 
 # Minions
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -31,6 +31,12 @@ Collect after a known interval; record every output, fuel cost, sell price and o
 ## Exit checklist
 All slots operating, no capacity loss, free slot upgrades queued where available, collection targets recorded, and each expensive upgrade justified. Recheck prices before buying a full fleet; no static best-profit ranking is asserted.
 
+## December 15 mechanics audit
+
+Start with five slots; the documented maximum is 32 including Elizabeth upgrades. Compactor unlocks at Cobblestone V; Super Compactor 3000 at X (70,000 collection on the wiki). Automated shipping activates only after internal and attached storage fill. Check current collection thresholds after 0.28.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -39,11 +45,14 @@ All slots operating, no capacity loss, free slot upgrades queued where available
 
 ## Sources
 
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Super_Compactor_3000)
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Minion_Storage)
+
 - [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions)
 - [Minion Upgrades](https://hypixelskyblock.minecraft.wiki/w/Minion_Upgrades)
 - [Account %26 Profile Upgrades](https://hypixelskyblock.minecraft.wiki/w/Account_%26_Profile_Upgrades)
 - [Tutorial:Minion Farming](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Minion_Farming)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
