@@ -271,6 +271,22 @@ Run each candidate setup for 15–30 minutes in comparable conditions. Include t
 
 The goal is enough lifetime powder for the next activity, including irreversible Core spending, not every perk maxed. Keep an explicit budget for your chosen tree. As a planning example, the companion progression guides use approximately 8M Mithril / 14M Gemstone before advanced tunnel specialization; shafting examples from Asxent are about 6.9M / 17M / 16.3M entry and 8.6M / 21.3M / 20.4M advanced [13]. These are different builds, not mandatory sequential gates. Recheck the intended tree and any additional Core costs before committing. Completionist powder targets are a separate goal.
 
+## Phase 2 — powder investment and time-to-goal
+
+For chest farming, repeatable powder/hour = opened chests/hour × mean powder/chest (include zero-powder chests). Compare the entire product when swapping tools or pets, not just the advertised bonus. An isolated multiplicative 20% increase in reward per chest can tolerate at most a 16.7% reduction in chest throughput before losing its advantage; additive stacking can reduce that tolerance. Use actual effective multipliers from the source-specific tables.
+
+For an upgrade that permanently consumes C powder (e.g. a Core upgrade), remaining goal G beyond that spend, base rate r, improved rate r2: upgrade now if C/r + G/r2 < G/r, equivalently G > C × r2/(r2-r). This simple model assumes constant rates and a comparable final state apart from the upgrade; refundable perk spending is not equivalent to irreversible Core spending. If the upgrade itself is required for the goal, compare timing rather than treating its cost as optional.
+
+| Remaining powder | 0.5M/h | 1M/h | 2M/h |
+|---:|---:|---:|---:|
+| 4M | 8 h | 4 h | 2 h |
+| 8M | 16 h | 8 h | 4 h |
+| 14M | 28 h | 14 h | 7 h |
+| 20M | 40 h | 20 h | 10 h |
+
+Illustrative rate inputs, not universal rates for any powder type. A [Nov 5, 2026 player report](https://www.reddit.com/r/HypixelSkyblock/comments/1xoi1g0/) described 400–500k Gemstone Powder in 15 minutes during 2x Powder at HOTM 6 (1.6–2.0M/h extrapolated). It predates 0.28, is a single short self-report, and is not a validated sustained benchmark. Keep event and non-event sessions separate. If event time is fraction f and all eligible rewards double, blended rate = ordinary rate × (1+f), assuming identical throughput; idle waiting must count as zero output. For Ironman, count self-gathering time for keys and scraps, and separately credit materials required for later progression.
+
+
 ## Sources and verification
 
 Game mechanics and source interactions are based primarily on wiki reference tables; practical recommendations synthesize community advice. Several references predate 0.28; verify tooltips and live rewards after patches.
