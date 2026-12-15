@@ -53,6 +53,10 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 
 Do not use outdated 2M-health T4 assumptions. Dodge Ferocious Charge; Bloodfrenzy punishes repeated hits and killing pups, so handle adds deliberately. T5: identify the possessed Alpha Chief and kill that one to open a damage window; killing an unpossessed chief is penalized. At two-thirds health possession is harder to track; at one-third the boss enters Polterage and attacks directly. Prioritize survival and telegraphs over damage greed.
 
+## Current recipe dependencies
+
+The final 0.28 recipe adjustments supersede earlier bullets in the same patch notes: Armor of the Pack uses ordinary Wolf Teeth (512 for the set), not Gold Teeth. Armor of Growth is unlocked at Dark Wood Logs VI and needs 384 Enchanted Dark Oak Logs for the set. Reserve 256 Enchanted Fig Logs for the Mastiff set; the Pooch upgrade also requires two Grizzly Salmon and 32 Figstones. Mana Flux needs 16 Gold Teeth. Pooch is a Wolf VI target. Start these cross-skill materials while leveling Wolf rather than waiting until the unlock. See the official 0.28 release notes below; verify remaining recipe components at crafting time.
+
 ## When to move up
 
 - Clear the previous tier and verify the next tier gate at Maddox.
