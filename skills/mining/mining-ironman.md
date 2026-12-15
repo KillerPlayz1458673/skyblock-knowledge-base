@@ -8,6 +8,8 @@ permalink: /skills/mining/ironman/
 > Version 1.1 — audited progression guide (research edition) | 2026-12-15 | SkyBlock 0.28
 > Standalone Ironman route; self-obtained materials, NPC income and Forge scheduling.
 
+> For practical builds, routes and reward-specific bonuses for all three powders, see the [Powder Mining how-to guide](../powder/).
+
 ## Quick start — what should I do next?
 
 Find your first unfinished stage below. Keep Forge slots active, reserve recipe materials, and take advantage of limited-time Mining Fiestas. At HOTM 7 build powder and gather Nucleus supplies together; at HOTM 10 specialize for NPC coins or account materials. Ironman cannot rely on player trading, Auction House or ordinary Bazaar purchases; check permitted NPC transactions and limits [34].
@@ -367,6 +369,8 @@ For 60 mixtures, reserve 240 Fine each of Jade, Amber, Amethyst and Sapphire plu
 - [ ] Maintain a coin reserve for NPC fees, Kat, forging, fuel, forging Perfect gemstones and other skills.
 
 ## Stage 6 — Powder foundation (HOTM 7)
+
+For step-by-step grinding methods and dedicated HOTM builds, use the [Powder Mining how-to guide](../powder/). This section covers progression milestones.
 
 ### A. Gemstone powder — default first long grind
 
