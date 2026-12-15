@@ -27,7 +27,7 @@ All rows apply to both profiles. The final column explains the self-obtained rou
 | Archer | Dragon Shortbow (not dungeonized) | Glacite or non-dungeon Unstable Dragon | Skeleton | Keep moving and stock arrows. | Complete Lone Adventurer quest and Seer drop; no AH shortcut. |
 | Mage | Non-dungeon Frozen Scythe or existing magic weapon; Super Cleaver fallback | Dark Goggles + Wise-reforged Glacite; non-dungeon Wise Dragon at Combat 16 | Sheep | If no usable magic weapon, use Berserk temporarily. | Craft Frozen Scythe only if ice resources already available; save Dreadlord drops until Cata 3. |
 | Tank | Super Cleaver | Hardened Diamond or non-dungeon Old Dragon; Zombie's Heart if eligible | Blue Whale / Turtle | Stay near allies but avoid absorbing unnecessary damage. | Farm Heavy pieces for later use; craft healing helmet. |
-| Healer | Super Cleaver or Dragon Shortbow | Same as Berserk; Zombie's Heart if needed | Blue Whale or Lion | Use Healing Circle and contribute damage; early milestone 3 can be difficult. | Reuse existing armor; no need for specialist healing purchases. |
+| Healer | Super Cleaver or Dragon Shortbow | Same as Berserk; Zombie's Heart if needed | Blue Whale or Lion | Use Healing Circle and contribute damage; class milestones are disabled in Entrance. | Reuse existing armor; no need for specialist healing purchases. |
 
 ## Repeat-farming loadouts (after this floor is cleared)
 
@@ -73,7 +73,7 @@ Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or bet
 
 ## Clearing and score
 
-Clear starred mobs to unlock doors; split rooms only when safe. Learn puzzles and secrets, avoid deaths, and communicate before entering the boss. Reach class milestone 2 to open post-boss chests; aim for 3 or higher for participation; healing classes should contribute damage and healing rather than idle. Focus on survival and learning rather than score.
+Clear starred mobs to unlock doors; split rooms only when safe. Learn puzzles and secrets, avoid deaths, and communicate before entering the boss. Entrance has no class milestones or post-boss reward chests. Learn room clearing, survival and the Watcher encounter; from Floor I onward, reach at least class milestone 2 to open reward chests.
 
 ## Boss strategy
 
@@ -96,13 +96,13 @@ Berserk clears grouped mobs; Archer removes ranged enemies; Mage uses splash dam
 
 ## Rewards and account progression
 
-Mob-drop dungeon armor, essence, early weapons and Catacombs XP. Entrance has no normal paid boss reward chest progression. Keep usable drops and salvage redundant items at Malik.
+Mob-drop dungeon armor, essence, early weapons and Catacombs XP. Entrance has no post-boss dungeon reward chest and class milestones are disabled. Keep usable drops and salvage redundant items at Malik.
 
 ### Main vs Ironman priorities
 
 Super Cleaver (80k + Cleaver) and Dark Goggles (80k) from Ophelia; save for healing and arrows.
 
-Main: compare current auction/Bazaar costs and purchase only meaningful upgrades. Ironman: keep materials and duplicate useful gear, salvage only items you no longer need, and reserve chest coins before queueing. 
+Main: compare current auction/Bazaar costs and purchase only meaningful upgrades. Ironman: keep materials and duplicate useful gear, salvage only items you no longer need, and begin reserving chest coins for Floor I and later. 
 
 ## Move to the next stage when
 
@@ -115,7 +115,7 @@ Reach Cata 1 and complete Entrance. Farm more Entrance runs if survival is poor.
 
 ## Measuring progression
 
-Log 10 runs with class, Cata level, clear time, boss time, deaths, score, completion, earned Cata XP and chest spending. Calculate XP/hour as total earned XP divided by total elapsed hours (include queue and failed runs). Compare successful completions/hour and desired-drop eligibility before switching floors. Main: subtract chest fees from realistic sale proceeds; Ironman: track required materials and coins per usable reward instead of hypothetical profit. Do not treat a carry as a readiness benchmark.
+Log 10 runs with class, Cata level, clear time, boss time, deaths, score, completion, earned Cata XP and chest spending. Calculate XP/hour as total earned XP divided by total elapsed hours (include queue and failed runs). Compare successful completions/hour and desired-drop eligibility before switching floors. Track mob-drop equipment and essence; chest spending is not applicable to Entrance. On later floors, account for chest costs. Do not treat a carry as a readiness benchmark.
 
 ## References
 
