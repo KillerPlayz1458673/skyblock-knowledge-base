@@ -5,7 +5,7 @@ permalink: /systems/bestiary/
 
 # Bestiary
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -25,6 +25,12 @@ Standard can choose cheap gear optimized for speed; Ironman should prioritize fa
 ## Exit checklist
 All accessible low-effort tiers checked; next milestone estimated by measured kill rate; rare/event families tracked separately. No unmeasured kills/hour or fixed global ranking is claimed.
 
+## December 15 mechanics audit
+
+Account for the August 4, 2026 Bestiary rebalance and 0.28 families including Redstone Piglin, Park Spirits, Poochtergeist and Restless Spirit. Do not carry over old kill thresholds. Use current family counters and distinguish family rewards from overall milestones.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -33,10 +39,13 @@ All accessible low-effort tiers checked; next milestone estimated by measured ki
 
 ## Sources
 
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/August_4)
+- [Audit reference](https://skyblockprogress.com/changelog)
+
 - [Bestiary](https://hypixelskyblock.minecraft.wiki/w/Bestiary)
 - [SkyBlock Guide](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide)
 - [SkyBlock Levels](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Levels)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
