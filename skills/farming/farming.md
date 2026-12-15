@@ -12,6 +12,10 @@ permalink: /skills/farming/normal/
 
 Find your first unfinished milestone below. If you are below Farming 40, prioritize skill XP and the armor chain. If you have not unlocked the Greenhouse, push Garden 7 immediately and start Beth's quest in parallel. At Garden 9, mushrooms are a strong XP route. At Farming 40, decide whether you want active crop income, pest farming or a combination. At Farming 50, unlock Helianthus and finish the unique gold medals needed for Farming 60. Do not wait until endgame to begin time-gated Garden content.
 
+## Activity guides
+
+See the [Farming activity index](../activities/) for dedicated how-to guides covering contests, pests, Greenhouse, feasts, visitors, DNA, chips, plots, crop farming, XP and profit.
+
 ## Contents
 
 - [Progression roadmap](#progression-roadmap)

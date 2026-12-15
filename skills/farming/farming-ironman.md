@@ -12,6 +12,10 @@ permalink: /skills/farming/ironman/
 
 Find the first unfinished armor or Garden milestone. On Ironman, the next armor recipe decides your crop rotation, not Bazaar prices. Keep the Greenhouse running and accept Beth early. Farm for collection unlocks, armor materials and Jacob's Tickets together; use mushrooms for XP only after the current material bottleneck is addressed. Sell surplus to NPCs after reserving the next recipes. Do not sacrifice an irreplaceable progression drop to obtain a short-lived upgrade.
 
+## Activity guides
+
+See the [Farming activity index](../activities/) for dedicated how-to guides covering contests, pests, Greenhouse, feasts, visitors, DNA, chips, plots, crop farming, XP and profit.
+
 ## Contents
 
 - [Progression roadmap](#progression-roadmap)
