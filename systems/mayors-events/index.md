@@ -5,7 +5,7 @@ permalink: /systems/mayors-events/
 
 # Mayors and Events
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -30,6 +30,12 @@ Prioritize event-exclusive materials and accessories that cannot be obtained on 
 ## Event checklist
 Confirm live perk and start/end in Calendar, define target reward and quantity, verify gear and inventory, play the eligible activity, claim rewards, record remaining objective. If the perk is absent, use ordinary progression instead. Consult skill activity guides for detailed mining, farming and fishing routes.
 
+## December 15 mechanics audit
+
+0.27.2 is the official Minister update. Diana's Frenzied Growth is +25 Pet Growth in 0.28 when active; check the elected perk, not just the candidate. Fishing Festival and Mining Fiesta routes must use current skill activity guides rather than pre-0.28 gear.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -38,10 +44,12 @@ Confirm live perk and start/end in Calendar, define target reward and quantity, 
 
 ## Sources
 
+- [Audit reference](https://hypixel.net/threads/hypixel-skyblock-0-27-2-the-minister-update-greenhouse-qol-and-more.6159904/)
+
 - [Mayor Election](https://hypixelskyblock.minecraft.wiki/w/Mayor_Election)
 - [Events](https://hypixelskyblock.minecraft.wiki/w/Events)
 - [Changelog/2026/October 6](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
