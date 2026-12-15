@@ -5,7 +5,7 @@ permalink: /systems/daily-weekly/
 
 # Daily and Weekly Activities
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -29,6 +29,12 @@ Standard checks market sales, taxes and upgrade payback. Ironman checks NPC coin
 ## Exit checklist
 No important cooldown missed, no production overflow, one clear next goal, and unnecessary routines removed. This is a flexible routine, not a claim that all tasks have weekly resets.
 
+## December 15 mechanics audit
+
+Experimentation Table unlocks at Enchanting X. Separate actual daily resets from production timers and optional review. Reserve daily commission time while HOTM bonuses remain useful; use the live timer and current skill guide. Do not mistake a weekly review for an in-game weekly reset.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -37,10 +43,13 @@ No important cooldown missed, no production overflow, one clear next goal, and u
 
 ## Sources
 
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table)
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Periodic_Tasks)
+
 - [SkyBlock Guide](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide)
 - [Events](https://hypixelskyblock.minecraft.wiki/w/Events)
 - [Account %26 Profile Upgrades](https://hypixelskyblock.minecraft.wiki/w/Account_%26_Profile_Upgrades)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
