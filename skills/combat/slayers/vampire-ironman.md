@@ -15,13 +15,13 @@ Secure Globulate Timecharm in the Rift and clear Sven III; higher tiers require 
 
 ## Boss tiers
 
-| Tier | Boss HP | Quest Combat XP | Base fee | Slayer XP |
+| Tier | Boss HP | Combat XP to spawn | Base fee | Slayer XP |
 |---|---:|---:|---:|---:|
 | 1 | 625 | 360 | 2,000 Motes | 10 |
 | 2 | 1,100 | 450 | 4,000 Motes | 25 |
-| 3 | See boss table | 600 | 5,000 Motes | 100 |
-| 4 | See boss table | 750 | 7,000 Motes | Check table |
-| 5 | See boss table | 900 | 10,000 Motes | Check table |
+| 3 | 1,800 | 600 | 5,000 Motes | 60 |
+| 4 | 2,400 | 750 | 7,000 Motes | 120 |
+| 5 | 3,000 | 900 | 10,000 Motes | 150 |
 
 Fees exclude discounts; quest XP differs from Slayer XP. Refer to the [boss table](https://hypixelskyblock.minecraft.wiki/w/Riftstalker_Bloodfiend) for live values and additional gates.
 
