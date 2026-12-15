@@ -45,7 +45,7 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 
 ## Upgrade order and build details
 
-**Hotbar:** clearing weapon, katana, healing wand, orb, instant heal, AOTE/AOTV, summon weapon or eligible shortbow, utility. Soulcry consumes mana; choose Ultimate Wise if uptime is poor, or a damage ultimate if mana is stable. Use Ender Slayer, Drain/Syphon, Execute and Triple Strike; Ancient on FD if available, otherwise Fierce. Add Hot Potato Books before expensive recombs. Use Itchy for attack speed or a defensive power when learning. Shield hits, beacons and heads take priority over DPS. Level 3 = Voidedge; 4 = FD; 5 = Vorpal/Juju; 6 = Atomsplit; 7 = Terminator/Core eligibility. Juju is not required to reach its own unlock.
+**Hotbar:** clearing weapon, katana, healing wand, orb, instant heal, AOTE/AOTV, summon weapon or eligible shortbow, utility. Soulcry consumes mana; choose Ultimate Wise if uptime is poor, or a damage ultimate if mana is stable. Use Ender Slayer, Drain or Life Steal (Drain restores Vitality; choose one), Execute and Triple Strike; Ancient on FD if available, otherwise Fierce. Add Hot Potato Books before expensive recombs. Use Itchy for attack speed or a defensive power when learning. Shield hits, beacons and heads take priority over DPS. Level 3 = Voidedge; 4 = FD; 5 = Vorpal/Juju; 6 = Atomsplit; 7 = Terminator/Core eligibility. Juju is not required to reach its own unlock.
 
 ## Mechanics and fight execution
 
