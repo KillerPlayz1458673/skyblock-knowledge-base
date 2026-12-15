@@ -16,7 +16,7 @@ Collection progress unlocks recipes and systems; purchasing materials normally d
 | Copper | Golemforge chapters and Autostep | Mine Golemforge veins; IV for Autostep |
 | Iron, gold | Chapter progression, equipment and crafts | Golemforge, then minions or mining |
 | Redstone | Accessory capacity and compactor progression | Deep Caverns chapter then redstone minions |
-| Cobblestone | Super Compactor 3000 at X | Mine or cobblestone minion |
+| Cobblestone | Super Compactor 3000 at IX | Mine or cobblestone minion |
 | Coal | Fuel and mining progression | Mining and minions |
 | Diamond | Speckled equipment and later crafts | Diamond chapter, minions |
 | Emerald | Talisman of Coins and collection rewards | Slimehill chapter |
