@@ -48,7 +48,7 @@ These are shared Normal/Ironman targets, not mandatory minimums. For Ironman, us
 
 ### Class-specific tuning checklist
 
-- **Berserk:** use sustained physical damage, full crit chance and Syphon when eligible; test whether a damage pet or defensive pet reduces deaths. Keep a ranged option for awkward targets if usable.
+- **Berserk:** use sustained physical damage, full crit chance and Drain or Life Steal when eligible (choose one; Drain restores Vitality, not direct HP); test whether a damage pet or defensive pet reduces deaths. Keep a ranged option for awkward targets if usable.
 - **Archer:** stock arrows, tune crit chance and attack speed, use Power and eligible Overload; prioritize consistent hits over expensive enchant levels. Avoid duplicate Archer if party composition can support a different class.
 - **Mage:** maintain mana, use Heroic and appropriate magic enchantments, prioritize a sustainable area-clear weapon. Swap a defensive pet or armor piece if dying; don't sacrifice all intelligence for defense.
 - **Tank:** use a damage clear set if safe; before boss swap to defensive set, pet and healing helmet. Remain near allies when redirecting damage, but do not stand in avoidable hazards. Use Castle of Stone during major damage windows.
@@ -58,7 +58,7 @@ These are shared Normal/Ironman targets, not mandatory minimums. For Ironman, us
 
 | Class | Weapon reforge / enchant focus | Armor reforge | Accessory power |
 |---|---|---|---|
-| Berserk | Sharp/Spicy early, Fabled/Withered when eligible; sustained-hit damage and Syphon | Fierce, then Ancient | Bloody or Itchy; balance crit chance/damage |
+| Berserk | Sharp/Spicy early, Fabled/Withered when eligible; sustained-hit damage and Drain (formerly Syphon) | Fierce, then Ancient | Bloody or Itchy; balance crit chance/damage |
 | Archer | Unreal/Rapid early; Spiritual/Precise when eligible; Power, Overload when eligible | Fierce, then Ancient | Itchy/Bloody; tune attack speed and crit chance |
 | Mage | Heroic; applicable magic enchants and Ultimate Wise as affordable | Necrotic; Loving chestplate if available, Wise budget | Sighted or other mana power |
 | Tank | Damage reforge for clear weapon; healing tools | Reinforced early, Giant for boss armor | Healthy/defensive power for survival; damage power for clear if safe |
