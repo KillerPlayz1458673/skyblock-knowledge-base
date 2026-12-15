@@ -32,4 +32,4 @@ Master Mode and Kuudra are intentionally excluded.
 
 ## How to use the expanded guides
 
-Start with the first-clear table, then use the separate repeat-farming builds after the floor is unlocked. Follow the profile-specific upgrade priorities and boss checklist. Every floor includes a failure-recovery tip, exit milestone and a ten-run benchmark method. Class milestone 2 is the minimum for post-boss chests; score and floor-specific rules determine the available chest tiers. See [Class Milestones](https://hypixelskyblock.minecraft.wiki/w/Class_Milestones).
+Start with the first-clear table, then use the separate repeat-farming builds after the floor is unlocked. Follow the profile-specific upgrade priorities and boss checklist. Every floor includes a failure-recovery tip, exit milestone and a ten-run benchmark method. From Floor I onward, class milestone 2 is the minimum for post-boss chests; score and floor-specific rules determine the available chest tiers. Entrance has neither class milestones nor post-boss reward chests. See [Class Milestones](https://hypixelskyblock.minecraft.wiki/w/Class_Milestones).
