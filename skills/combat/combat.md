@@ -230,7 +230,7 @@ Compare current auction listings for tradeable pieces with the opportunity cost 
 - [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power), [Power Stones](https://hypixelskyblock.minecraft.wiki/w/Power_Stones), [Crimson Armor](https://hypixelskyblock.minecraft.wiki/w/Crimson_Armor).
 - [2026 combat changes](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6), [community melee guide](https://hypixel.net/threads/hypixel-skyblock-melee-damage-guide-for-new-or-returning-players.6056614/).
 
-Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Dedicated Slayer loadouts are linked below; Dungeon loadouts remain deferred.
+Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Dedicated Slayer and normal Catacombs loadouts are linked below.
 
 ## Dedicated Slayer guides — Normal
 
@@ -240,3 +240,16 @@ Release limitations: item-specific requirements and recipes may change; consult 
 - [Enderman Slayer — Voidgloom Seraph]({{ site.baseurl }}/skills/combat/slayers/enderman/)
 - [Blaze Slayer — Inferno Demonlord]({{ site.baseurl }}/skills/combat/slayers/blaze/)
 - [Vampire Slayer — Riftstalker Bloodfiend]({{ site.baseurl }}/skills/combat/slayers/vampire/)
+
+## Dedicated Catacombs guides
+
+[All normal dungeon floors and class loadouts]({{ site.baseurl }}/skills/combat/dungeons/)
+
+- [Entrance — The Watcher]({{ site.baseurl }}/skills/combat/dungeons/entrance/)
+- [Floor 1 — Bonzo]({{ site.baseurl }}/skills/combat/dungeons/floor-1/)
+- [Floor 2 — Scarf]({{ site.baseurl }}/skills/combat/dungeons/floor-2/)
+- [Floor 3 — The Professor]({{ site.baseurl }}/skills/combat/dungeons/floor-3/)
+- [Floor 4 — Thorn]({{ site.baseurl }}/skills/combat/dungeons/floor-4/)
+- [Floor 5 — Livid]({{ site.baseurl }}/skills/combat/dungeons/floor-5/)
+- [Floor 6 — Sadan]({{ site.baseurl }}/skills/combat/dungeons/floor-6/)
+- [Floor 7 — Maxor, Storm, Goldor and Necron]({{ site.baseurl }}/skills/combat/dungeons/floor-7/)
