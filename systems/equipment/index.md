@@ -5,7 +5,7 @@ permalink: /systems/equipment/
 
 # Equipment
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -29,6 +29,12 @@ Compare base stat, rarity, reforge, enchant or other applicable modifier, and se
 ## Exit checklist
 All four slots filled for main activities, requirements met, reforges matched to objective, loadouts saved where available. Exact best-in-slot combinations belong to skill and floor guides; compare them before major upgrades.
 
+## December 15 mechanics audit
+
+Peony is the current name of Lotus equipment (May 6, 2026). Rift Necklace no longer grants base Magic Find and reaches base Mythic at eight secured charms in 0.27.3. Do not buy it or recommend it on the basis of obsolete Magic Find stats. Compare dungeon scaling only on compatible pieces.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -37,11 +43,13 @@ All four slots filled for main activities, requirements met, reforges matched to
 
 ## Sources
 
+- [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Peony_Set)
+
 - [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment)
 - [Loadouts](https://hypixelskyblock.minecraft.wiki/w/Loadouts)
 - [Ender Gauntlet](https://hypixelskyblock.minecraft.wiki/w/Ender_Gauntlet)
 - [Lone Adventurer](https://hypixelskyblock.minecraft.wiki/w/Lone_Adventurer)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
