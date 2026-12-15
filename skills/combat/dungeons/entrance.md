@@ -5,7 +5,7 @@ permalink: /skills/combat/dungeons/entrance/
 
 # Catacombs Entrance — The Watcher
 
-> Version 1.0 — 2026-12-15 | Normal difficulty | Main and Ironman
+> Version 1.1 — 2026-12-15 | Normal difficulty | Main and Ironman
 
 [Dungeon index]({{ site.baseurl }}/skills/combat/dungeons/) · [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/) · [Next: F1]({{ site.baseurl }}/skills/combat/dungeons/floor-1/)
 
@@ -19,7 +19,7 @@ permalink: /skills/combat/dungeons/entrance/
 
 ## Class loadouts — first clear and progression
 
-All rows apply to both profiles. The final column explains the self-obtained route; Main may buy tradeable equivalents after meeting their use gates. Optional alternatives are not mandatory purchases. Gear from this floor is only recommended after completion where required.
+All rows apply to both profiles. The final column explains the self-obtained route; Main may buy tradeable equivalents after meeting their use gates. Optional alternatives are not mandatory purchases. Use only items whose personal requirements are met. Gear from this floor is only recommended after completion where required.
 
 | Class | Weapon | Armor | Pet | Role / upgrade note | Ironman acquisition |
 |---|---|---|---|---|---|
@@ -28,6 +28,31 @@ All rows apply to both profiles. The final column explains the self-obtained rou
 | Mage | Non-dungeon Frozen Scythe or existing magic weapon; Super Cleaver fallback | Dark Goggles + Wise-reforged Glacite; non-dungeon Wise Dragon at Combat 16 | Sheep | If no usable magic weapon, use Berserk temporarily. | Craft Frozen Scythe only if ice resources already available; save Dreadlord drops until Cata 3. |
 | Tank | Super Cleaver | Hardened Diamond or non-dungeon Old Dragon; Zombie's Heart if eligible | Blue Whale / Turtle | Stay near allies but avoid absorbing unnecessary damage. | Farm Heavy pieces for later use; craft healing helmet. |
 | Healer | Super Cleaver or Dragon Shortbow | Same as Berserk; Zombie's Heart if needed | Blue Whale or Lion | Use Healing Circle and contribute damage; early milestone 3 can be difficult. | Reuse existing armor; no need for specialist healing purchases. |
+
+## Repeat-farming loadouts (after this floor is cleared)
+
+These are shared Normal/Ironman targets, not mandatory minimums. For Ironman, use the first-clear alternatives until the listed drop or collection reward is earned. Main players should compare total upgrade cost including stars, reforges and enchants.
+
+| Class | Farming build / next upgrade |
+|---|---|
+| Berserk | Super Cleaver, Fierce Glacite, Lion; keep Void Sword for overworld |
+| Archer | Dragon Shortbow, Fierce Glacite, Skeleton; learn ranged aim |
+| Mage | Existing Frozen Scythe, Dark Goggles and 3 Wise Glacite pieces, Sheep; switch class if no usable magic weapon |
+| Tank | Super Cleaver, Heavy pieces once usable, Turtle; retain Hardened Diamond until then |
+| Healer | Super Cleaver, Glacite with Zombie's Heart if usable, Blue Whale; circle allies |
+
+### Upgrade priorities by profile
+
+- **Normal:** Buy a Cleaver upgrade and inexpensive basic reforges; do not buy expensive dungeon armor with unmet requirements.
+- **Ironman:** Farm Glacite or craft Hardened Diamond, complete Lone Adventurer for Dragon Shortbow, keep Rotten/Heavy/Skeleton drops; reserve NPC weapon coins.
+
+### Class-specific tuning checklist
+
+- **Berserk:** use sustained physical damage, full crit chance and Syphon when eligible; test whether a damage pet or defensive pet reduces deaths. Keep a ranged option for awkward targets if usable.
+- **Archer:** stock arrows, tune crit chance and attack speed, use Power and eligible Overload; prioritize consistent hits over expensive enchant levels. Avoid duplicate Archer if party composition can support a different class.
+- **Mage:** maintain mana, use Heroic and appropriate magic enchantments, prioritize a sustainable area-clear weapon. Swap a defensive pet or armor piece if dying; don't sacrifice all intelligence for defense.
+- **Tank:** use a damage clear set if safe; before boss swap to defensive set, pet and healing helmet. Remain near allies when redirecting damage, but do not stand in avoidable hazards. Use Castle of Stone during major damage windows.
+- **Healer:** use a functional damage set to clear rooms and a support swap if needed. Use Healing Circle proactively, Wish for emergencies and revive tools when available; do not idle waiting for teammates to take damage.
 
 ## Build settings and support items
 
@@ -48,7 +73,7 @@ Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or bet
 
 ## Clearing and score
 
-Clear starred mobs to unlock doors; split rooms only when safe. Learn puzzles and secrets, avoid deaths, and communicate before entering the boss. Reach class milestone 3 where possible for rewards; healing classes should contribute damage and healing rather than idle. Focus on survival and learning rather than score.
+Clear starred mobs to unlock doors; split rooms only when safe. Learn puzzles and secrets, avoid deaths, and communicate before entering the boss. Reach class milestone 2 to open post-boss chests; aim for 3 or higher for participation; healing classes should contribute damage and healing rather than idle. Focus on survival and learning rather than score.
 
 ## Boss strategy
 
@@ -57,6 +82,17 @@ Clear rooms with your party, obtain the Wither Key from marked mobs and open the
 ### Class responsibilities
 
 Berserk clears grouped mobs; Archer removes ranged enemies; Mage uses splash damage if available; Tank stays with vulnerable allies; Healer uses circle and contributes to kills.
+
+## Step-by-step run checklist
+
+1. At Mort select Entrance and confirm Combat 15; bring a friend or party.
+2. Clear starred enemies together; use cover against Skeleton Masters and avoid charging minibosses alone.
+3. Pick up keys, open locked doors, reach Blood and defeat each Watcher wave.
+4. Wait for completion; check earned Catacombs XP and keep usable dungeon drops.
+
+**Common failure and recovery:** If a single miniboss wipes the group, fight it from cover with ranged attacks and return to overworld progression if needed.
+
+**Exit milestone:** Cata 1, usable weapon, basic healing, enough coins for arrows and first paid floor.
 
 ## Rewards and account progression
 
@@ -77,12 +113,17 @@ Reach Cata 1 and complete Entrance. Farm more Entrance runs if survival is poor.
 - Complete five consecutive runs without recurring deaths before farming higher difficulty.
 - Confirm next floor and gear requirements.
 
+## Measuring progression
+
+Log 10 runs with class, Cata level, clear time, boss time, deaths, score, completion, earned Cata XP and chest spending. Calculate XP/hour as total earned XP divided by total elapsed hours (include queue and failed runs). Compare successful completions/hour and desired-drop eligibility before switching floors. Main: subtract chest fees from realistic sale proceeds; Ironman: track required materials and coins per usable reward instead of hypothetical profit. Do not treat a carry as a readiness benchmark.
+
 ## References
 
 - [Floor mechanics, rewards and gates](https://hypixelskyblock.minecraft.wiki/w/The_Catacombs_-_Entrance)
 - [Catacombs guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Catacombs_Guide)
 - [Class guides: Berserk](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Berserk_Guide) · [Archer](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Archer_Guide) · [Right-click Mage](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Right-Click_Mage_Guide) · [Tank](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Tank_Guide) · [Healer](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Healer_Guide)
 - [Dungeoneering item gates](https://hypixelskyblock.minecraft.wiki/w/Dungeoneering) · [Reward chests](https://hypixelskyblock.minecraft.wiki/w/Dungeon_Reward_Chest) · [Score](https://hypixelskyblock.minecraft.wiki/w/Dungeon_Score)
+- [Class milestones](https://hypixelskyblock.minecraft.wiki/w/Class_Milestones) · [Ironman community progression (older; verify item gates)](https://hypixel.net/threads/the-2024-ironman-dungeons-guide.5645623/)
 - [Community video: Entrance to F7](https://www.youtube.com/watch?v=XXMQreiT6Dk)
 - [Cleaver progression](https://hypixelskyblock.minecraft.wiki/w/Super_Cleaver) · [Hyper Cleaver](https://hypixelskyblock.minecraft.wiki/w/Hyper_Cleaver) · [Giant Cleaver](https://hypixelskyblock.minecraft.wiki/w/Giant_Cleaver)
 

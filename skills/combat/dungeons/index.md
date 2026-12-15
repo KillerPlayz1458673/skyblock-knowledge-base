@@ -5,7 +5,7 @@ permalink: /skills/combat/dungeons/
 
 # Catacombs Dungeon Guides
 
-> Version 1.0 — 2026-12-15 | Normal difficulty | Main and Ironman
+> Version 1.1 — 2026-12-15 | Normal difficulty | Main and Ironman
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
 
@@ -29,3 +29,7 @@ Berserk is a strong low-RNG starting class: Super Cleaver (80k + Cleaver) → Hy
 Master Mode and Kuudra are intentionally excluded.
 
 [Catacombs reference](https://hypixelskyblock.minecraft.wiki/w/The_Catacombs)
+
+## How to use the expanded guides
+
+Start with the first-clear table, then use the separate repeat-farming builds after the floor is unlocked. Follow the profile-specific upgrade priorities and boss checklist. Every floor includes a failure-recovery tip, exit milestone and a ten-run benchmark method. Class milestone 2 is the minimum for post-boss chests; score and floor-specific rules determine the available chest tiers. See [Class Milestones](https://hypixelskyblock.minecraft.wiki/w/Class_Milestones).
