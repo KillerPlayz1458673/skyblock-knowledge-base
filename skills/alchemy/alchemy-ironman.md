@@ -1,0 +1,66 @@
+---
+title: "Alchemy Progression — Ironman"
+permalink: /skills/alchemy/ironman/
+---
+
+# Alchemy progression — Ironman
+
+Research baseline: December 15, 2026. Version 1.0. Optimize total gathering plus brewing time, not Bazaar prices.
+
+## Quick route
+
+1. Unlock basic collections, set up a small manual brewing station and save wart, bottles and glowstone.
+2. Choose sugar cane farming or gold mining based on existing gear; do not build a second expensive setup solely for Alchemy.
+3. Reserve materials for required tools, accessories and other upgrades before brewing surplus.
+4. Stockpile toward a useful Derpy window, test actual XP with your available Wisdom, then brew to 50.
+
+## Checkpoints
+
+| Level | Goal | Recommended material route |
+|---|---|---|
+| 0–10 | Learn brewing | Spare gold ingots or basic crops; use all three slots |
+| 10–25 | Build stockpile alongside other skills | Garden cane or early gold mining; minions if convenient |
+| 25–40 | Specialize in the faster gathering route | Enchanted cane or gold blocks; use spare fermented eyes |
+| 40–50 | Finish efficiently | Recalculate required materials, use active XP buffs and bulk brew |
+| 50 | Stop XP-only gathering | Maintain God Potion and complete optional pets |
+
+## Farming route
+
+Unlock the Garden and sugar cane crop access; use the best owned farming armor (Farm Armor or later Melon → Cropie → Squash → Fermento as requirements permit), a Turing Sugar Cane Hoe where available, and a Rabbit for Farming XP or Elephant/Mooshroom Cow for yield as appropriate. Prioritize Farming Fortune, crop upgrades and a consistent layout. Do not sacrifice required hoe upgrades for early Alchemy. One Enchanted Sugar Cane represents 160 enchanted sugar, or 25,600 raw cane. Use observed enchanted cane/hour rather than a theoretical fortune calculation. See [Ironman farming]({{ site.baseurl }}/skills/farming/ironman/).
+
+## Mining route
+
+Start with Gold Mine or Dwarven Mines gold for early ingredients. Progress to Crystal Hollows Mines of Divan gold with a suitable pickaxe or drill and your best mining armor (Glacite early, then Yog or other unlocked sets, Divan later). Use an appropriate mining pet and invest in Mining Speed and Fortune through Heart of the Mountain. Check breaking power, access and actual yield; do not buy or craft expensive mining equipment just for this grind. One Enchanted Gold Block represents 160 enchanted gold ingots, or 25,600 raw gold. Reserve gold for mining upgrades, pets and collections. See [Ironman mining]({{ site.baseurl }}/skills/mining/ironman/).
+
+## Other materials and passive production
+
+Enchanted Fermented Spider Eye uses an enchanted spider eye plus sugar and brown mushrooms; check the unlocked recipe in game. Use spider drops or minions and spare crop materials, rather than forcing a three-resource grind if cane or gold is faster. A sugar cane or gold minion with compaction and storage can supplement gathering; compare its output against the opportunity cost of other minions. Farm or collect Nether Wart, obtain glass bottles via crafting or permitted NPC purchase, and gather glowstone in accessible Nether areas as needed. Weakness starts from water and saves wart. Enchanted Gold Ingots give only 900 base XP per stand, so reserve them for small early batches unless your measured total time genuinely favors them.
+
+## Gathering comparison
+
+For each candidate, time 15–30 minutes including travel, compacting and restocking. Convert yield to finished ingredients per hour. Required gathering hours = remaining ingredients / observed ingredients per hour. Add brewing time and any modifier gathering. Example: at a hypothetical 30 cane/hour versus 45 gold blocks/hour, 545 ingredients require about 18.2 versus 12.1 hours before brewing. These are illustrative rates, not tested benchmarks.
+
+## Wisdom, events and pets
+
+Obtain available Alchemy XP buffs and compare their replacement time against ingredients saved. A God Potion from Bits is valuable for routine play; Ironman cannot buy one from the Auction House. A Booster Cookie is a coin investment; evaluate the available Ironman purchase route in game. Derpy's skill perk is valuable but not necessary. Year of the Witch pet/accessory rewards may be useful if the event is available; do not postpone indefinitely for them. Level a Sheep or Parrot you need, or use Witch if the extra Wisdom is more valuable. Keep rare pet crafting materials for account progression; no pet resale strategy is required on Ironman.
+
+## Brewing and recovery
+
+Follow the [shared brewing guide]({{ site.baseurl }}/skills/alchemy/brewing/) for exact recipes, ingredient counts and manual collection. Sell unused potions to NPCs; add glowstone only if the extra coins justify its replacement time and alternative uses. Claim level-up coins but do not assume the grind is free. Test one batch before spending months of saved materials. At level 50 the base God Potion duration is 24 hours, with further eligible Parrot bonuses.
+
+## Completion checklist
+
+- [ ] Compare real cane and gold gathering rates.
+- [ ] Reserve collection and equipment materials.
+- [ ] Gather bottles, wart and only worthwhile modifiers.
+- [ ] Confirm active Wisdom and event XP on a test batch.
+- [ ] Recalculate after each stockpile and finish Alchemy 50.
+
+## Sources
+
+- [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy)
+- [Community tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Alchemy_Guide)
+- [Ironman forum discussion](https://hypixel.net/threads/alch-50-ironman.6017308/)
+- [Ironman video guide](https://www.youtube.com/watch?v=Y_2MIrbcL60) (older demonstration)
+- [God Potion](https://hypixelskyblock.minecraft.wiki/w/God_Potion)
+- [Main counterpart]({{ site.baseurl }}/skills/alchemy/normal/)
