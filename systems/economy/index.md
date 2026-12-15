@@ -5,7 +5,7 @@ permalink: /systems/economy/
 
 # Economy
 
-> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+> Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
 
 [All system guides](../index.md)
 
@@ -27,6 +27,12 @@ NPC sell value is the default liquid value for ordinary drops; regular Bazaar/AH
 ## Exit checklist
 Reliable repeatable method, reserve for next objective, measured net rates, a reason for every large upgrade. Static coins/hour rankings are not published without live measured data.
 
+## December 15 mechanics audit
+
+0.27.3 sharply reduced NPC crop prices and raised several gemstone prices. For example, wheat is 2.5 coins, melon slice 0.5, sugar cane 1.5, mushroom 3.5, and rough topaz 5 (raw units). Recalculate every Ironman income estimate rather than applying old farming benchmarks. 0.28 further changes resource sources. Measure actual sale revenue and consumables in the current patch; these examples are not hourly rates.
+
+**Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
 ## Related guides
 
 - [All account-wide systems](../index.md)
@@ -39,7 +45,7 @@ Reliable repeatable method, reserve for next objective, measured net rates, a re
 - [Tutorial:Farming Guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Farming_Guide)
 - [Tutorial:Mining Guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Mining_Guide)
 - [Ironman](https://hypixelskyblock.minecraft.wiki/w/Ironman)
-- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.27.3 patch, Nov 17](https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
 - [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
