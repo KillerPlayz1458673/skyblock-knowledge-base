@@ -1,13 +1,13 @@
 ---
-title: Blaze Slayer — Inferno Demonlord
+title: Blaze Slayer — Inferno Demonlord — Normal
 permalink: /skills/combat/slayers/blaze/
 ---
 
-# Blaze Slayer — Inferno Demonlord
+# Blaze Slayer — Inferno Demonlord — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/blaze-ironman/)
 
 ## Quick start and unlocks
 
@@ -30,7 +30,9 @@ Kill blazes in Smoldering Tomb; choose a clear fighting area with room to see pi
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
+
+Buy tradeable upgrades only after unlocking their use requirements; compare the full setup cost, including healing and accessories. Quest rewards and nontradeable upgrades still require personal progression.
 
 AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
 
@@ -40,15 +42,6 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 2 | Firedust + Twilight (Blaze 2); Necron or Crimson with Sorrow Chestplate if true damage is the blocker; Lion/Wisp; Vanquished equipment; 500–700 AP. |
 | 3 | Starter pair until Blaze 4 then Kindlebane + Mawdredge; 3/4 Crimson or Necron with Sorrow Chestplate, Wisp/Lion; Atonement, Overflux, Wither Cloak optional; 650–850 AP. |
 | 4 | Kindlebane/Mawdredge for first clears if adequate, Pyrochaos + Deathripper at Blaze 6; Fiery/Infernal Crimson as eligible, Sorrow Chestplate if needed; Golden Dragon with bank or Wisp/Lion; Demonslayer Gauntlet at eligible level; 850–1100+ AP. |
-
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Use earned Necron/Crimson and strongest existing melee; craft Vanquished equipment; T1 to Blaze 2. |
-| 2 | Craft both starter daggers; collect Derelict Ashe, magmafish and sulphur for later upgrades. Use earned Necron/Crimson or Frozen Blaze with Blaze pet if already built. |
-| 3 | Craft both middle daggers at Blaze 4, farm T3 to 6 if T4 is inconsistent. Develop Inferno Minions and fuel supply for Vertex materials; do not assume purchase. |
-| 4 | Use middle pair for initial T4 only if consistent; craft final pair at Blaze 6 after Inferno materials obtained. Use Sorrow Chestplate for true defense and earned Crimson pieces, Wisp or owned damage pet. Upgrade Kuudra armor gradually. |
 
 ## Upgrade order and build details
 
@@ -84,6 +77,5 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 
 - [Additional loadout or item reference](https://hypixel.net/threads/how-i-got-to-blaze-slayer-7-in-a-day-blaze-slayer-guide.6151879/)
 - [Additional loadout or item reference](https://asxent.gg/guides/combat-slayer/blaze-slayer)
-- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Inferno_Demonlord)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

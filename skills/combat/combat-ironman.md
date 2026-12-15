@@ -238,13 +238,13 @@ Before purchasing or grinding any of these, verify your current combat, Slayer, 
 - [Lone Adventurer](https://hypixelskyblock.minecraft.wiki/w/Lone_Adventurer), [Dragon fights](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Dragon_Fights_Guide), [Dragon fragments](https://hypixelskyblock.minecraft.wiki/w/Dragon_Fragment).
 - [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power), [Bestiary](https://hypixelskyblock.minecraft.wiki/w/Bestiary), [Combat Wisdom](https://hypixelskyblock.minecraft.wiki/w/Combat_Wisdom), [2026 combat changes](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6).
 
-Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Detailed Slayer and Dungeon loadouts are intentionally deferred.
+Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Dedicated Slayer loadouts are linked below; Dungeon loadouts remain deferred.
 
-## Dedicated Slayer guides
+## Dedicated Slayer guides — Ironman
 
-- [Zombie Slayer — Revenant Horror]({{ site.baseurl }}/skills/combat/slayers/zombie/)
-- [Spider Slayer — Tarantula Broodfather]({{ site.baseurl }}/skills/combat/slayers/spider/)
-- [Wolf Slayer — Sven Packmaster]({{ site.baseurl }}/skills/combat/slayers/wolf/)
-- [Enderman Slayer — Voidgloom Seraph]({{ site.baseurl }}/skills/combat/slayers/enderman/)
-- [Blaze Slayer — Inferno Demonlord]({{ site.baseurl }}/skills/combat/slayers/blaze/)
-- [Vampire Slayer — Riftstalker Bloodfiend]({{ site.baseurl }}/skills/combat/slayers/vampire/)
+- [Zombie Slayer — Revenant Horror]({{ site.baseurl }}/skills/combat/slayers/zombie-ironman/)
+- [Spider Slayer — Tarantula Broodfather]({{ site.baseurl }}/skills/combat/slayers/spider-ironman/)
+- [Wolf Slayer — Sven Packmaster]({{ site.baseurl }}/skills/combat/slayers/wolf-ironman/)
+- [Enderman Slayer — Voidgloom Seraph]({{ site.baseurl }}/skills/combat/slayers/enderman-ironman/)
+- [Blaze Slayer — Inferno Demonlord]({{ site.baseurl }}/skills/combat/slayers/blaze-ironman/)
+- [Vampire Slayer — Riftstalker Bloodfiend]({{ site.baseurl }}/skills/combat/slayers/vampire-ironman/)

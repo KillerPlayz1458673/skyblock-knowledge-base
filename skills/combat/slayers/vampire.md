@@ -1,13 +1,13 @@
 ---
-title: Vampire Slayer — Riftstalker Bloodfiend
+title: Vampire Slayer — Riftstalker Bloodfiend — Normal
 permalink: /skills/combat/slayers/vampire/
 ---
 
-# Vampire Slayer — Riftstalker Bloodfiend
+# Vampire Slayer — Riftstalker Bloodfiend — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/vampire-ironman/)
 
 ## Quick start and unlocks
 
@@ -31,9 +31,9 @@ Stillgore Château vampire mobs. Enter with adequate Rift Time, Motes, Hearts an
 
 Kill Thralls, Fledglings and Splatters; there are no vampire minibosses. Keep enough Rift Time to finish the fight and restart.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
 
-AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
+Earn Rift-local upgrades through quests and Motes; ordinary Auction House gearing does not replace Rift progression.
 
 | Tier | Suggested loadout and readiness |
 |---|---|
@@ -43,19 +43,9 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 4 | Silver-Twist Karambit at Vampire 4 (use Silver-Laced for first clear if needed), Juicy Healing Melon, Holy Ice, Steak Stake, Coven leggings and upgraded Rift helmet. |
 | 5 | Silver-Twist, best unlocked healing melon and ice, Steak Stake, Coven leggings, upgraded Anti-Bite/Wizardman headgear; maximize Hearts/Rift Time. Dentist Relic after Vampire 5, not a prerequisite. |
 
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Progress Rift quests and craft basic weapon/armor; farm local Motes and materials. |
-| 2 | Craft Silver-Laced and Holy Ice from earned local inputs; keep Coven Seals for upgrades. |
-| 3 | Craft healing upgrade and Steak Stake; self-craft transferable Leggings of the Pack outside Rift if needed, then Coven leggings. |
-| 4 | Farm reliable T3 to Vampire 4 (840 XP); craft Silver-Twist and Juicy Healing Melon when eligible; learn T4 without requiring Dentist Relic. |
-| 5 | Farm T4 to Vampire 5 (2400 XP) if needed; craft Dentist Relic only after eligibility and materials; tackle T5 with max accessible Hearts and practiced mechanics. |
-
 ## Upgrade order and build details
 
-**Rift-specific hotbar:** karambit, healing melon, Holy Ice, Steak Stake, movement utility if applicable. Main and Ironman both earn local Motes, Hearts and most gear through Rift progression; trading is not a substitute for quest unlocks. No pets, ordinary accessory powers or overworld reforges recommended. Vampire 1/2/3/4/5 require 20/75/240/840/2400 Slayer XP. No minibosses. T4 requires Combat 15 and T5 Combat 25 in addition to prior clear. Avoid spending Motes on risky T5 attempts until T4 is repeatable.
+**Rift-specific hotbar:** karambit, healing melon, Holy Ice, Steak Stake, movement utility if applicable. Earn local Motes, Hearts and gear through Rift progression. No pets, ordinary accessory powers or overworld reforges recommended. Vampire 1/2/3/4/5 require 20/75/240/840/2400 Slayer XP. No minibosses. T4 requires Combat 15 and T5 Combat 25 in addition to prior clear. Avoid spending Motes on risky T5 attempts until T4 is repeatable.
 
 ## Mechanics and fight execution
 
@@ -85,8 +75,6 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer)
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 
-- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Vampire_Slayer)
-- [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Slayer_Guide)
 - [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Vampire_Dentist_Relic)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

@@ -1,13 +1,13 @@
 ---
-title: Wolf Slayer — Sven Packmaster
+title: Wolf Slayer — Sven Packmaster — Normal
 permalink: /skills/combat/slayers/wolf/
 ---
 
-# Wolf Slayer — Sven Packmaster
+# Wolf Slayer — Sven Packmaster — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/wolf-ironman/)
 
 ## Quick start and unlocks
 
@@ -31,7 +31,9 @@ Ruins or Howling Cave early; investigate the new Moonglade Marsh wolf area after
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
+
+Buy tradeable upgrades only after unlocking their use requirements; compare the full setup cost, including healing and accessories. Quest rewards and nontradeable upgrades still require personal progression.
 
 AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
 
@@ -42,16 +44,6 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 3 | Shaman Sword + Armor of the Pack (Wolf 3) or Strong Dragon; Wolf; Radiant/Mending; 300–400 AP |
 | 4 | Shaman + Mastiff (Wolf 4) initially; Pooch Sword and Mana Flux/Overflux once eligible; Wolf; Restoration; 400–550 AP |
 | 5 | Pooch Sword + Mastiff, Wolf pet, Mana Flux or Overflux, Atonement and Florid; 500–800 AP. Advanced: Wolfhound Armor when eligible or tested Crimson build with Pooch for Bonk. |
-
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Use earned melee and armor; collect Wolf Teeth, do not wait for a rare pet. |
-| 2 | Craft Radiant and Edible Mace as eligible; retain teeth and iron. |
-| 3 | Craft Shaman from Edible Mace, 12 Wolf Teeth and 64 Enchanted Iron; craft Armor of the Pack using Armor of Growth, mutton and Gold Teeth. |
-| 4 | Craft Mastiff at 4; use Shaman until Pooch is unlocked. Craft Mana Flux when eligible; retain Gold Teeth and farm T4 to Wolf 7. |
-| 5 | Use self-crafted Pooch/Mastiff and highest orb; farm T5 for Packmaster Shard, Wolfhound upgrades and Plasma Nucleus. Keep Overflux Capacitors for both orb recipes. |
 
 ## Upgrade order and build details
 
@@ -86,6 +78,5 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [December 8 midgame T5 demonstration](https://www.youtube.com/watch?v=E_ZKia86DTs)
 
-- [Additional loadout or item reference](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

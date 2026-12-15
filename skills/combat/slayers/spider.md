@@ -1,13 +1,13 @@
 ---
-title: Spider Slayer — Tarantula Broodfather
+title: Spider Slayer — Tarantula Broodfather — Normal
 permalink: /skills/combat/slayers/spider/
 ---
 
-# Spider Slayer — Tarantula Broodfather
+# Spider Slayer — Tarantula Broodfather — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/spider-ironman/)
 
 ## Quick start and unlocks
 
@@ -31,7 +31,9 @@ Spider's Den early; Burning Desert Flaming Spiders on Crimson Isle once accessib
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
+
+Buy tradeable upgrades only after unlocking their use requirements; compare the full setup cost, including healing and accessories. Quest rewards and nontradeable upgrades still require personal progression.
 
 AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
 
@@ -42,16 +44,6 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 3 | AOTD + Strong Dragon or Shadow Assassin; Dragon Shortbow for eggs, then Spider Shortbow at Spider 3; Lion; 250 AP |
 | 4 | Tarantula Fang (Spider 4), full Tarantula Armor with accumulated kills; Epic Tarantula; Spider Shortbow, Restoration and Mana Flux; 300–450 AP. Scorpion Foil at 6. |
 | 5 | Scorpion Foil + full Tarantula Armor or damage armor with anti-healing support; Epic/Legendary Tarantula; Spider Shortbow, Restoration/Atonement, Mana Flux, Florid; 450–650 AP. Upgrade to eligible Primordial gear after drops. |
-
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Use earned early melee and Glacite/Hardened Diamond; save webs. |
-| 2 | Continue earned Dragon/Glacite and Void Sword; avoid waiting for AOTD RNG. |
-| 3 | Use Dragon Shortbow from End quest for eggs; farm T3 for Spider Catalysts and craft Spider Shortbow at Spider 3. |
-| 4 | Craft Tarantula Fang and armor at Spider 4, accumulate armor kills; craft Scorpion Foil at 6 with Fang, 32 Tarantula Silk and 8 Tarantula Catalysts. |
-| 5 | Use self-crafted Foil and Tarantula set, Epic Tarantula if obtained, Spider Shortbow, healing wand/orb. Earn Primordial upgrades from T5 rather than requiring them for first clear. |
 
 ## Upgrade order and build details
 
@@ -86,7 +78,6 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 - [Patch 0.28 release notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [November 2026 budget guide](https://hypixel.net/threads/budget-guide-to-tarantula-broodfather.6169717/)
 
-- [Additional loadout or item reference](https://hypixel.net/threads/budget-guide-to-tarantula-broodfather.6169717/)
 - [Additional loadout or item reference](https://hypixelskyblock.minecraft.wiki/w/Scorpion_Foil)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

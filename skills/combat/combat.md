@@ -230,9 +230,9 @@ Compare current auction listings for tradeable pieces with the opportunity cost 
 - [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power), [Power Stones](https://hypixelskyblock.minecraft.wiki/w/Power_Stones), [Crimson Armor](https://hypixelskyblock.minecraft.wiki/w/Crimson_Armor).
 - [2026 combat changes](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6), [community melee guide](https://hypixel.net/threads/hypixel-skyblock-melee-damage-guide-for-new-or-returning-players.6056614/).
 
-Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Detailed Slayer and Dungeon loadouts are intentionally deferred.
+Release limitations: item-specific requirements and recipes may change; consult linked item pages and in-game tooltips before purchases or long grinds. Prices, drop odds and comparative XP/hour have not been independently benchmarked in game. Dedicated Slayer loadouts are linked below; Dungeon loadouts remain deferred.
 
-## Dedicated Slayer guides
+## Dedicated Slayer guides — Normal
 
 - [Zombie Slayer — Revenant Horror]({{ site.baseurl }}/skills/combat/slayers/zombie/)
 - [Spider Slayer — Tarantula Broodfather]({{ site.baseurl }}/skills/combat/slayers/spider/)

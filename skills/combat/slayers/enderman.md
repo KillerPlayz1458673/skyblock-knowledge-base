@@ -1,13 +1,13 @@
 ---
-title: Enderman Slayer — Voidgloom Seraph
+title: Enderman Slayer — Voidgloom Seraph — Normal
 permalink: /skills/combat/slayers/enderman/
 ---
 
-# Enderman Slayer — Voidgloom Seraph
+# Enderman Slayer — Voidgloom Seraph — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/enderman-ironman/)
 
 ## Quick start and unlocks
 
@@ -30,7 +30,9 @@ Endermen in The End initially; Void Sepulture once you can handle Voidlings and 
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
+
+Buy tradeable upgrades only after unlocking their use requirements; compare the full setup cost, including healing and accessories. Quest rewards and nontradeable upgrades still require personal progression.
 
 AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
 
@@ -40,15 +42,6 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 2 | Voidedge + 3/4 Strong/Unstable Dragon and Revived Heart (Zombie 6) or Shadow Assassin; Epic Enderman; Restoration, Mana Flux, Florid; 300–450 AP. Final Destination only after Enderman 4. |
 | 3 | Voidedge + full Final Destination (start 2.5k–10k kills per piece); Epic Enderman; Restoration/Atonement, Mana Flux, necromancy souls; 400–600 AP. Vorpal at 5. |
 | 4 | Vorpal initially only if stable; Atomsplit at 6; full Final Destination 10k–25k+ kills/piece, Epic Enderman, Atonement, Florid, Mana Flux/Overflux, Necromancer Sword/Reaper Scythe with tank souls; 650–850+ AP. Advanced Crimson and damage pet only after survival is solved. |
-
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Use earned Dragon/Shadow Assassin or Ender in End, Void Sword/AOTD; grind T1 to Enderman 3 for Voidedge. |
-| 2 | Craft Voidedge; use earned Dragon pieces + healing helmet if eligible, Epic Enderman from Enderman drops/upgrades; craft healing tools. Grind T2 to Enderman 4; T1 fallback if deaths recur. |
-| 3 | Craft all four Final Destination pieces; accumulate kills on ordinary Endermen before bosses. Voidedge until Vorpal at 5. Use earned Necromancer Sword or Reaper Scythe if available; otherwise Soulcry and practice shield timing. |
-| 4 | Craft Atomsplit at 6; farm armor kills to improve defense, acquire Atonement and Mana Flux. Use earned dungeon souls for hitshields and Epic Enderman. Farm T4 to 7 and core; prepare Terminator materials in parallel. |
 
 ## Upgrade order and build details
 
@@ -85,6 +78,5 @@ Record complete quest cycle time, including spawning, fighting and restarting. S
 
 - [Additional loadout or item reference](https://hypixel.net/threads/w-i-p-ironman-friendly-t1-t3-eman-slayer-setups.6028197/)
 - [Additional loadout or item reference](https://hypixel.net/threads/tier-3-solo-voidgloom-as-a-beginner-11-12-2026.6171999/)
-- [Additional loadout or item reference](https://hypixel.net/threads/compact-guide-for-t4-voidgloom.6160829/)
 
 Loadouts are editorial recommendations based on documented mechanics and community guidance; not independently gameplay-tested. Exact item recipes, current prices and every recent reward gate are not exhaustively audited. Check linked item and boss tables before costly upgrades.

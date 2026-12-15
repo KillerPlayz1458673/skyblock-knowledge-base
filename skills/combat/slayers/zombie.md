@@ -1,13 +1,13 @@
 ---
-title: Zombie Slayer — Revenant Horror
+title: Zombie Slayer — Revenant Horror — Normal
 permalink: /skills/combat/slayers/zombie/
 ---
 
-# Zombie Slayer — Revenant Horror
+# Zombie Slayer — Revenant Horror — Normal
 
-> Version 1.1 — 2026-12-15 | SkyBlock 0.28 | Normal and Ironman
+> Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
 
-[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/)
+[Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/zombie-ironman/)
 
 ## Quick start and unlocks
 
@@ -31,7 +31,9 @@ Crypt Ghouls in Hub Crypts; use Graveyard zombies initially. Clear minibosses pr
 
 Use Combat Wisdom and a fast clearing weapon where applicable; switch to your boss setup before the quest completes. Keep an eye on minibosses and the quest progress counter. Avoid sacrificing reliable clears for a small spawn-speed improvement.
 
-## Main profile — tier-by-tier loadouts
+## Normal loadouts and progression
+
+Buy tradeable upgrades only after unlocking their use requirements; compare the full setup cost, including healing and accessories. Quest rewards and nontradeable upgrades still require personal progression.
 
 AP ranges are editorial starting targets, not equip requirements or guarantees. Use the listed gear only after its actual unlock; early clear alternatives precede same-tier rewards. Equipment outside the End does not receive Ender Armor's island bonus.
 
@@ -42,16 +44,6 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 | 3 | AOTD + Strong Dragon (Fierce); Lion; Wand of Mending at Zombie 3; 200–300 AP. Swap to Revenant Falchion at Zombie 3. |
 | 4 | Revenant Falchion + Strong Dragon or Shadow Assassin (F5); Lion; Mending/Restoration, Radiant or Mana Flux; 300–450 AP. Reaper Falchion at Zombie 6. |
 | 5 | Reaper Falchion + 3/4 Reaper Armor and damage helmet or Necron (F7); Lion; Atonement, Mana Flux/Overflux, Florid; 450–650 AP. Halberd of the Shredded at Zombie 8, then upgraded Crimson as eligible. |
-
-## Ironman — tier-by-tier acquisition and loadouts
-
-| Tier | Suggested loadout and readiness |
-|---|---|
-| 1 | Buy Undead Sword from Weaponsmith; collect Lapis pieces or craft Hardened Diamond; use owned pet. |
-| 2 | Craft Hardened Diamond or farm Glacite; obtain Void Sword for general progression, but use Undead Sword if better in Crypts; craft healing wand. |
-| 3 | Use earned AOTD only if already dropped; otherwise craft Revenant Falchion at Zombie 3 with catalyst and flesh. Farm dungeon armor or Dragon pieces naturally. |
-| 4 | Use Falchion, earned Dragon/Shadow Assassin or Revenant pieces; craft chestplate at Zombie 5 (use gate 4). Grind T4 to Zombie 6 for Reaper Falchion and 7 for Reaper Armor. |
-| 5 | Craft Reaper Falchion and Reaper pieces; use earned damage helmet, Lion or owned damage pet; Atonement and Mana Flux. Farm T5 for Shredded Sinew/other ingredients and Warden Heart after eligible; Halberd is a later upgrade. |
 
 ## Upgrade order and build details
 
