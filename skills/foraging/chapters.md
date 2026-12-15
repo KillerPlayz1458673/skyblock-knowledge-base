@@ -16,7 +16,7 @@ Foraging 12. Follow Tangleburg's Path introduction. Learn cutting from Swoop, Hu
 HOTF 4 plus Foraging 12. Speak to Helia, meet Miria, open a Helix gift and loot a Honeyhive for chapter I. Continue the 63 tasks across seven chapters: contests, collections, local exploration, temple and Hunting-related objectives. Use chapter menu as authoritative checklist. Combine resource requirements with regular grinding.
 
 ## Other exploration
-Investigate beacons and floor drops as encountered; gather Lushlilacs/Sea Lumies in Marsh and Ruby Veilshrooms/Honeycomb in Canyon. Track discovered locations, missing chapter task, reward and next dependency. Hunting and Safari will have their own dedicated guides. Full individual task lists are linked below rather than duplicated.
+Investigate beacons and floor drops as encountered; gather Lushlilacs/Sea Lumies in Marsh and Ruby Veilshrooms/Honeycomb in Canyon. Track discovered locations, missing chapter task, reward and next dependency. See the [Hunting guide collection]({{ site.baseurl }}/skills/hunting/) and [Critter Safari]({{ site.baseurl }}/skills/hunting/activities/critter-safari/) for their dedicated routes. Full individual task lists are linked below rather than duplicated.
 
 Sources: [Marsh tasks](https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh), [Canyon tasks](https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon), [Hina](https://hypixelskyblock.minecraft.wiki/w/Hina).
 
