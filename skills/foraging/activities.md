@@ -1,0 +1,25 @@
+---
+title: Foraging Activity Library
+permalink: /skills/foraging/activities/
+---
+
+# Foraging Activity Library
+
+> v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+[Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
+
+- [Sweep Optimization](../sweep/)
+- [Starlyn Contests](../contests/)
+- [Heart of the Forest Builds](../heart-of-the-forest/)
+- [Forest and Desert Whisper Grinding](../whispers/)
+- [Tree Cutting Techniques](../tree-cutting/)
+- [Tree Gift Farming](../tree-gifts/)
+- [Starborn Temples](../temples/)
+- [Honeyhive Farming](../honeyhives/)
+- [Forest Essence Farming](../essence/)
+- [Chapters and Island Exploration](../chapters/)
+- [Daily Foraging Routine](../dailies/)
+- [Foraging Fortune, Wisdom and Profit](../fortune-profit/)
+
+Start with Sweep, contests and daily routine. Hunting-specific activities will live in Hunting; see linked references in the meantime.

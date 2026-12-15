@@ -8,6 +8,10 @@ permalink: /skills/foraging/ironman/
 > Version 1.0 — 2026-12-15 | Ironman | SkyBlock 0.28
 > [Normal route](../normal/)
 
+## Activity and optimization guides
+
+[Full activity library](../activities/) · [Sweep optimization](../sweep/) · [Starlyn Contests](../contests/) · [Whisper grinding](../whispers/) · [Tree cutting](../tree-cutting/)
+
 ## Quick start
 
 This route is self-obtained: no Auction House or Bazaar purchases. Use quest gear, obtain Canopy Armor, craft Fig Hew and Figstone Splitter before investing in the full Fig set, and deliberately reserve materials for Helix upgrades. HOTF 4 unlocks the Canyon but not efficient Helix farming. Keep coin reserves for NPC fees, pet upgrades and boosters.
@@ -95,7 +99,7 @@ Use David's Cloak throughout; follow his Hunting milestone menu to improve it. A
 | 15 | 134 | 555 | 1190 |
 | 20 | 234 | 1055 | 2190 |
 
-Values from the post-August 24 [Sweep table](https://hypixelskyblock.minecraft.wiki/w/Sweep); extra logs are capped at 20, and the table describes blocks broken, not extra blocks. Tree geometry can reduce actual yields. Fig: trunk then branches. Mangrove: branches, trunk, roots. Helix: beige before red. Incorrect order penalizes Sweep efficiency. Avoid protected trees. Throw only for awkward reach or when it saves travel. Use Swoop's menu for live thresholds.
+Values from the post-August 24 [Sweep table](https://hypixelskyblock.minecraft.wiki/w/Sweep); extra logs are capped at 20 (21 total), and the table describes blocks broken, not extra blocks. Tree geometry can reduce actual yields. Fig: trunk then branches. Mangrove: branches, trunk, roots. Helix: beige before red. Incorrect order penalizes Sweep efficiency. Avoid protected trees. Throw only for awkward reach or when it saves travel. Use Swoop's menu for live thresholds.
 
 Test Mangrove around 300 Sweep and Helix around 600–700; neither is a hard gate or guaranteed optimal. At 640 Helix reaches 11 blocks in the published table; 1190 reaches 15. Compare two ten-minute sessions with same pet, buffs, contest status and competition. Record actual XP, whispers, gifts and logs, not just theoretical Sweep. Favor Fig for early XP, Mangrove for required collection/equipment, Helix for Desert Whispers and Canyon progression.
 
