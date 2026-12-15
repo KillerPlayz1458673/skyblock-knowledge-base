@@ -1,0 +1,45 @@
+---
+title: SkyBlock Levels
+permalink: /systems/skyblock-levels/
+---
+
+# SkyBlock Levels
+
+> Version 0.1 — foundational system guide | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+[All system guides](../index.md)
+
+## XP priorities
+Use the current XP task menu as the authoritative list; 100 XP advances one SkyBlock level. Level alone does not prove combat or economic readiness.
+| Stage | High-value categories to review |
+|---|---|
+| Foundation | Intro quests, collections, early skills, minion tiers |
+| Early | Accessible Bestiary, accessories, Garden and mining chapters |
+| Developing | Museum, Rift Timecharms, HOTM and other skill trees |
+| Advanced | Slayer, dungeons, attributes, event milestones and remaining collections |
+| Completion | Expensive gear donations, rare drops, max skills and final task gaps |
+## Standard
+Sort available tasks by XP per active hour and cost per XP; prefer upgrades that also increase income or combat performance. Avoid paying huge sums purely for cosmetic level prestige before key gear.
+## Ironman
+Track material and event gates, combine XP tasks with needed drops and collections, and start passive minion/profile upgrades early. Rift charms give 100 XP each and can progress independently of much overworld gear.
+## Weekly audit
+Record task, remaining requirement, XP reward, active minutes, waiting time, coins and materials. Rank by XP/hour among feasible tasks; do not divide by zero for passive tasks—record active time and elapsed time separately. Claim rewards where required and reconcile against the in-game total.
+## Exit checklist
+Every feasible low-effort task reviewed; remaining high-cost and time-gated tasks queued. No dedicated Taming, Runecrafting, Carpentry or Social progression is included.
+
+## Related guides
+
+- [All account-wide systems](../index.md)
+- [Standard master progression draft](../../progression/standard.md)
+- [Ironman master progression draft](../../progression/ironman.md)
+
+## Sources
+
+- [SkyBlock Levels](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Levels)
+- [SkyBlock Guide](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide)
+- [SkyBlock Guide/Tasks/Skilled](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Guide/Tasks/Skilled)
+- [Official 0.27.3 patch, Nov 17]( https://hypixel.net/threads/hypixel-skyblock-0-27-3-magic-find-rework-accessory-bag-revamp-and-more.6169127/)
+- [Official 0.28 patch, Dec 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+- [Community Ironman route (WIP; predates latest patches)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
+
+Use official released changes over stale wiki entries. Live prices, rates, and personal progression data are not verified in this edition.
