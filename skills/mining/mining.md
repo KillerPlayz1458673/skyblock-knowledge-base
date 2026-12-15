@@ -8,6 +8,8 @@ permalink: /skills/mining/normal/
 > Version 1.1 — audited progression guide (research edition) | 2026-12-15 | SkyBlock 0.28
 > Normal profile progression with trading available. See [Ironman Mining](./../ironman/) for self-obtained progression.
 
+> For practical builds, routes and reward-specific bonuses for all three powders, see the [Powder Mining how-to guide](../powder/).
+
 ## Quick start — what should I do next?
 
 Find your first unfinished stage in the table. Follow the matching section, and skip optional purchases that do not help your next objective. If you already have HOTM 7, focus on powder before buying expensive endgame gear. If HOTM 10, choose a mining method and fund its specific perks before chasing max gear.
@@ -285,6 +287,8 @@ Do not assume every pet needs Legendary rarity immediately. Compare the perk unl
 - [ ] Avoid tying up the entire coin budget in a drill that cannot yet be equipped.
 
 ## Stage 6 — Powder foundation (HOTM 7)
+
+For step-by-step grinding methods and dedicated HOTM builds, use the [Powder Mining how-to guide](../powder/). This section covers progression milestones.
 
 ### A. Gemstone powder — default first long grind
 
