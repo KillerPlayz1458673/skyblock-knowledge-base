@@ -1,7 +1,5 @@
 'use client';
 import {useEffect,useRef} from 'react';
-const fmt=n=>typeof n==='number'?n.toLocaleString(undefined,{maximumFractionDigits:2}):'—';
-const label=s=>String(s??'').replaceAll('_',' ').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
 export default function ItemReferences({html}){
  const root=useRef(null);
  useEffect(()=>{
@@ -20,9 +18,7 @@ export default function ItemReferences({html}){
     a.href='/items/'+encodeURIComponent(data.id)+'/';
     a.className='item-reference rarity-'+(data.rarity||'').toLowerCase();
     a.textContent=el.textContent;
-    const lines=[data.name,label(data.rarity),...Object.entries(data.stats||{}).slice(0,12).map(([k,v])=>label(k)+': '+fmt(v))];
-    if(data.bazaar){lines.push('Bazaar buyPrice: '+fmt(data.bazaar.buyPrice),'Bazaar sellPrice: '+fmt(data.bazaar.sellPrice),'Snapshot: '+new Date(data.fetched_at).toLocaleString())}
-    a.title=lines.join('\n');
+    a.dataset.itemId=data.id;
     el.replaceChildren(a);
    }
   }).catch(()=>{});
