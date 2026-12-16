@@ -225,4 +225,10 @@ def match_items(body: MatchRequest):
 def supplement_status():
     with connect() as conn:
         row=conn.execute("SELECT attempted_at,fetched_at,error,count FROM neu_sync").fetchone()
-    return {"source":"https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",**(row or {})}
+        coverage=conn.execute("""SELECT count(*) AS stored_records,
+            count(g.id) AS matched_hypixel_items,
+            count(*) FILTER (WHERE g.id IS NULL) AS supplement_only_records,
+            count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'lore')>0) AS matched_with_lore,
+            count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'ingredients')>0) AS matched_with_ingredients
+            FROM neu_items n LEFT JOIN game_items g ON g.id=n.id""").fetchone()
+    return {"source":"https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",**(row or {}),"coverage":coverage}
