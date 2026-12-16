@@ -24,6 +24,9 @@ mkdir -p "$STAGING/release" "$STAGING/new-content"
 git -C "$SOURCE" archive "$REVISION" -- \
   backend frontend scripts tests docker-compose.yml Caddyfile install.sh README.md .env.example .gitignore \
   skills progression systems audits | tar -xf - -C "$STAGING/release"
+# Source files contain no runtime credentials. Keep them readable by non-root containers.
+# Retain the restrictive umask for .env, backups, and staging directories.
+chmod -R u+rwX,go+rX "$STAGING/release"
 for group in skills progression systems audits; do
   cp -a "$STAGING/release/$group" "$STAGING/new-content/"
 done
