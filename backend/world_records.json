@@ -1,0 +1,413 @@
+[
+  {
+    "kind": "locations",
+    "id": "dwarven-mines",
+    "name": "Dwarven Mines",
+    "description": "Mining region with commissions, mithril and titanium.",
+    "fields": {
+      "Access": "Mining XII; complete Rhys's quest"
+    },
+    "related": [
+      "npcs/rhys",
+      "activities/commissions",
+      "locations/crystal-hollows"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "crystal-hollows",
+    "name": "Crystal Hollows",
+    "description": "Instanced mining region containing gemstones and the Crystal Nucleus.",
+    "fields": {
+      "Access": "Mining XII and HOTM IV",
+      "Entry": "Gwendolyn; permanent access after Dulin's quest"
+    },
+    "related": [
+      "npcs/gwendolyn",
+      "locations/crystal-nucleus",
+      "locations/dwarven-mines"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "glacite-tunnels",
+    "name": "Glacite Tunnels",
+    "description": "Mining region with glacite, tungsten, umber and gemstones.",
+    "fields": {
+      "Access": "HOTM VII; complete Dulin's railroad unlock"
+    },
+    "related": [
+      "npcs/dulin",
+      "locations/glacite-mineshafts"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "glacite-mineshafts",
+    "name": "Glacite Mineshafts",
+    "description": "Private mining instances entered through portals spawned in the tunnels.",
+    "fields": {},
+    "related": [
+      "locations/glacite-tunnels"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Mineshafts",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "garden",
+    "name": "The Garden",
+    "description": "Private farming area for crop milestones and visitor offers.",
+    "fields": {
+      "Access": "SkyBlock Level 5; speak to Sam"
+    },
+    "related": [
+      "npcs/sam",
+      "activities/garden-visitors"
+    ],
+    "aliases": [
+      "Garden"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "crystal-nucleus",
+    "name": "Crystal Nucleus",
+    "description": "Central destination for crystal turn-ins in the Hollows.",
+    "fields": {},
+    "related": [
+      "locations/crystal-hollows"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "obsidian-sanctuary",
+    "name": "Obsidian Sanctuary",
+    "description": "Deep Caverns area containing diamond and obsidian resources.",
+    "fields": {},
+    "related": [
+      "npcs/rhys"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Deep_Caverns",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "desert-settlement",
+    "name": "Desert Settlement",
+    "description": "Settlement in the Mushroom Desert.",
+    "fields": {},
+    "related": [
+      "npcs/beth"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Mushroom_Desert",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "combat-settlement",
+    "name": "Combat Settlement",
+    "description": "Hub area housing combat-related NPCs.",
+    "fields": {},
+    "related": [
+      "npcs/maxwell"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Combat_Settlement",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "rhys",
+    "name": "Rhys",
+    "description": "Unlocks access to the Dwarven Mines through his quest.",
+    "fields": {
+      "Location": "Obsidian Sanctuary; also found in Dwarven Village"
+    },
+    "related": [
+      "locations/obsidian-sanctuary",
+      "locations/dwarven-mines"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "dulin",
+    "name": "Dulin",
+    "description": "Unlocks the railroad pass recipe and access to the Glacite Tunnels.",
+    "fields": {
+      "Requirement": "HOTM VII",
+      "Initial location": "Hanging Court",
+      "Initial coordinates": "80.25, 187.3, 127.5",
+      "Later location": "Dwarven Base Camp",
+      "Later coordinates": "15.5, 128, 206.5"
+    },
+    "related": [
+      "locations/glacite-tunnels",
+      "recipes/secret-railroad-pass"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "gwendolyn",
+    "name": "Gwendolyn",
+    "description": "Provides entry to the Crystal Hollows.",
+    "fields": {
+      "Location": "Dwarven Mines"
+    },
+    "related": [
+      "locations/crystal-hollows"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "maxwell",
+    "name": "Maxwell",
+    "description": "Accessory power NPC.",
+    "fields": {
+      "Location": "Combat Settlement"
+    },
+    "related": [
+      "locations/combat-settlement"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Combat_Settlement",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "beth",
+    "name": "Beth",
+    "description": "Garden visitor associated with the Underground Lab quest.",
+    "fields": {
+      "Location": "Desert Settlement",
+      "Initial coordinates": "163.5, 77, -359"
+    },
+    "related": [
+      "locations/desert-settlement",
+      "activities/garden-visitors"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Beth",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "sam",
+    "name": "Sam",
+    "description": "Introduces the Garden.",
+    "fields": {
+      "Location": "Private Island",
+      "Requirement": "SkyBlock Level 5"
+    },
+    "related": [
+      "locations/garden"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "mobs",
+    "id": "zealot",
+    "name": "Zealot",
+    "description": "End mob associated with Special Zealot spawning.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Zealot",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "mobs",
+    "id": "zealot-bruiser",
+    "name": "Zealot Bruiser",
+    "description": "Stronger Zealot variant.",
+    "fields": {
+      "Health": "65,000"
+    },
+    "related": [
+      "mobs/zealot",
+      "mobs/special-zealot"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "mobs",
+    "id": "special-zealot",
+    "name": "Special Zealot",
+    "description": "Can spawn after killing Zealots or Zealot Bruisers.",
+    "fields": {
+      "Health": "13,000"
+    },
+    "related": [
+      "mobs/zealot",
+      "mobs/zealot-bruiser"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Special_Zealot",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "mobs",
+    "id": "ghost",
+    "name": "Ghost",
+    "description": "Combat mob found in the Dwarven Mines.",
+    "fields": {},
+    "related": [
+      "locations/dwarven-mines"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Ghost",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "super-compactor-3000",
+    "name": "Super Compactor 3000 recipe",
+    "description": "Crafting recipe for a minion upgrade.",
+    "fields": {
+      "Unlock": "Cobblestone IX",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Compactor",
+          "quantity": 1
+        },
+        {
+          "name": "Enchanted Redstone Dust",
+          "quantity": 32
+        },
+        {
+          "name": "Enchanted Cobblestone",
+          "quantity": 224
+        }
+      ],
+      "Output item ID": "SUPER_COMPACTOR_3000"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Super_Compactor_3000",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "dwarven-super-compactor",
+    "name": "Dwarven Super Compactor recipe",
+    "description": "Crafting recipe combining smelting and compaction.",
+    "fields": {
+      "Unlock": "Mithril VI",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Super Compactor 3000",
+          "quantity": 1
+        },
+        {
+          "name": "Auto Smelter",
+          "quantity": 1
+        },
+        {
+          "name": "Enchanted Mithril",
+          "quantity": 56
+        }
+      ]
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Super_Compactor_3000",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "secret-railroad-pass",
+    "name": "Secret Railroad Pass recipe",
+    "description": "Forge recipe unlocked through Dulin.",
+    "fields": {
+      "Unlock": "HOTM VII; Dulin",
+      "Method": "Forge"
+    },
+    "related": [
+      "npcs/dulin",
+      "locations/glacite-tunnels"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "activities",
+    "id": "commissions",
+    "name": "Commissions",
+    "description": "Mining objectives that award HOTM experience.",
+    "fields": {},
+    "related": [
+      "locations/dwarven-mines",
+      "locations/crystal-hollows"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Commissions",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "activities",
+    "id": "garden-visitors",
+    "name": "Garden Visitors",
+    "description": "Exchange requested crops or other goods for visitor rewards.",
+    "fields": {},
+    "related": [
+      "locations/garden",
+      "npcs/beth"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "quests",
+    "id": "beyond-the-wall",
+    "name": "Beyond the Wall",
+    "description": "Dulin's quest opens the railroad route to the Glacite Tunnels.",
+    "fields": {
+      "Requirement": "HOTM VII",
+      "Objective": "Forge the Secret Railroad Pass and show it to the Ticket Master"
+    },
+    "related": [
+      "npcs/dulin",
+      "recipes/secret-railroad-pass",
+      "locations/glacite-tunnels"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
+    "reviewed": "2026-12-15"
+  }
+]

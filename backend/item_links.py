@@ -51,7 +51,7 @@ def normalized(value):
     return clean(value).replace("’", "'").casefold()
 
 class Matcher:
-    def __init__(self, rows):
+    def __init__(self, rows, world=()):
         self.by_id = {r["id"]: r for r in rows if VALID_ID.fullmatch(r["id"])}
         groups = defaultdict(list)
         for row in self.by_id.values():
@@ -59,6 +59,12 @@ class Matcher:
             if 3 <= len(name) <= 100:
                 groups[normalized(name)].append(row)
         self.groups = groups
+        for r in world:
+            # Entity names are distinct from item IDs. Conflicts remain ambiguous.
+            row={"id":"world:"+r["kind"]+"/"+r["id"],"name":r["name"],"rarity":None,"world":r["kind"]+"/"+r["id"]}
+            for name in [r["name"], *r.get("aliases",[])]:
+                if name.casefold() not in GENERIC and len(name)>=4:
+                    groups[normalized(name)].append(row)
         # Keep ambiguous full names in the trie to suppress shorter false matches.
         self.trie = {}
         for name in groups:
@@ -175,9 +181,14 @@ class GuideParser(HTMLParser):
             value=escape(text[start:end],quote=False)
             if row:
                 item_id=row["id"]
-                self.counts[item_id]+=1
+                if not row.get("world"):
+                    self.counts[item_id]+=1
                 # Keep repeated mentions inspectable, but use unobtrusive styling
                 # after the first occurrence rather than nested/duplicated anchors.
+                if row.get("world"):
+                    self.out.append('<a class="world-reference" data-world-id="'+escape(row["world"],quote=True)+'" href="/world/'+escape(row["world"],quote=True)+'/">'+value+'</a>')
+                    cursor=end
+                    continue
                 repeat = " item-repeat" if item_id in self.seen else ""
                 self.seen.add(item_id)
                 rarity=escape(str(row.get("rarity") or "").lower(),quote=True)
@@ -227,7 +238,8 @@ class ReferenceIndex:
                     rows=conn.execute("SELECT id,name,rarity FROM game_items").fetchall()
                 if not rows:
                     return
-                matcher=Matcher(rows)
+                from world_data import load_records
+                matcher=Matcher(rows, load_records())
                 pages={}
                 for g in self.catalog.ordered:
                     html,counts,issues=annotate(g.html,matcher)

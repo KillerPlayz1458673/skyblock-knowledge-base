@@ -22,3 +22,5 @@ a.rarity-special,a.rarity-very_special{--item-color:#db6b6b;color:var(--item-col
 .inspect-name{font-size:16px;margin-bottom:7px}.inspect-block,.inspect-lore,.inspect-requirements{margin:7px 0}.inspect-stat{color:#ff5555}.inspect-requirements{color:#ff5555;font-size:12px}.inspect-rarity{font-weight:bold;margin-top:10px}.inspect-market{margin-top:9px;border-top:1px solid #48334c;padding-top:7px;font-size:12px}.inspect-market span{color:#ffaa00}.inspect-market small,.inspect-note{color:#999;font-size:11px}.inspect-note{margin-top:6px}
 
 .markdown a.item-repeat{text-decoration:none}.markdown a.item-repeat:hover{text-decoration:underline dotted}
+
+.world-reference{text-decoration:underline dotted;text-underline-offset:3px}.world-inspector{width:min(320px,calc(100vw - 16px));font-family:Arial,sans-serif}.world-inspector .inspect-name{color:#55ffff}

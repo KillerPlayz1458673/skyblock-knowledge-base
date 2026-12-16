@@ -5,6 +5,7 @@ import os
 from fastapi import FastAPI, HTTPException, Query, Request
 from catalog import Catalog
 import game_data
+import world_data
 from item_links import ReferenceIndex
 
 
@@ -31,6 +32,8 @@ async def lifespan(app: FastAPI):
     app.state.revision = (root / ".source-revision").read_text().strip() if (root / ".source-revision").is_file() else "local"
     database_check(initialize=True)
     sync = game_data.start() if os.environ.get('DATABASE_URL') else None
+    if sync:
+        world_data.initialize()
     app.state.references = ReferenceIndex(app.state.catalog, game_data.connect) if sync else None
     try:
         yield
@@ -40,7 +43,7 @@ async def lifespan(app: FastAPI):
             sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.3.2", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.4.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/api/health")
@@ -50,12 +53,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.3.2"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.4.0"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.3.2"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.4.0"}
 
 
 @app.get("/api/guide")
@@ -86,3 +89,5 @@ def item_reference_audit(request: Request):
     if not index:
         return {"status":"waiting","pages_scanned":0}
     return index.report()
+
+app.include_router(world_data.router)

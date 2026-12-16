@@ -69,3 +69,7 @@ Guide rendering links unique exact item names in standalone bold text and plain 
 ## Item reference coverage (v0.3.2)
 
 The backend indexes every imported guide against the cached item snapshot and rebuilds on snapshot changes. Longest full names and verified-in-snapshot ID aliases are preferred; common words and ambiguous names are restricted. Existing links, code and headings are preserved. Explicit Markdown links to `/items/ITEM_ID/` override automatic matching. The read-only `/api/item-reference-audit` reports per-page linked IDs, mention counts and unresolved candidates. These candidates are not necessarily item names; manual review is needed. This does not guarantee every possible item is linked, especially pluralized names, split formatting, pets or variants absent from the API. No additional Hypixel calls are made.
+
+## World reference (v0.4)
+
+Curated world records live in backend/world_records.json, with source and review date per record. The backend imports the release snapshot into PostgreSQL on startup. Browse /world/ or /api/world. The initial 24 records cover locations, NPCs, mobs, recipes and activities; remaining categories are empty until researched. Entity names are linked alongside items where unambiguous. Recipe ingredients are not a comprehensive dependency graph; missing fields are omitted. No third-party bulk dataset is imported. No additional containers or Hypixel API requests.
