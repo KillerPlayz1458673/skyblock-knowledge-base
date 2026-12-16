@@ -65,3 +65,7 @@ The backend refreshes items, skills and collections every six hours and Bazaar s
 ## Wiki data integration (v0.3)
 
 Guide rendering links unique exact item names in standalone bold text and plain table cells. Ambiguous names and prose are left unchanged. Hover or focus the item link and open its detail page for API stats; native browser hover displays a stat and Bazaar summary. Search includes item results. Skill and collection records now use tables, and the skill calculator uses cumulative XP thresholds and a user-entered XP/hour. No measured training rates are implied. No custom textures or automatic guide fact corrections are included. Existing guide source is unchanged.
+
+## Item reference coverage (v0.3.2)
+
+The backend indexes every imported guide against the cached item snapshot and rebuilds on snapshot changes. Longest full names and verified-in-snapshot ID aliases are preferred; common words and ambiguous names are restricted. Existing links, code and headings are preserved. Explicit Markdown links to `/items/ITEM_ID/` override automatic matching. The read-only `/api/item-reference-audit` reports per-page linked IDs, mention counts and unresolved candidates. These candidates are not necessarily item names; manual review is needed. This does not guarantee every possible item is linked, especially pluralized names, split formatting, pets or variants absent from the API. No additional Hypixel calls are made.

@@ -38,7 +38,7 @@ function Navigation({path,open,setOpen,all}){
  <section><h2>Skills</h2><ul>{skills.map(s=>link('/skills/'+s.toLowerCase()+'/',s))}</ul></section>
  <section><h2>Combat</h2><ul>{link('/skills/combat/slayers/','Slayers')}{link('/skills/combat/dungeons/','Catacombs')}</ul></section>
  <section><h2>Account systems</h2><ul>{systems.map(([id,label])=>link(guideLink(all,'systems/'+id+'/index.md','/systems/'+id+'/'),label))}</ul></section>
- <section><h2>Project</h2><ul>{link('/audits/','Project audit')}</ul></section>
+ <section><h2>Project</h2><ul>{link('/audits/','Project audit')}{link('/game-data/item-references/','Item reference audit')}</ul></section>
  </nav></aside></>;
 }
 function ThemeControl(){

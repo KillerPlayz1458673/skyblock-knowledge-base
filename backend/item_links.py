@@ -1,0 +1,250 @@
+"""Conservative, snapshot-driven item references for every guide."""
+from collections import defaultdict, Counter
+from html.parser import HTMLParser
+from html import escape
+from urllib.parse import quote, unquote
+import re
+import threading
+import time
+
+# Ordinary gameplay words must not become links in running text.
+GENERIC = set("""a an the all any one two three four five six seven eight nine ten
+air water lava fire ice snow dirt stone grass sand gravel bedrock wood log leaves
+gold iron diamond emerald coal copper redstone quartz obsidian clay glass paper
+book stick string bone leather feather wheat carrot potato melon pumpkin cactus
+sugar mushroom fish salmon cod apple bread egg milk bucket chest door ladder
+torch arrow bow sword axe pickaxe shovel hoe helmet chestplate leggings boots
+armor equipment accessory pet talisman ring artifact relic potion experience
+power speed strength damage health defense intelligence wisdom fortune luck
+mining farming fishing combat hunting foraging enchanting alchemy
+garden hub end dungeon slayer spider wolf zombie dragon ghost rabbit sheep
+cow pig chicken bat monkey lion tiger elephant dolphin whale rock
+normal rare epic legendary common uncommon special divine mythic
+starter standard ironman basic advanced upgrade reward collection
+coin coins level skill tier key shard powder essence token ticket
+bait hook rod net trap rune scroll dust crystal fragment star
+soul spirit shadow frost light dark giant giant's ancient wise strong
+young old unstable superior perfect hardened heavy adaptive protector
+mana flux overflux master beginner expert novice veteran
+""".split())
+# These are actual display-name aliases, resolved only if the target ID exists.
+ALIASES = {
+    "AOTE": "ASPECT_OF_THE_END",
+    "AOTV": "ASPECT_OF_THE_VOID",
+    "AOTD": "ASPECT_OF_THE_DRAGON",
+    "Hyperion": "HYPERION",
+    "Juju": "JUJU_SHORTBOW",
+    "Terminator": "TERMINATOR",
+    "BoL": "BOUQUET_OF_LIES",
+    "FoT": "FLOWER_OF_TRUTH",
+    "Livid Dagger": "LIVID_DAGGER",
+    "SC3000": "SUPER_COMPACTOR_3000",
+}
+COLOR = re.compile(r"§[0-9a-fk-or]", re.I)
+WORDS = re.compile(r"[\w]+(?:['’][\w]+)*", re.UNICODE)
+VALID_ID = re.compile(r"^[A-Za-z0-9_:\-;.]+$")
+
+def clean(value):
+    return COLOR.sub("", str(value)).strip()
+
+def normalized(value):
+    return clean(value).replace("’", "'").casefold()
+
+class Matcher:
+    def __init__(self, rows):
+        self.by_id = {r["id"]: r for r in rows if VALID_ID.fullmatch(r["id"])}
+        groups = defaultdict(list)
+        for row in self.by_id.values():
+            name = clean(row["name"])
+            if 3 <= len(name) <= 100:
+                groups[normalized(name)].append(row)
+        self.groups = groups
+        # Keep ambiguous full names in the trie to suppress shorter false matches.
+        self.trie = {}
+        for name in groups:
+            self.add(name, name)
+        for alias, item_id in ALIASES.items():
+            key = normalized(alias)
+            if item_id in self.by_id and key not in groups:
+                self.add(key, key)
+                groups[key] = [self.by_id[item_id]]
+
+    def add(self, name, key):
+        node = self.trie
+        for ch in name:
+            node = node.setdefault(ch, {})
+        node[None] = key
+
+    def find(self, text, whole_label=False):
+        # Casefold can expand Unicode characters; maintain offsets in original text.
+        folded, offsets = [], []
+        for i, ch in enumerate(text):
+            for c in ch.replace("’", "'").casefold():
+                folded.append(c)
+                offsets.append(i)
+        s = "".join(folded)
+        i = 0
+        while i < len(s):
+            if i and (s[i-1].isalnum() or s[i-1] in "_'"):
+                i += 1
+                continue
+            node = self.trie
+            j = i
+            best = None
+            while j < len(s) and s[j] in node:
+                node = node[s[j]]
+                j += 1
+                if None in node and (j == len(s) or not (s[j].isalnum() or s[j] in "_'")):
+                    best = (j, node[None])
+            if not best:
+                i += 1
+                continue
+            j, key = best
+            start, end = offsets[i], offsets[j-1]+1
+            original = text[start:end]
+            rows = self.groups[key]
+            exact = whole_label and text.strip() == original
+            # Single-word items require canonical capitalization unless explicitly
+            # presented as a label. Common words are never auto-linked in prose.
+            single = len(WORDS.findall(original)) <= 1
+            blocked = key in GENERIC or (single and len(original)<4)
+            canonical = any(clean(r["name"]) == original for r in rows)
+            alias = any(normalized(a)==key and a==original for a in ALIASES)
+            permitted = (not blocked or exact) and (not single or exact or canonical or alias)
+            if permitted:
+                if len(rows)==1:
+                    yield start,end,rows[0],None
+                else:
+                    yield start,end,None,{"name":original,"ids":[r["id"] for r in rows],"reason":"ambiguous"}
+            elif blocked and exact:
+                yield start,end,None,{"name":original,"ids":[r["id"] for r in rows],"reason":"generic"}
+            i = j
+
+class GuideParser(HTMLParser):
+    """Transform rendered safe Markdown, without reinterpreting existing markup."""
+    SKIP = {"a","code","pre","script","style","h1","h2","h3","h4","h5","h6"}
+    VOID = {"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
+
+    def __init__(self, matcher):
+        super().__init__(convert_charrefs=True)
+        self.matcher = matcher
+        self.stack = []
+        self.out = []
+        self.counts = Counter()
+        self.unresolved = Counter()
+        self.seen = set()
+
+    def handle_starttag(self, tag, attrs):
+        raw = self.get_starttag_text()
+        if tag == "a":
+            href = dict(attrs).get("href") or ""
+            if href.startswith("/items/"):
+                item_id = unquote(href[len("/items/"):].strip("/"))
+                row = self.matcher.by_id.get(item_id)
+                if row:
+                    self.counts[item_id] += 1
+                    self.seen.add(item_id)
+                    attrs = [(k,v) for k,v in attrs if k not in {"class","data-item-id","title"}]
+                    rarity = str(row.get("rarity") or "").lower()
+                    attrs += [("class","item-reference rarity-"+rarity),("data-item-id",item_id)]
+                    raw = "<a"+"".join(" "+k+'="'+escape(v or "",quote=True)+'"' for k,v in attrs)+">"
+                else:
+                    self.unresolved[(item_id,(),"unknown explicit ID")] += 1
+        self.out.append(raw)
+        if tag not in self.VOID:
+            self.stack.append(tag)
+
+    def handle_startendtag(self, tag, attrs):
+        self.out.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        self.out.append("</"+tag+">")
+        if tag in self.stack:
+            while self.stack:
+                if self.stack.pop()==tag:
+                    break
+
+    def handle_data(self, text):
+        if any(t in self.SKIP for t in self.stack):
+            self.out.append(escape(text,quote=False))
+            return
+        label = bool(self.stack and self.stack[-1] in {"strong","td","th","li"})
+        cursor=0
+        for start,end,row,issue in self.matcher.find(text,label):
+            self.out.append(escape(text[cursor:start],quote=False))
+            value=escape(text[start:end],quote=False)
+            if row:
+                item_id=row["id"]
+                self.counts[item_id]+=1
+                # Keep repeated mentions inspectable, but use unobtrusive styling
+                # after the first occurrence rather than nested/duplicated anchors.
+                repeat = " item-repeat" if item_id in self.seen else ""
+                self.seen.add(item_id)
+                rarity=escape(str(row.get("rarity") or "").lower(),quote=True)
+                self.out.append('<a class="item-reference rarity-'+rarity+repeat+'" data-item-id="'+escape(item_id,quote=True)+'" href="/items/'+quote(item_id,safe="")+'/">'+value+'</a>')
+            else:
+                self.out.append(value)
+                self.unresolved[(issue["name"],tuple(issue["ids"]),issue["reason"])]+=1
+            cursor=end
+        self.out.append(escape(text[cursor:],quote=False))
+        # Unmatched standalone emphasized labels are review candidates, not proof
+        # that an item is absent. Many labels describe activities or statistics.
+        if cursor==0 and self.stack and self.stack[-1]=="strong":
+            candidate=text.strip()
+            if 3<=len(candidate)<=100 and 1<=len(WORDS.findall(candidate))<=8 and candidate[0].isupper():
+                self.unresolved[(candidate,(),"unmatched label")] += 1
+
+def annotate(html,matcher):
+    parser=GuideParser(matcher)
+    parser.feed(html)
+    parser.close()
+    return "".join(parser.out),dict(parser.counts),[
+        {"name":name,"candidate_ids":list(ids),"reason":reason,"occurrences":count}
+        for (name,ids,reason),count in parser.unresolved.items()
+    ]
+
+class ReferenceIndex:
+    """Rebuild all pages on first access and whenever the item snapshot changes."""
+    def __init__(self,catalog,connect):
+        self.catalog=catalog
+        self.connect=connect
+        self.lock=threading.Lock()
+        self.last_check=0
+        self.revision=None
+        self.pages={}
+        self.error=None
+
+    def refresh(self):
+        with self.lock:
+            if time.monotonic()-self.last_check<60:
+                return
+            self.last_check=time.monotonic()
+            try:
+                with self.connect() as conn:
+                    snapshot=conn.execute("SELECT fetched_at FROM game_snapshots WHERE resource='items'").fetchone()
+                    if not snapshot or snapshot["fetched_at"]==self.revision:
+                        return
+                    rows=conn.execute("SELECT id,name,rarity FROM game_items").fetchall()
+                if not rows:
+                    return
+                matcher=Matcher(rows)
+                pages={}
+                for g in self.catalog.ordered:
+                    html,counts,issues=annotate(g.html,matcher)
+                    pages[g.path]={"html":html,"counts":counts,"issues":issues,"source":g.source,"path":g.path}
+                self.pages=pages
+                self.revision=snapshot["fetched_at"]
+                self.error=None
+            except Exception as exc:
+                self.error=type(exc).__name__
+
+    def page(self,g):
+        self.refresh()
+        return self.pages.get(g.path,{}).get("html",g.html)
+
+    def report(self):
+        self.refresh()
+        pages=[{"source":p["source"],"path":p["path"],"mentions":sum(p["counts"].values()),"unique_items":len(p["counts"]),"items":p["counts"],"unresolved":p["issues"]} for p in self.pages.values()]
+        return {"status":"ready" if self.revision else "waiting","snapshot":self.revision,"error":self.error,
+                "pages_expected":len(self.catalog.ordered),"pages_scanned":len(pages),
+                "mentions":sum(p["mentions"] for p in pages),"unique_items":len({i for p in pages for i in p["items"]}),"pages":pages}

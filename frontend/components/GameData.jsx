@@ -38,7 +38,13 @@ export function ItemSearchResults({query}){
  const state=useData('items?'+new URLSearchParams({q:query.slice(0,100),limit:'20'}));
  return <section><h2>Items</h2><State state={state}>{d=><>{d.items.length?<table className="wikitable"><thead><tr><th>Item</th><th>Rarity</th></tr></thead><tbody>{d.items.map(i=><tr key={i.id}><td><a className={'rarity-'+(i.rarity||'').toLowerCase()} data-item-id={i.id} href={'/items/'+encodeURIComponent(i.id)+'/'}>{i.name}</a></td><td>{label(i.rarity)}</td></tr>)}</tbody></table>:<p>No matching items.</p>}<p>{d.total} matching items. <a href="/items/">Browse all items</a></p></>}</State></section>;
 }
+function ReferenceAudit(){
+ const [data,setData]=useState(null),[error,setError]=useState(null);
+ useEffect(()=>{const c=new AbortController();fetch('/api/item-reference-audit',{signal:c.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Unable to load report');return r.json()}).then(setData).catch(e=>{if(e.name!=='AbortError')setError(e.message)});return()=>c.abort()},[]);
+ return <><h1>Item reference audit</h1>{error?<p>{error}</p>:!data?<p>Scanning articles…</p>:<><p>{data.pages_scanned} / {data.pages_expected||0} pages scanned · {data.mentions||0} references · {data.unique_items||0} unique items</p>{data.error&&<p>Index error: {data.error}</p>}{data.status!=='ready'&&<p>Awaiting item data.</p>}{(data.pages||[]).map(p=><details className="related" key={p.path}><summary>{p.source} — {p.mentions} references, {p.unresolved.length} review candidates</summary><div className="resource-content"><p><a href={p.path}>Open article</a></p><p>{p.unique_items} unique items</p>{p.unresolved.length>0&&<table className="wikitable"><thead><tr><th>Text</th><th>Reason</th><th>Candidate IDs</th><th>Count</th></tr></thead><tbody>{p.unresolved.map((u,j)=><tr key={j}><td>{u.name}</td><td>{u.reason}</td><td>{u.candidate_ids.map(id=><div key={id}><a data-item-id={id} href={'/items/'+encodeURIComponent(id)+'/'}>{id}</a></div>)}</td><td>{u.occurrences}</td></tr>)}</tbody></table>}</div></details>)}</>}</>;
+}
 export default function GameData({path}){
+ if(path==='/game-data/item-references/')return <ReferenceAudit/>;
  if(path==='/items/')return <Items/>;
  if(path.startsWith('/items/'))return <Item id={path.split('/').filter(Boolean)[1]}/>;
  if(path==='/game-data/skills/')return <Resource name="skills"/>;

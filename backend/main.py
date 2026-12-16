@@ -5,6 +5,7 @@ import os
 from fastapi import FastAPI, HTTPException, Query, Request
 from catalog import Catalog
 import game_data
+from item_links import ReferenceIndex
 
 
 def database_check(initialize=False):
@@ -30,6 +31,7 @@ async def lifespan(app: FastAPI):
     app.state.revision = (root / ".source-revision").read_text().strip() if (root / ".source-revision").is_file() else "local"
     database_check(initialize=True)
     sync = game_data.start() if os.environ.get('DATABASE_URL') else None
+    app.state.references = ReferenceIndex(app.state.catalog, game_data.connect) if sync else None
     try:
         yield
     finally:
@@ -38,7 +40,7 @@ async def lifespan(app: FastAPI):
             sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.3.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.3.2", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/api/health")
@@ -48,12 +50,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.3.0"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.3.2"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.3.0"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.3.2"}
 
 
 @app.get("/api/guide")
@@ -61,7 +63,7 @@ def guide(request: Request, path: str = Query(..., min_length=1, max_length=1024
     g = request.app.state.catalog.get(path)
     if not g:
         raise HTTPException(status_code=404, detail="Guide not found")
-    return {**g.summary(), "html": g.html, "headings": g.headings}
+    return {**g.summary(), "html": request.app.state.references.page(g) if request.app.state.references else g.html, "headings": g.headings}
 
 
 @app.get("/api/search")
@@ -76,3 +78,11 @@ def link_audit(request: Request):
     return {"count": len(c.unresolved), "links": c.unresolved}
 
 app.include_router(game_data.router)
+
+
+@app.get("/api/item-reference-audit")
+def item_reference_audit(request: Request):
+    index = request.app.state.references
+    if not index:
+        return {"status":"waiting","pages_scanned":0}
+    return index.report()
