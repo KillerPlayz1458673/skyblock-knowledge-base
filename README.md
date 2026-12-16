@@ -77,3 +77,7 @@ Curated world records live in backend/world_records.json, with source and review
 ## World expansion and materials (v0.4.2)
 
 79 curated records. The recipe calculator expands known recipes recursively, aggregates materials, accounts for output batch sizes and rejects cycles. Missing recipe branches remain terminal materials, not verified raw resources. The Super Compactor unlock has conflicting wiki entries (IX vs X); confirm in game. No custom textures or external lore bundle included. Build checks validate record links and a known recipe expansion.
+
+## Supplementary item data (v0.4.3)
+
+The backend downloads a bounded NEU repository archive once per 24 hours, imports exact internal IDs into a separate PostgreSQL table, and retains the last successful import on failure. Source: https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO (MIT; full notice in backend/NEU-LICENSE.txt). No raw NBT is executed or exposed. Official item stats remain separate; community lore and grid ingredients are labeled as such. The item detail endpoint includes curated recipe links and supplementary ingredients. Check /api/game/supplement-status. Outbound HTTPS to GitHub and its archive host is required. Custom textures, full acquisition methods and non-grid recipes are not implemented.

@@ -24,3 +24,5 @@ a.rarity-special,a.rarity-very_special{--item-color:#db6b6b;color:var(--item-col
 .markdown a.item-repeat{text-decoration:none}.markdown a.item-repeat:hover{text-decoration:underline dotted}
 
 .world-reference{text-decoration:underline dotted;text-underline-offset:3px}.world-inspector{width:min(320px,calc(100vw - 16px));font-family:Arial,sans-serif}.world-inspector .inspect-name{color:#55ffff}
+
+.item-lore-panel{background:#100410;border:2px solid #35106b;padding:12px;max-width:550px;font:14px/1.4 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#aaa}.item-lore-panel div:empty{min-height:.8em}

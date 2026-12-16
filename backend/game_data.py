@@ -173,7 +173,11 @@ def item(item_id: str):
         if not row:
             raise HTTPException(404,"Item not found")
         market = conn.execute("SELECT fetched_at,payload->'products'->%s->'quick_status' AS quote FROM game_snapshots WHERE resource='bazaar'",(item_id,)).fetchone()
-    return {"item":row["data"],"bazaar":market if market and market["quote"] else None}
+        from neu_data import lookup
+        supplement = lookup(conn,item_id)
+        candidates = conn.execute("SELECT data FROM world_records WHERE kind='recipes' AND (data->'fields'->>'Output item ID'=%s OR lower(name)=lower(%s))",(item_id,row["data"]["name"]+" recipe")).fetchall()
+    return {"item":row["data"],"bazaar":market if market and market["quote"] else None,
+            "supplement":supplement,"recipes":[r["data"] for r in candidates]}
 
 @router.get("/skills")
 def skills():
@@ -215,3 +219,10 @@ def match_items(body: MatchRequest):
             quote = (market["products"].get(row["id"],{}).get("quick_status") if market else None)
             matches[name] = {**row,"bazaar":quote,"fetched_at":market["fetched_at"] if quote else None}
     return {"matches":matches}
+
+
+@router.get("/supplement-status")
+def supplement_status():
+    with connect() as conn:
+        row=conn.execute("SELECT attempted_at,fetched_at,error,count FROM neu_sync").fetchone()
+    return {"source":"https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",**(row or {})}

@@ -5,7 +5,7 @@ import {createPortal} from 'react-dom';
 const label=s=>String(s??'').replaceAll('_',' ').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
 const number=n=>typeof n==='number'&&Number.isFinite(n)?n.toLocaleString(undefined,{maximumFractionDigits:2}):String(n??'');
 const colors={'0':'#000000','1':'#0000aa','2':'#00aa00','3':'#00aaaa','4':'#aa0000','5':'#aa00aa','6':'#ffaa00','7':'#aaaaaa','8':'#555555','9':'#5555ff','a':'#55ff55','b':'#55ffff','c':'#ff5555','d':'#ff55ff','e':'#ffff55','f':'#ffffff'};
-function LoreLine({text}){
+export function LoreLine({text}){
  const parts=String(text).split(/(§[0-9a-fk-or])/gi);let color='#aaaaaa',bold=false,italic=false,underline=false,strike=false;
  return <div>{parts.map((part,index)=>{
  if(/^§[0-9a-fk-or]$/i.test(part)){const c=part[1].toLowerCase();if(colors[c]||c==='r'){color=colors[c]||'#aaaaaa';bold=italic=underline=strike=false}else if(c==='l')bold=true;else if(c==='o')italic=true;else if(c==='n')underline=true;else if(c==='m')strike=true;return null}
@@ -17,7 +17,8 @@ function Inspector({data,id,error}){
  const i=data?.item,b=data?.bazaar;
  if(error)return <div className="inspect-note">Item data unavailable.</div>;
  if(!i)return <div className="inspect-note">Loading item…</div>;
- const lore=Array.isArray(i.lore)?i.lore.filter(x=>typeof x==='string'):typeof i.lore==='string'?i.lore.split('\n'):[];
+ const officialLore=Array.isArray(i.lore)?i.lore.filter(x=>typeof x==='string'):typeof i.lore==='string'?i.lore.split('\n'):[];
+ const lore=officialLore.length?officialLore:(data.supplement?.lore||[]);
  const stats=Object.entries(i.stats||{}).filter(([,v])=>typeof v==='number'||typeof v==='string');
  return <>
  <div className="inspect-name" style={{color:rarityColor[i.tier]||'#ffffff'}}>{String(i.name||id).replace(/§[0-9a-fk-or]/gi,'')}</div>
@@ -28,7 +29,7 @@ function Inspector({data,id,error}){
  <div className="inspect-rarity" style={{color:rarityColor[i.tier]||'#aaaaaa'}}>{[i.tier,i.category].filter(Boolean).map(s=>s.replaceAll('_',' ')).join(' ')}</div>
  </>}
  {b?.quote&&<div className="inspect-market"><div>Bazaar buyPrice: <span>{number(b.quote.buyPrice)}</span></div><div>Bazaar sellPrice: <span>{number(b.quote.sellPrice)}</span></div><small>{b.fetched_at?new Date(b.fetched_at).toLocaleString():''}</small></div>}
- <div className="inspect-note">{lore.length?'API item record':'Base item · API data (not complete lore)'}</div>
+ <div className="inspect-note">{officialLore.length?'Hypixel API':lore.length?'Community lore · NEU snapshot':'Base item · Hypixel API'}</div>
  </>;
 }
 export default function ItemInspector(){
