@@ -27,14 +27,14 @@ const guideLink=(all,source,fallback)=>all.find(g=>g.source===source)?.path||fal
 function Navigation({path,open,setOpen,all}){
  const link=(url,label)=><li key={url}><a aria-current={path===url?'page':undefined} href={url}>{label}</a></li>;
  return <><button className={'scrim '+(open?'visible':'')} onClick={()=>setOpen(false)} aria-label="Close navigation"/><aside className={'sidebar '+(open?'open':'')}>
- <a href="/" className="wordmark"><strong>SkyBlock Atlas</strong><span>Progression Wiki</span></a>
+ <a href="/" className="wordmark"><strong>SkyBlock Atlas</strong></a>
  <nav aria-label="Main navigation">
  <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}</ul></section>
  <section><h2>Progression guides</h2><ul>{link(guideLink(all,'progression/standard.md','/progression/standard/'),'Standard')}{link(guideLink(all,'progression/ironman.md','/progression/ironman/'),'Ironman')}</ul></section>
  <section><h2>Skills</h2><ul>{skills.map(s=>link('/skills/'+s.toLowerCase()+'/',s))}</ul></section>
  <section><h2>Combat</h2><ul>{link('/skills/combat/slayers/','Slayers')}{link('/skills/combat/dungeons/','Catacombs')}</ul></section>
  <section><h2>Account systems</h2><ul>{systems.map(([id,label])=>link(guideLink(all,'systems/'+id+'/index.md','/systems/'+id+'/'),label))}</ul></section>
- <section><h2>Project</h2><ul>{link('/audits/','Research and audit')}</ul></section>
+ <section><h2>Project</h2><ul>{link('/audits/','Project audit')}</ul></section>
  </nav></aside></>;
 }
 function ThemeControl(){
@@ -52,15 +52,15 @@ function Home({catalog}){
  const all=catalog.guides;
  return <>
  <h1>Main page</h1>
- <div className="welcome"><h2>Welcome to the SkyBlock Atlas Wiki</h2><p>A reference for Hypixel SkyBlock progression, equipment and activities on Standard and Ironman profiles.</p><p className="muted">{catalog.guide_count} articles · 8 skill categories</p></div>
+ <div className="welcome"><h2>SkyBlock Atlas</h2><p>Hypixel SkyBlock guides for Standard and Ironman profiles.</p><p className="muted">{catalog.guide_count} articles · 8 skill categories</p></div>
  <div className="home-columns"><div>
- <Panel title="Getting started"><p>Choose the progression guide for your profile type. Each guide links to the relevant skills and account upgrades.</p><ul><li><a href={guideLink(all,'progression/standard.md','/progression/standard/')}>Standard progression guide</a> — trading and Auction House access.</li><li><a href={guideLink(all,'progression/ironman.md','/progression/ironman/')}>Ironman progression guide</a> — self-sufficient acquisition routes.</li></ul></Panel>
+ <Panel title="Progression guides"><ul><li><a href={guideLink(all,'progression/standard.md','/progression/standard/')}>Standard progression guide</a></li><li><a href={guideLink(all,'progression/ironman.md','/progression/ironman/')}>Ironman progression guide</a></li></ul></Panel>
  <Panel title="Skills"><table className="skill-index"><tbody>{skills.map(s=><tr key={s}><th><a href={'/skills/'+s.toLowerCase()+'/'}>{s}</a></th><td>{descriptions[s]}</td></tr>)}</tbody></table></Panel>
- <Panel title="Combat activities"><ul><li><a href="/skills/combat/slayers/">Slayers</a> — individual boss progression for Standard and Ironman.</li><li><a href="/skills/combat/dungeons/">Catacombs</a> — Entrance through Floor VII, with class loadouts.</li></ul></Panel>
+ <Panel title="Combat"><ul><li><a href="/skills/combat/slayers/">Slayers</a> — individual boss progression for Standard and Ironman.</li><li><a href="/skills/combat/dungeons/">Catacombs</a> — Entrance through Floor VII, with class loadouts.</li></ul></Panel>
  </div><div>
- <Panel title="Account-wide progression"><ul className="system-list">{systems.map(([id,label])=><li key={id}><a href={guideLink(all,'systems/'+id+'/index.md','/systems/'+id+'/')}>{label}</a></li>)}</ul></Panel>
+ <Panel title="Account progression"><ul className="system-list">{systems.map(([id,label])=><li key={id}><a href={guideLink(all,'systems/'+id+'/index.md','/systems/'+id+'/')}>{label}</a></li>)}</ul></Panel>
  <Panel title="Activity guides"><ul>{[['skills/mining/powder-mining.md','Powder mining'],['skills/farming/activities/jacobs-contests.md',"Jacob’s contests"],['skills/fishing/activities/trophy-fishing.md','Trophy fishing'],['skills/foraging/sweep.md','Sweep progression'],['skills/hunting/activities/shard-fusion.md','Shard fusion'],['skills/enchanting/activities/experimentation-table.md','Experimentation Table'],['skills/alchemy/brewing.md','Brewing']].map(([source,label])=>{const g=all.find(x=>x.source===source);return g?<li key={source}><a href={g.path}>{label}</a></li>:null})}</ul></Panel>
- <Panel title="About this wiki"><p>This is an unofficial, self-hosted reference. Recommendations are being reviewed for accuracy and efficiency.</p><p><a href="/audits/">View the research and optimization audit.</a> Live market prices and profile data are not yet available.</p></Panel>
+ <Panel title="About"><p>Unofficial Hypixel SkyBlock wiki. Guide accuracy and training rates are still under review.</p><p><a href="/audits/">Project audit</a> </p></Panel>
  </div></div></>;
 }
 function Collection({title,guides}){
@@ -71,7 +71,7 @@ function Collection({title,guides}){
   const key=g.category==='skills'?(g.source.includes('/slayers/')?'Slayers':g.source.includes('/dungeons/')?'Catacombs':g.source.includes('/activities/')?'Activities':title==='Skills'?nice(g.section):'Progression and reference'):g.category==='systems'?'Account systems':g.category==='audits'?'Research':'Progression';
   (groups[key]??=[]).push(g);
  }
- return <><h1>{title}</h1><p>Articles in this section. Shared guides apply to both profile types.</p><div className="filter-bar"><div className="tabs" aria-label="Filter by profile">{['All','Standard','Ironman'].map(f=><button key={f} aria-pressed={filter===f} onClick={()=>setFilter(f)}>{f}</button>)}</div><span className="muted">{visible.length} articles</span></div>{Object.entries(groups).map(([name,list])=><section key={name}><h2>{name}</h2><GuideList guides={list}/></section>)}{!visible.length&&<p>No articles for this profile.</p>}</>;
+ return <><h1>{title}</h1><div className="filter-bar"><div className="tabs" aria-label="Filter by profile">{['All','Standard','Ironman'].map(f=><button key={f} aria-pressed={filter===f} onClick={()=>setFilter(f)}>{f}</button>)}</div><span className="muted">{visible.length} articles</span></div>{Object.entries(groups).map(([name,list])=><section key={name}><h2>{name}</h2><GuideList guides={list}/></section>)}{!visible.length&&<p>No articles.</p>}</>;
 }
 function SearchResults({query}){
  const [state,setState]=useState({loading:true,results:[],error:null});
@@ -107,9 +107,9 @@ export default function GuideApp({path,initialQuery=''}){
  useEffect(()=>{const c=new AbortController();setLoading(true);setError(null);setGuide(null);(async()=>{try{const data=await getJSON('/api/catalog',c.signal);setCatalog(data);if(path!=='/'&&path!=='/search/'){const direct=data.guides.find(g=>g.path===path||'/'+g.source+'/'===path);if(direct)setGuide(await getJSON('/api/guide?path='+encodeURIComponent(direct.path),c.signal))}setLoading(false)}catch(e){if(e.name!=='AbortError'){setError(e.message);setLoading(false)}}})();return()=>c.abort()},[path]);
  const all=catalog?.guides||[],parts=path.split('/').filter(Boolean);
  const grouped=all.filter(g=>g.path.startsWith(path)||('/'+g.source).startsWith(path));
- const title=path==='/systems/'?'Account-wide progression':path==='/audits/'?'Project audit':path==='/progression/'?'Profile progression':nice(parts.at(-1)||'Articles');
- return <div className="shell"><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas Wiki</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
+ const title=path==='/systems/'?'Account progression':path==='/audits/'?'Project audit':path==='/progression/'?'Profile progression':nice(parts.at(-1)||'Articles');
+ return <div className="shell"><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
  <main className="main"><div className="breadcrumbs"><a href="/">Main page</a>{parts.map((p,i)=><span key={i}> / <a href={'/'+parts.slice(0,i+1).join('/')+'/'}>{nice(p)}</a></span>)}</div>
- <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p>This article may have moved or the link may be incomplete. <a href="/search/">Search the wiki</a> to find it.</p></>}</div>
- <footer><span>SkyBlock Atlas is an unofficial Hypixel SkyBlock reference.</span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
+ <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
+ <footer><span>Unofficial Hypixel SkyBlock wiki.</span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
 }
