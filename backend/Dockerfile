@@ -7,6 +7,6 @@ COPY --chown=skyblock:skyblock --chmod=644 catalog.py main.py game_data.py item_
 RUN chmod 755 /app
 USER skyblock
 # Fail the image build if the runtime user cannot import the application.
-RUN python -c "import main; import catalog"
+RUN python -c "import main; import catalog; from world_data import load_records, expand_recipe; rows=load_records(); result=expand_recipe(rows, 'super-compactor-3000', 1); assert {r['name']:r['quantity'] for r in result['materials']} == {'Cobblestone':36960,'Redstone Dust':5280}"
 EXPOSE 8000
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]

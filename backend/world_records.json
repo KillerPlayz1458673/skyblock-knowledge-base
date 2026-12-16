@@ -190,10 +190,10 @@
     "name": "Maxwell",
     "description": "Accessory power NPC.",
     "fields": {
-      "Location": "Combat Settlement"
+      "Location": "Thaumaturgist"
     },
     "related": [
-      "locations/combat-settlement"
+      "locations/thaumaturgist"
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Combat_Settlement",
@@ -294,7 +294,7 @@
     "name": "Super Compactor 3000 recipe",
     "description": "Crafting recipe for a minion upgrade.",
     "fields": {
-      "Unlock": "Cobblestone IX",
+      "Unlock": "Cobblestone IX on item page; collection table lists X (conflicting sources; verify in game)",
       "Method": "Crafting",
       "Output": 1,
       "Ingredients": [
@@ -408,6 +408,773 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "private-island",
+    "name": "Private Island",
+    "description": "Starting island; building and minion placement.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "hub-island",
+    "name": "Hub Island",
+    "description": "Central public island.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "village",
+    "name": "Village",
+    "description": "Central Hub spawn area.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "thaumaturgist",
+    "name": "Thaumaturgist",
+    "description": "Accessory upgrades and powers.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "tavern",
+    "name": "Tavern",
+    "description": "Slayer quest access and brewing merchant.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "crypts",
+    "name": "Crypts",
+    "description": "Zombie combat and Slayer spawning.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "catacombs-entrance",
+    "name": "Catacombs Entrance",
+    "description": "Dungeon access.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "mining-district",
+    "name": "Mining District",
+    "description": "Starting mining services.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "coal-mine",
+    "name": "Coal Mine",
+    "description": "Coal and cobblestone gathering.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "gold-mine",
+    "name": "Gold Mine",
+    "description": "Mining island.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "deep-caverns",
+    "name": "Deep Caverns",
+    "description": "Mining island with several resource layers.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "spiders-den",
+    "name": "Spider's Den",
+    "description": "Combat island.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "the-end",
+    "name": "The End",
+    "description": "Enderman combat island.",
+    "fields": {
+      "Access": "Combat XII"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "void-sepulture",
+    "name": "Void Sepulture",
+    "description": "End combat region.",
+    "fields": {
+      "Access": "Combat XXV"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "crimson-isle",
+    "name": "Crimson Isle",
+    "description": "Combat island.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "the-park",
+    "name": "The Park",
+    "description": "Foraging island.",
+    "fields": {
+      "Access": "Foraging I and Lumber Jack quest"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "moonglade-marsh",
+    "name": "Moonglade Marsh",
+    "description": "Foraging region.",
+    "fields": {
+      "Access": "Foraging XII"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "ruins",
+    "name": "Ruins",
+    "description": "Combat region in the Hub.",
+    "fields": {
+      "Recommendation": "Combat III"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "blacksmith",
+    "name": "Blacksmith",
+    "description": "Reforging services.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "archery-range",
+    "name": "Archery Range",
+    "description": "Target practice and arrow unlocks.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "library",
+    "name": "Library",
+    "description": "Enchanting merchant.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "maddox",
+    "name": "Maddox the Slayer",
+    "description": "Starts Slayer quests.",
+    "fields": {
+      "Location": "Tavern",
+      "Coordinates": "-83.5, 68, -129.5"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [
+      "locations/tavern"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "jacobus",
+    "name": "Jacobus",
+    "description": "Accessory Bag upgrades.",
+    "fields": {
+      "Location": "Thaumaturgist"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/thaumaturgist"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "jax",
+    "name": "Jax",
+    "description": "Arrow shop and target practice.",
+    "fields": {
+      "Location": "Archery Range"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/archery-range"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "librarian",
+    "name": "Librarian",
+    "description": "Enchanting supplies.",
+    "fields": {
+      "Location": "Library"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/library"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "mort",
+    "name": "Mort",
+    "description": "Catacombs access.",
+    "fields": {
+      "Location": "Catacombs Entrance"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/catacombs-entrance"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "malik",
+    "name": "Malik",
+    "description": "Dungeon equipment services.",
+    "fields": {
+      "Location": "Catacombs Entrance"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/catacombs-entrance"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "ophelia",
+    "name": "Ophelia",
+    "description": "Dungeon supplies.",
+    "fields": {
+      "Location": "Catacombs Entrance"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/catacombs-entrance"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "npcs",
+    "id": "mining-merchant",
+    "name": "Mining Merchant",
+    "description": "Mining supplies.",
+    "fields": {
+      "Location": "Mining District"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "related": [
+      "locations/mining-district"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "revenant-horror",
+    "name": "Revenant Horror",
+    "description": "Zombie Slayer boss.",
+    "fields": {
+      "Slayer": "Zombie"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "tarantula-broodfather",
+    "name": "Tarantula Broodfather",
+    "description": "Spider Slayer boss.",
+    "fields": {
+      "Slayer": "Spider"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "sven-packmaster",
+    "name": "Sven Packmaster",
+    "description": "Wolf Slayer boss.",
+    "fields": {
+      "Slayer": "Wolf"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "voidgloom-seraph",
+    "name": "Voidgloom Seraph",
+    "description": "Enderman Slayer boss.",
+    "fields": {
+      "Slayer": "Enderman"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "inferno-demonlord",
+    "name": "Inferno Demonlord",
+    "description": "Blaze Slayer boss.",
+    "fields": {
+      "Slayer": "Blaze"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "riftstalker-bloodfiend",
+    "name": "Riftstalker Bloodfiend",
+    "description": "Vampire Slayer boss.",
+    "fields": {
+      "Slayer": "Vampire"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "bonzo",
+    "name": "Bonzo",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 1
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "scarf",
+    "name": "Scarf",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 2
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "the-professor",
+    "name": "The Professor",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 3
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "thorn",
+    "name": "Thorn",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 4
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "livid",
+    "name": "Livid",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 5
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "sadan",
+    "name": "Sadan",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 6
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "necron",
+    "name": "Necron",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 7
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "maxor",
+    "name": "Maxor",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 7
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "storm",
+    "name": "Storm",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 7
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "bosses",
+    "id": "goldor",
+    "name": "Goldor",
+    "description": "Catacombs boss.",
+    "fields": {
+      "Floor": 7
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "enchanted-cobblestone",
+    "name": "Enchanted Cobblestone recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Cobblestone IV",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Cobblestone",
+          "quantity": 160
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crafting",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "enchanted-redstone-dust",
+    "name": "Enchanted Redstone Dust recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Redstone Dust II",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Redstone Dust",
+          "quantity": 160
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Redstone_Dust",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "compactor",
+    "name": "Compactor recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Cobblestone V",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Enchanted Cobblestone",
+          "quantity": 7
+        },
+        {
+          "name": "Enchanted Redstone Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Compactor",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "auto-smelter",
+    "name": "Auto Smelter recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Cobblestone III",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Coal",
+          "quantity": 1
+        },
+        {
+          "name": "Cobblestone",
+          "quantity": 64
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Cobblestone",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "personal-compactor-4000",
+    "name": "Personal Compactor 4000 recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Redstone Dust VI",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Super Compactor 3000",
+          "quantity": 1
+        },
+        {
+          "name": "Enchanted Redstone Dust",
+          "quantity": 28
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_4000",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "recipes",
+    "id": "enchanted-ender-pearl",
+    "name": "Enchanted Ender Pearl recipe",
+    "description": "Crafting materials and collection requirement.",
+    "fields": {
+      "Unlock": "Ender Pearl II",
+      "Method": "Crafting",
+      "Output": 1,
+      "Ingredients": [
+        {
+          "name": "Ender Pearl",
+          "quantity": 20
+        }
+      ]
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crafting",
+    "related": [],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "activities",
+    "id": "slayer",
+    "name": "Slayer",
+    "description": "Combat quests ending in a boss encounter.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
+    "related": [
+      "npcs/maddox"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "activities",
+    "id": "catacombs",
+    "name": "Catacombs",
+    "description": "Party dungeon with normal floors Entrance through VII.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
+    "related": [
+      "locations/catacombs-entrance"
+    ],
+    "aliases": [],
+    "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "shops",
+    "id": "jax-arrows",
+    "name": "Jax's arrow shop",
+    "description": "Arrow purchases unlocked by target practice.",
+    "fields": {},
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Redstone_Dust",
+    "related": [
+      "npcs/jax"
+    ],
+    "aliases": [],
     "reviewed": "2026-12-15"
   }
 ]

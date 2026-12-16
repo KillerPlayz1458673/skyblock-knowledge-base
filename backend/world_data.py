@@ -53,3 +53,62 @@ def detail(kind:str,entity_id:str):
     if not row:
         raise HTTPException(404,"World record not found")
     return row["data"]
+
+
+def expand_recipe(records, entity_id, quantity):
+    """Expand known crafting paths only; unknown ingredients remain terminal."""
+    import math
+    from collections import Counter
+    recipes={r["id"]:r for r in records if r["kind"]=="recipes"}
+    def key(name):
+        return re.sub(r"[^a-z0-9]+","-",name.lower()).strip("-")
+    by_name={key(r["name"].removesuffix(" recipe")):r for r in recipes.values()}
+    if entity_id not in recipes:
+        raise ValueError("Unknown recipe")
+    leaves=Counter()
+    crafts=Counter()
+    unlocks={}
+    surplus=Counter()
+    def visit(r, amount, stack):
+        rid=r["id"]
+        f=r["fields"]
+        name=r["name"].removesuffix(" recipe")
+        if rid in stack:
+            raise ValueError("Recipe cycle")
+        ingredients=f.get("Ingredients")
+        if not ingredients:
+            leaves[name]+=amount
+            return
+        output=f.get("Output",1)
+        if not isinstance(output,int) or output<1:
+            raise ValueError("Invalid recipe output")
+        used=min(amount,surplus[rid])
+        surplus[rid]-=used
+        amount-=used
+        if not amount:
+            return
+        batches=math.ceil(amount/output)
+        crafts[rid]+=batches
+        surplus[rid]+=batches*output-amount
+        unlocks[rid]=f.get("Unlock","Not recorded")
+        for ingredient in ingredients:
+            n=ingredient["quantity"]*batches
+            if not isinstance(n,int) or n<1:
+                raise ValueError("Invalid ingredient count")
+            child=by_name.get(key(ingredient["name"]))
+            if child:
+                visit(child,n,stack|{rid})
+            else:
+                leaves[ingredient["name"]]+=n
+    visit(recipes[entity_id],quantity,set())
+    return {"recipe":entity_id,"quantity":quantity,
+            "materials":[{"name":n,"quantity":q} for n,q in sorted(leaves.items())],
+            "crafts":[{"id":i,"name":recipes[i]["name"],"batches":q,"unlock":unlocks[i]} for i,q in crafts.items()],
+            "complete":False,"note":"Terminal materials may have recipes not yet recorded. No inventory, alternative recipes or coin costs are assumed."}
+
+@router.get("/recipes/{entity_id}/materials")
+def materials(entity_id:str,quantity:int=Query(1,ge=1,le=10000)):
+    try:
+        return expand_recipe(load_records(),entity_id,quantity)
+    except ValueError as exc:
+        raise HTTPException(400,str(exc))

@@ -73,3 +73,7 @@ The backend indexes every imported guide against the cached item snapshot and re
 ## World reference (v0.4)
 
 Curated world records live in backend/world_records.json, with source and review date per record. The backend imports the release snapshot into PostgreSQL on startup. Browse /world/ or /api/world. The initial 24 records cover locations, NPCs, mobs, recipes and activities; remaining categories are empty until researched. Entity names are linked alongside items where unambiguous. Recipe ingredients are not a comprehensive dependency graph; missing fields are omitted. No third-party bulk dataset is imported. No additional containers or Hypixel API requests.
+
+## World expansion and materials (v0.4.2)
+
+79 curated records. The recipe calculator expands known recipes recursively, aggregates materials, accounts for output batch sizes and rejects cycles. Missing recipe branches remain terminal materials, not verified raw resources. The Super Compactor unlock has conflicting wiki entries (IX vs X); confirm in game. No custom textures or external lore bundle included. Build checks validate record links and a known recipe expansion.

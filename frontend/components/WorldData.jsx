@@ -11,12 +11,18 @@ function useWorld(url){
 function Fields({record}){
  return <table className="wikitable"><tbody>{Object.entries(record.fields).map(([k,v])=><tr key={k}><th>{k}</th><td>{Array.isArray(v)?<ul>{v.map((i,j)=><li key={j}>{i.quantity} × <a href={'/items/?q='+encodeURIComponent(i.name)}>{i.name}</a></li>)}</ul>:k==='Output item ID'?<a data-item-id={v} href={'/items/'+encodeURIComponent(v)+'/'}>{v}</a>:String(v)}</td></tr>)}</tbody></table>;
 }
+function RecipeCalculator({record}){
+ const [quantity,setQuantity]=useState('1');
+ const [submitted,setSubmitted]=useState(1);
+ const state=useWorld('/api/world/recipes/'+record.id+'/materials?quantity='+submitted);
+ return <section><h2>Material requirements</h2><form className="search-form" onSubmit={e=>{e.preventDefault();setSubmitted(Number(quantity))}}><label>Quantity <input type="number" min="1" max="10000" required value={quantity} onChange={e=>setQuantity(e.target.value)}/></label><button>Calculate</button></form>{state.loading?<p>Calculating…</p>:state.error?<p>{state.error}</p>:<><table className="wikitable"><thead><tr><th>Material</th><th>Quantity</th></tr></thead><tbody>{state.data.materials.map(m=><tr key={m.name}><td><a href={'/items/?q='+encodeURIComponent(m.name)}>{m.name}</a></td><td>{m.quantity.toLocaleString()}</td></tr>)}</tbody></table><h3>Crafting steps</h3><table className="wikitable"><thead><tr><th>Recipe</th><th>Batches</th><th>Unlock</th></tr></thead><tbody>{[...state.data.crafts].reverse().map(c=><tr key={c.id}><td><a href={'/world/recipes/'+c.id+'/'}>{c.name}</a></td><td>{c.batches.toLocaleString()}</td><td>{c.unlock}</td></tr>)}</tbody></table><p className="muted">{state.data.note}</p></>}</section>
+}
 function Detail({kind,id}){
  const state=useWorld('/api/world/'+kind+'/'+id);
  if(state.loading)return <p>Loading…</p>;
  if(state.error)return <p>{state.error}</p>;
  const r=state.data;
- return <><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{r.related.length>0&&<><h2>Related entries</h2><ul>{r.related.map(k=><li key={k}><a data-world-id={k} href={'/world/'+k+'/'}>{k.split('/')[1].replaceAll('-',' ')}</a></li>)}</ul></>}<h2>Source</h2><p><a href={r.source}>Hypixel SkyBlock Wiki</a> · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
+ return <><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{kind==='recipes'&&Array.isArray(r.fields.Ingredients)&&<RecipeCalculator record={r}/>}{r.related.length>0&&<><h2>Related entries</h2><ul>{r.related.map(k=><li key={k}><a data-world-id={k} href={'/world/'+k+'/'}>{k.split('/')[1].replaceAll('-',' ')}</a></li>)}</ul></>}<h2>Source</h2><p><a href={r.source}>Hypixel SkyBlock Wiki</a> · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
 }
 function Directory({kind='',query=''}){
  const [input,setInput]=useState(query),[q,setQ]=useState(query);
