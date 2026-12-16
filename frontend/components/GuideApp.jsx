@@ -1,6 +1,8 @@
 'use client';
 import {useEffect,useState} from 'react';
 import GameData from './GameData';
+import ItemReferences from './ItemReferences';
+import {ItemSearchResults} from './GameData';
 
 const skills=['Mining','Farming','Fishing','Foraging','Hunting','Combat','Enchanting','Alchemy'];
 const nice=(s='')=>s.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
@@ -77,7 +79,7 @@ function Collection({title,guides}){
 function SearchResults({query}){
  const [state,setState]=useState({loading:true,results:[],error:null});
  useEffect(()=>{const c=new AbortController();setState({loading:true,results:[],error:null});getJSON('/api/search?q='+encodeURIComponent(query),c.signal).then(r=>setState({loading:false,results:r.results,error:null})).catch(e=>{if(e.name!=='AbortError')setState({loading:false,results:[],error:e.message})});return()=>c.abort()},[query]);
- return <><h1>Search results</h1><form action="/search/" method="get" className="search-form"><label className="sr-only" htmlFor="results-q">Search articles</label><input id="results-q" name="q" defaultValue={query} maxLength={200}/><button>Search</button></form>{state.loading?<p>Searching…</p>:state.error?<p className="notice">{state.error}</p>:<><p className="muted">{query.trim()?state.results.length+' results for “'+query+'”':'Enter a search term.'}</p><GuideList guides={state.results} empty={query.trim()?'No matching articles.':'Search results will appear here.'}/></>}</>;
+ return <><h1>Search results</h1><form action="/search/" method="get" className="search-form"><label className="sr-only" htmlFor="results-q">Search articles</label><input id="results-q" name="q" defaultValue={query} maxLength={200}/><button>Search</button></form>{state.loading?<p>Searching…</p>:state.error?<p className="notice">{state.error}</p>:<><p className="muted">{query.trim()?state.results.length+' results for “'+query+'”':'Enter a search term.'}</p><GuideList guides={state.results} empty={query.trim()?'No matching articles.':'Search results will appear here.'}/>{query.trim()&&<ItemSearchResults query={query}/>}</>}</>;
 }
 function profilePair(guide,all){
  const s=guide.source;
@@ -97,7 +99,7 @@ function GuideView({guide,all}){
  useEffect(()=>{if(location.hash){try{const id=decodeURIComponent(location.hash.slice(1));requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView())}catch{}}},[guide.path]);
  return <>
  <div className="article-tabs"><span className="current-tab">Article</span>{pair&&['Standard','Ironman'].map(p=>{const g=guide.profile===p?guide:pair;return <a key={p} className={guide.profile===p?'active':''} aria-current={guide.profile===p?'page':undefined} href={g.path}>{p}</a>})}<span className="article-kind">{guide.profile==='Shared'?'Shared guide':guide.profile+' guide'}</span></div>
- <div className="article-layout"><div className="article-body">{!hasH1&&<h1>{guide.title}</h1>}<article className="markdown" dangerouslySetInnerHTML={{__html:guide.html}}/>
+ <div className="article-layout"><div className="article-body">{!hasH1&&<h1>{guide.title}</h1>}<ItemReferences html={guide.html}/>
  {related.length>0&&<details className="related"><summary>Related articles ({related.length})</summary><GuideList guides={related}/></details>}
  <div className="categories">Categories: <a href={'/'+guide.category+'/'}>{nice(guide.category)}</a>{guide.category==='skills'&&<> | <a href={'/skills/'+guide.section+'/'}>{nice(guide.section)}</a></>} | {guide.profile}</div>
  </div>{headings.length>0&&<aside className="contents"><details open><summary>Contents</summary><nav aria-label="Contents">{headings.map(h=><a key={h.id} className={h.level===3?'subheading':''} href={'#'+h.id}>{h.title}</a>)}</nav></details></aside>}</div>

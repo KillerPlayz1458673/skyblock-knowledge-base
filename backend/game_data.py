@@ -3,6 +3,7 @@ import json
 import logging
 import os
 import time
+import re
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
 from threading import Event, Thread
@@ -10,6 +11,7 @@ import psycopg
 from psycopg.types.json import Jsonb
 from psycopg.rows import dict_row
 from fastapi import APIRouter, HTTPException, Query
+from pydantic import BaseModel, Field
 
 log = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/game")
@@ -188,3 +190,28 @@ def resource_summary(name):
         raise HTTPException(503,"Data has not been synchronized yet")
     return {"fetched_at":row["fetched_at"],"source_updated":row["source_updated"],
             name:row["payload"][RESOURCES[name][1]]}
+
+
+class MatchRequest(BaseModel):
+    names: list[str] = Field(max_length=250)
+
+@router.post("/match-items")
+def match_items(body: MatchRequest):
+    # Match complete labels only. Ambiguous names intentionally remain unlinked.
+    names = sorted({n.strip().lower() for n in body.names if 3 <= len(n.strip()) <= 100})
+    if not names:
+        return {"matches": {}}
+    with connect() as conn:
+        rows = conn.execute("""SELECT id,name,rarity,category,material,
+            data->'stats' AS stats FROM game_items WHERE lower(name)=ANY(%s)""",(names,)).fetchall()
+        market = conn.execute("SELECT fetched_at,payload->'products' AS products FROM game_snapshots WHERE resource='bazaar'").fetchone()
+    grouped = {}
+    for row in rows:
+        grouped.setdefault(row["name"].lower(), []).append(row)
+    matches = {}
+    for name, records in grouped.items():
+        if len(records) == 1:
+            row = records[0]
+            quote = (market["products"].get(row["id"],{}).get("quick_status") if market else None)
+            matches[name] = {**row,"bazaar":quote,"fetched_at":market["fetched_at"] if quote else None}
+    return {"matches":matches}

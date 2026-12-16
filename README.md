@@ -1,4 +1,4 @@
-# SkyBlock Atlas — self-hosted research edition v0.2.0
+# SkyBlock Atlas — self-hosted research edition v0.3.0
 
 This repository contains the application, 111 existing guide pages, and the audit tracker. GitHub is source control only. The VM serves the site from local content and Docker Compose.
 
@@ -61,3 +61,7 @@ For development, install backend/requirements.txt and httpx in a virtual environ
 ## Public game data (v0.2)
 
 The backend refreshes items, skills and collections every six hours and Bazaar summaries every five minutes, with persistent PostgreSQL caching and last-good snapshot retention. No extra containers or API key are needed. Initial synchronization runs independently of guide availability. Check /game-data/ or /api/game/status for counts, timestamps and errors. Browse /items/ for item records. Skills and collections currently expose expandable resource records; calculators, recipes, auction data and authenticated profile requests are not implemented. The backend must have outbound HTTPS access to api.hypixel.net. Public resources only; no player polling. See https://api.hypixel.net/ and https://developer.hypixel.net/policies/. Tests are included but live synchronization must be verified on the VM.
+
+## Wiki data integration (v0.3)
+
+Guide rendering links unique exact item names in standalone bold text and plain table cells. Ambiguous names and prose are left unchanged. Hover or focus the item link and open its detail page for API stats; native browser hover displays a stat and Bazaar summary. Search includes item results. Skill and collection records now use tables, and the skill calculator uses cumulative XP thresholds and a user-entered XP/hour. No measured training rates are implied. No custom textures or automatic guide fact corrections are included. Existing guide source is unchanged.
