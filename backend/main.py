@@ -1,0 +1,69 @@
+"""SkyBlock Atlas API: local guides, catalog, search and database foundation."""
+from contextlib import asynccontextmanager
+from pathlib import Path
+import os
+from fastapi import FastAPI, HTTPException, Query, Request
+from catalog import Catalog
+
+
+def database_check(initialize=False):
+    url = os.environ.get("DATABASE_URL")
+    if not url:
+        # Unit tests and standalone development only; compose always supplies DATABASE_URL.
+        return "not-configured"
+    import psycopg
+    with psycopg.connect(url, connect_timeout=5) as conn:
+        with conn.cursor() as cur:
+            if initialize:
+                cur.execute("CREATE TABLE IF NOT EXISTS app_meta (key text PRIMARY KEY, value text NOT NULL)")
+                cur.execute("INSERT INTO app_meta (key,value) VALUES (%s,%s) ON CONFLICT (key) DO NOTHING", ("schema_version", "1"))
+            cur.execute("SELECT 1")
+            cur.fetchone()
+    return "ok"
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    root = Path(os.environ.get("CONTENT_DIR", "/content"))
+    app.state.catalog = Catalog(root)
+    app.state.revision = (root / ".source-revision").read_text().strip() if (root / ".source-revision").is_file() else "local"
+    database_check(initialize=True)
+    yield
+
+
+app = FastAPI(title="SkyBlock Atlas API", version="0.1.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+
+
+@app.get("/api/health")
+def health(request: Request):
+    try:
+        database = database_check()
+    except Exception:
+        raise HTTPException(status_code=503, detail="Database unavailable")
+    meta = request.app.state.catalog.metadata()
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.1.0"}
+
+
+@app.get("/api/catalog")
+def catalog(request: Request):
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.1.0"}
+
+
+@app.get("/api/guide")
+def guide(request: Request, path: str = Query(..., min_length=1, max_length=1024)):
+    g = request.app.state.catalog.get(path)
+    if not g:
+        raise HTTPException(status_code=404, detail="Guide not found")
+    return {**g.summary(), "html": g.html, "headings": g.headings}
+
+
+@app.get("/api/search")
+def search(request: Request, q: str = Query("", max_length=200)):
+    return {"query": q, "results": request.app.state.catalog.search(q)}
+
+
+@app.get("/api/link-audit")
+def link_audit(request: Request):
+    # Read-only report of unresolved local links, not a verification of external sources.
+    c = request.app.state.catalog
+    return {"count": len(c.unresolved), "links": c.unresolved}

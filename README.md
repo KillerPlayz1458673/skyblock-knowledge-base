@@ -1,0 +1,59 @@
+# SkyBlock Atlas — self-hosted research edition v0.1.0
+
+This repository contains the application, 111 existing guide pages, and the audit tracker. GitHub is source control only. The VM serves the site from local content and Docker Compose.
+
+## Install on skyblockwiki01
+
+Prerequisites: Git, Docker Engine, Docker Compose v2, Python 3, curl, a Docker-enabled user, and a writable /opt/skyblock directory.
+
+```bash
+git clone https://github.com/killerplayz1458673/skyblock-knowledge-base.git ~/skyblock-source
+cd ~/skyblock-source
+bash install.sh
+```
+
+Keep the checkout separate from /opt/skyblock. If you installed the original ZIP release, the same procedure upgrades it, preserving .env and the database volume and checking the old guide snapshot against its source commit. No second ZIP transfer is needed.
+
+Default site: http://192.168.50.16. On a fresh install, SKYBLOCK_BIND_IP and SKYBLOCK_HTTP_PORT override defaults. Later, edit the existing .env for address/port changes. Never change the database password there without rotating the actual database credential.
+
+## Update
+
+```bash
+cd ~/skyblock-source
+git pull --ff-only
+bash install.sh
+```
+
+The installer stages committed files, detects local guide edits, preserves credentials and named volumes, saves prior files and (if running) a database dump under /opt/skyblock/backups/predeploy-*, builds containers, and checks the deployed guide count and revision. It does not automatically roll back an unhealthy deployment. Local guide modifications are protected by default: commit them upstream or explicitly run SKYBLOCK_REPLACE_LOCAL_CONTENT=1 bash install.sh to replace them (the old content is backed up). Do not use docker compose down -v.
+
+Git is authoritative for new guide changes. Temporary local edits can be made in /opt/skyblock/content and loaded with scripts/reload-content.sh; the next Git deployment will stop if they differ from the previous snapshot.
+
+## Nginx Proxy Manager
+
+Proxy host: HTTP, 192.168.50.16, port 80. Terminate TLS at NPM. Caddy remains an HTTP-only gateway for /api/* to FastAPI and other paths to Next.js. No PostgreSQL or application port is exposed directly.
+
+There is no application authentication in v0.1. Restrict access via trusted LAN/VPN or NPM authentication. Do not expose VM port 80 directly to the internet. NPM access lists do not protect direct LAN access to the VM. No Hypixel API key is needed yet.
+
+## Runtime administration
+
+From /opt/skyblock:
+
+```bash
+docker compose ps
+docker compose logs --tail=100
+curl -fsS http://192.168.50.16/api/health
+bash scripts/backup.sh
+bash scripts/reload-content.sh
+```
+
+Health should report database ok, 111 guides, one audit page and the deployed commit for the initial release. /api/link-audit reports unresolved local links, not gameplay facts or external-link validity.
+
+Keep .env, backups and database dumps private; store encrypted copies off the VM. The Git checkout contains no runtime credentials.
+
+## Scope
+
+Frontend: Next.js guide library, search, profile filtering, tables and contents navigation. Backend: FastAPI local content catalog, Markdown renderer, link resolution, health/search, PostgreSQL foundation. Existing skills, progression, systems and audits directories are retained.
+
+Guide optimization is ongoing. Live prices, profile lookup, item database, API-based calculators and administration editing are future releases. Full Docker deployment must be verified on the VM. Dependencies use version ranges and are not yet locked.
+
+For development, install backend/requirements.txt and httpx in a virtual environment, then run python -m unittest discover -s tests -v. Build frontend with npm install and npm run build.
