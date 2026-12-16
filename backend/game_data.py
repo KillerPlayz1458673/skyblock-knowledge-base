@@ -1,0 +1,190 @@
+"""Cached public Hypixel resources. No player polling or API keys."""
+import json
+import logging
+import os
+import time
+from datetime import datetime, timezone
+from urllib.request import Request, urlopen
+from threading import Event, Thread
+import psycopg
+from psycopg.types.json import Jsonb
+from psycopg.rows import dict_row
+from fastapi import APIRouter, HTTPException, Query
+
+log = logging.getLogger(__name__)
+router = APIRouter(prefix="/api/game")
+RESOURCES = {
+    "items": ("/v2/resources/skyblock/items", "items", 21600),
+    "skills": ("/v2/resources/skyblock/skills", "skills", 21600),
+    "collections": ("/v2/resources/skyblock/collections", "collections", 21600),
+    "bazaar": ("/v2/skyblock/bazaar", "products", 300),
+}
+
+def connect():
+    url = os.environ.get("DATABASE_URL")
+    if not url:
+        raise RuntimeError("Database not configured")
+    return psycopg.connect(url, connect_timeout=5, row_factory=dict_row)
+
+def initialize():
+    with connect() as conn:
+        conn.execute("""CREATE TABLE IF NOT EXISTS game_snapshots (
+            resource text PRIMARY KEY, fetched_at timestamptz NOT NULL,
+            source_updated bigint, record_count integer NOT NULL,
+            payload jsonb NOT NULL)""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS game_items (
+            id text PRIMARY KEY, name text NOT NULL, rarity text,
+            category text, material text, data jsonb NOT NULL)""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS game_sync_status (
+            resource text PRIMARY KEY, attempted_at timestamptz NOT NULL,
+            error text)""")
+
+def fetch_resource(resource):
+    path, field, _ = RESOURCES[resource]
+    req = Request("https://api.hypixel.net" + path, headers={
+        "User-Agent": "SkyBlock-Atlas/0.2 (self-hosted reference)",
+        "Accept": "application/json",
+    })
+    with urlopen(req, timeout=30) as response:
+        raw = response.read(32 * 1024 * 1024 + 1)
+    if len(raw) > 32 * 1024 * 1024:
+        raise ValueError("Response exceeds size limit")
+    return validate(resource, json.loads(raw))
+
+def validate(resource, payload):
+    field = RESOURCES[resource][1]
+    expected = list if resource == "items" else dict
+    if not isinstance(payload, dict) or payload.get("success") is not True:
+        raise ValueError("Upstream did not report success")
+    records = payload.get(field)
+    if not isinstance(records, expected) or not records:
+        raise ValueError("Missing or empty resource")
+    if resource == "items":
+        ids = set()
+        for item in records:
+            if not isinstance(item, dict) or not isinstance(item.get("id"), str) or not item["id"] or not isinstance(item.get("name"), str):
+                raise ValueError("Invalid item record")
+            if item["id"] in ids:
+                raise ValueError("Duplicate item ID")
+            ids.add(item["id"])
+    return payload
+
+def store(resource, payload):
+    records = payload[RESOURCES[resource][1]]
+    updated = payload.get("lastUpdated")
+    if not isinstance(updated, int):
+        updated = None
+    with connect() as conn:
+        if resource == "items":
+            # Entire replacement and snapshot commit atomically.
+            conn.execute("DELETE FROM game_items")
+            with conn.cursor() as cur:
+                cur.executemany(
+                    "INSERT INTO game_items (id,name,rarity,category,material,data) VALUES (%s,%s,%s,%s,%s,%s)",
+                    [(i["id"], i["name"], i.get("tier"), i.get("category"), i.get("material"), Jsonb(i)) for i in records])
+        conn.execute("""INSERT INTO game_snapshots VALUES (%s,now(),%s,%s,%s)
+            ON CONFLICT(resource) DO UPDATE SET fetched_at=excluded.fetched_at,
+            source_updated=excluded.source_updated, record_count=excluded.record_count,
+            payload=excluded.payload""", (resource, updated, len(records), Jsonb(payload)))
+
+def sync(resource):
+    # Session advisory lock prevents multiple processes refreshing the same resource.
+    with connect() as lock:
+        acquired = lock.execute("SELECT pg_try_advisory_lock(%s) AS ok",
+            (821900 + list(RESOURCES).index(resource),)).fetchone()["ok"]
+        if not acquired:
+            return
+        recent = lock.execute("""SELECT attempted_at FROM game_sync_status
+            WHERE resource=%s AND attempted_at > now() - (%s * interval '1 second')""",
+            (resource, RESOURCES[resource][2])).fetchone()
+        if recent:
+            return
+        lock.execute("""INSERT INTO game_sync_status VALUES (%s,now(),NULL)
+            ON CONFLICT(resource) DO UPDATE SET attempted_at=now(),error=NULL""",(resource,))
+        lock.commit()
+        try:
+            store(resource, fetch_resource(resource))
+            log.info("Updated Hypixel %s", resource)
+        except Exception as exc:
+            # Keep last good snapshot; never replace it with an error response.
+            lock.execute("UPDATE game_sync_status SET error=%s WHERE resource=%s",
+                (type(exc).__name__,resource))
+            lock.commit()
+            log.warning("Hypixel %s refresh failed: %s",resource,type(exc).__name__)
+
+def worker(stop):
+    while not stop.is_set():
+        for resource in RESOURCES:
+            if stop.is_set():
+                return
+            try:
+                sync(resource)
+            except Exception:
+                log.exception("Game data sync database failure")
+            if stop.wait(2):
+                return
+        stop.wait(60)
+
+def start():
+    initialize()
+    stop = Event()
+    thread = Thread(target=worker,args=(stop,),daemon=True,name="hypixel-sync")
+    thread.start()
+    return stop,thread
+
+@router.get("/status")
+def status():
+    with connect() as conn:
+        rows = conn.execute("""SELECT s.resource,s.fetched_at,s.source_updated,s.record_count,
+            a.attempted_at,a.error FROM game_snapshots s FULL JOIN game_sync_status a
+            USING(resource)""").fetchall()
+        # FULL JOIN may have no snapshot yet; use a separate attempt lookup.
+        attempts = {r["resource"]:r for r in conn.execute("SELECT * FROM game_sync_status").fetchall()}
+    snapshots = {r["resource"]:r for r in rows if r["resource"]}
+    out = []
+    for name,(_,_,ttl) in RESOURCES.items():
+        row = snapshots.get(name,{})
+        attempt = attempts.get(name,{})
+        fetched = row.get("fetched_at")
+        out.append({"resource":name,"count":row.get("record_count",0),
+            "fetched_at":fetched,"source_updated":row.get("source_updated"),
+            "attempted_at":attempt.get("attempted_at"),"error":attempt.get("error"),
+            "refresh_seconds":ttl,"stale":not fetched or (datetime.now(timezone.utc)-fetched).total_seconds()>ttl*2})
+    return {"resources":out}
+
+@router.get("/items")
+def items(q: str=Query("",max_length=100), rarity: str=Query("",max_length=40),
+          limit: int=Query(50,ge=1,le=100), offset: int=Query(0,ge=0,le=100000)):
+    pattern = "%" + q.replace("!", "!!").replace("%","!%").replace("_","!_") + "%"
+    args = (pattern,pattern,rarity.upper(),rarity.upper())
+    where = "WHERE (name ILIKE %s ESCAPE '!' OR id ILIKE %s ESCAPE '!') AND (%s='' OR rarity=%s)"
+    with connect() as conn:
+        total = conn.execute("SELECT count(*) AS n FROM game_items "+where,args).fetchone()["n"]
+        rows = conn.execute("SELECT id,name,rarity,category,material FROM game_items "+where+
+            " ORDER BY name,id LIMIT %s OFFSET %s",args+(limit,offset)).fetchall()
+    return {"items":rows,"total":total,"limit":limit,"offset":offset}
+
+@router.get("/items/{item_id}")
+def item(item_id: str):
+    with connect() as conn:
+        row = conn.execute("SELECT data FROM game_items WHERE id=%s",(item_id,)).fetchone()
+        if not row:
+            raise HTTPException(404,"Item not found")
+        market = conn.execute("SELECT fetched_at,payload->'products'->%s->'quick_status' AS quote FROM game_snapshots WHERE resource='bazaar'",(item_id,)).fetchone()
+    return {"item":row["data"],"bazaar":market if market and market["quote"] else None}
+
+@router.get("/skills")
+def skills():
+    return resource_summary("skills")
+
+@router.get("/collections")
+def collections():
+    return resource_summary("collections")
+
+def resource_summary(name):
+    with connect() as conn:
+        row = conn.execute("SELECT fetched_at,source_updated,payload FROM game_snapshots WHERE resource=%s",(name,)).fetchone()
+    if not row:
+        raise HTTPException(503,"Data has not been synchronized yet")
+    return {"fetched_at":row["fetched_at"],"source_updated":row["source_updated"],
+            name:row["payload"][RESOURCES[name][1]]}

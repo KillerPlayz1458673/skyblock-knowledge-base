@@ -1,4 +1,4 @@
-# SkyBlock Atlas — self-hosted research edition v0.1.0
+# SkyBlock Atlas — self-hosted research edition v0.2.0
 
 This repository contains the application, 111 existing guide pages, and the audit tracker. GitHub is source control only. The VM serves the site from local content and Docker Compose.
 
@@ -32,7 +32,7 @@ Git is authoritative for new guide changes. Temporary local edits can be made in
 
 Proxy host: HTTP, 192.168.50.16, port 80. Terminate TLS at NPM. Caddy remains an HTTP-only gateway for /api/* to FastAPI and other paths to Next.js. No PostgreSQL or application port is exposed directly.
 
-There is no application authentication in v0.1. Restrict access via trusted LAN/VPN or NPM authentication. Do not expose VM port 80 directly to the internet. NPM access lists do not protect direct LAN access to the VM. No Hypixel API key is needed yet.
+There is no application authentication in v0.1. Restrict access via trusted LAN/VPN or NPM authentication. Do not expose VM port 80 directly to the internet. NPM access lists do not protect direct LAN access to the VM. No Hypixel API key is needed for public resources.
 
 ## Runtime administration
 
@@ -57,3 +57,7 @@ Frontend: Next.js guide library, search, profile filtering, tables and contents 
 Guide optimization is ongoing. Live prices, profile lookup, item database, API-based calculators and administration editing are future releases. Full Docker deployment must be verified on the VM. Dependencies use version ranges and are not yet locked.
 
 For development, install backend/requirements.txt and httpx in a virtual environment, then run python -m unittest discover -s tests -v. Build frontend with npm install and npm run build.
+
+## Public game data (v0.2)
+
+The backend refreshes items, skills and collections every six hours and Bazaar summaries every five minutes, with persistent PostgreSQL caching and last-good snapshot retention. No extra containers or API key are needed. Initial synchronization runs independently of guide availability. Check /game-data/ or /api/game/status for counts, timestamps and errors. Browse /items/ for item records. Skills and collections currently expose expandable resource records; calculators, recipes, auction data and authenticated profile requests are not implemented. The backend must have outbound HTTPS access to api.hypixel.net. Public resources only; no player polling. See https://api.hypixel.net/ and https://developer.hypixel.net/policies/. Tests are included but live synchronization must be verified on the VM.

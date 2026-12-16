@@ -4,6 +4,7 @@ from pathlib import Path
 import os
 from fastapi import FastAPI, HTTPException, Query, Request
 from catalog import Catalog
+import game_data
 
 
 def database_check(initialize=False):
@@ -28,10 +29,16 @@ async def lifespan(app: FastAPI):
     app.state.catalog = Catalog(root)
     app.state.revision = (root / ".source-revision").read_text().strip() if (root / ".source-revision").is_file() else "local"
     database_check(initialize=True)
-    yield
+    sync = game_data.start() if os.environ.get('DATABASE_URL') else None
+    try:
+        yield
+    finally:
+        if sync:
+            sync[0].set()
+            sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.1.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.2.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/api/health")
@@ -41,12 +48,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.1.0"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.2.0"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.1.0"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.2.0"}
 
 
 @app.get("/api/guide")
@@ -67,3 +74,5 @@ def link_audit(request: Request):
     # Read-only report of unresolved local links, not a verification of external sources.
     c = request.app.state.catalog
     return {"count": len(c.unresolved), "links": c.unresolved}
+
+app.include_router(game_data.router)
