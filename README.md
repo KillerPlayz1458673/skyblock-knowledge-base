@@ -133,3 +133,11 @@ Then open an item page and a mining/combat guide to check the icon, tooltip and 
 On item acquisition pages, select the plus button beside a known ingredient to load its own crafting or Forge recipe, acquisition sources and material calculator links without navigating away. Expand further ingredients as needed; item icons and hover tooltips remain active. The target quantity is adjustable (1–10,000); nested requirements scale by the parent's displayed quantity, with batch rounding for multi-output recipes. Unknown output counts remain explicitly unscaled. Alternative recipes are independent, and repeated materials and surplus are not consolidated into a single shopping list. Cycles and deep nesting are bounded. Forge durations are shown per batch in readable units.
 
 Run the recipe calculation regression tests from the repository root with `node --test tests/test_recipe_math.mjs`. After deployment, open a drill's item page and expand Golden Plate or Drill Motor.
+
+### Homepage daily tracker (v0.5.0)
+
+The homepage includes a manual daily checklist with 64 built-in tasks (39 daily allowances/bonuses or seasonal actions, 25 recurring cooldown or maintenance checks). It covers mining, enchanting, dungeons, Crimson Isle, farming, foraging, hunting, account activities and maintenance. Repeated activities support numeric progress; checking the box completes the target. Customize to hide locked, irrelevant or expensive optional activities, or add personal tasks. Source links and notes distinguish actual in-game reset schedules from regular check-ins.
+
+The checklist resets at **midnight in the browser's local time zone**. It checks the current calendar date while open and on return, including after sleep or a missed day. Hidden and custom task settings persist. State is stored in the current browser's localStorage, with same-origin tab synchronization; it is not an account or server-side profile tracker. In-game daily bonuses, UTC resets and cooldowns may differ from the checklist's reset. The catalog is curated and may not cover every conditional reward or future patch.
+
+Test from the repository root: `TZ=America/New_York node --test tests/test_daily_tracker.mjs tests/test_recipe_math.mjs`. After deployment, check a task, reload the homepage, adjust a counter and verify Customize. The date rollover tests do not modify the server clock.

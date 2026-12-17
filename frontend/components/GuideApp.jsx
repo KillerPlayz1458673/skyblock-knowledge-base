@@ -4,6 +4,7 @@ import GameData from './GameData';
 import ItemReferences from './ItemReferences';
 import ItemInspector from './ItemInspector';
 import ItemArtwork from './ItemArtwork';
+import DailyTracker from './DailyTracker';
 import WorldData,{WorldInspector,WorldSearch} from './WorldData';
 import {ItemSearchResults} from './GameData';
 
@@ -59,6 +60,7 @@ function Home({catalog}){
  return <>
  <h1>Main page</h1>
  <div className="welcome"><h2>SkyBlock Atlas</h2><p>Hypixel SkyBlock guides for Standard and Ironman profiles.</p><p className="muted">{catalog.guide_count} articles · 8 skill categories</p></div>
+ <DailyTracker/>
  <div className="home-columns"><div>
  <Panel title="Progression guides"><ul><li><a href={guideLink(all,'progression/standard.md','/progression/standard/')}>Standard progression guide</a></li><li><a href={guideLink(all,'progression/ironman.md','/progression/ironman/')}>Ironman progression guide</a></li></ul></Panel>
  <Panel title="Skills"><table className="skill-index"><tbody>{skills.map(s=><tr key={s}><th><a href={'/skills/'+s.toLowerCase()+'/'}>{s}</a></th><td>{descriptions[s]}</td></tr>)}</tbody></table></Panel>
