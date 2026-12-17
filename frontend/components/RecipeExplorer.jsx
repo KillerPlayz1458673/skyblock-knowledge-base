@@ -1,5 +1,6 @@
 'use client';
 import {Fragment,useEffect,useRef,useState} from 'react';
+import MaterialCalculator from './MaterialCalculator.jsx';
 import {recipePlan,expansionReason,formatForgeDuration} from './recipeMath.mjs';
 
 const number=n=>typeof n==='number'?n.toLocaleString():'—';
@@ -70,7 +71,8 @@ export default function RecipeExplorer({data}){
  if(!recipes.length)return null;
  return <section className="recipe-explorer">
   <div className="recipe-controls"><label>Target quantity <input type="number" min="1" max="10000" step="1" value={quantity} onChange={e=>setQuantity(e.target.value)}/></label><span className="muted">Select + beside an ingredient to see its own recipe.</span></div>
+  <MaterialCalculator data={data} target={valid?n:null}/>
   {!valid?<p role="status">Enter a whole quantity from 1 to 10,000.</p>:<RecipeList recipes={recipes} required={n} ancestors={[data.item.id]} cache={cache} crafttext={data.supplement?.crafttext}/>}
-  <p className="muted">Community recipe snapshot; verify requirements, output and duration in game. Branch quantities are calculated independently; shared materials and excess outputs are not combined.</p>
+  <p className="muted">Community recipe snapshot; verify requirements, output and duration in game. Individual recipe branches are calculated independently; use the total materials calculator to consolidate shared inputs.</p>
  </section>;
 }
