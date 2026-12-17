@@ -21,7 +21,7 @@ function Inspector({data,id,error}){
  const lore=officialLore.length?officialLore:(data.supplement?.lore||[]);
  const stats=Object.entries(i.stats||{}).filter(([,v])=>typeof v==='number'||typeof v==='string');
  return <>
- <div className="inspect-name" style={{color:rarityColor[i.tier]||'#ffffff'}}>{String(i.name||id).replace(/§[0-9a-fk-or]/gi,'')}</div>
+ <div className="inspect-name artwork-tooltip" data-artwork-id={i.id||id} style={{color:rarityColor[i.tier]||'#ffffff'}}>{String(i.name||id).replace(/§[0-9a-fk-or]/gi,'')}</div>
  {lore.length?<div className="inspect-lore">{lore.map((line,j)=><LoreLine key={j} text={line}/>)}</div>:null}
  {(!officialLore.length)&&<>
  {stats.length>0&&<div className="inspect-block">{stats.map(([k,v])=><div key={k}>{label(k)}: <span className="inspect-stat">{typeof v==='number'&&v>0?'+':''}{number(v)}</span></div>)}</div>}
@@ -64,10 +64,15 @@ export default function ItemInspector(){
  },[]);
  useEffect(()=>{
   if(!active||!box.current)return;
-  const el=box.current;const rect=el.getBoundingClientRect();
+  const el=box.current;
+  function position(){const rect=el.getBoundingClientRect();
   const x=active.x+16+rect.width<=window.innerWidth-8?active.x+16:active.x-rect.width-12;
   const y=active.y+16+rect.height<=window.innerHeight-8?active.y+16:active.y-rect.height-12;
-  el.style.left=Math.max(8,Math.min(x,window.innerWidth-rect.width-8))+'px';el.style.top=Math.max(8,Math.min(y,window.innerHeight-rect.height-8))+'px';
+  el.style.left=Math.max(8,Math.min(x,window.innerWidth-rect.width-8))+'px';el.style.top=Math.max(8,Math.min(y,window.innerHeight-rect.height-8))+'px';}
+  position();
+  if(typeof ResizeObserver==='undefined')return;
+  const resize=new ResizeObserver(position);resize.observe(el);return()=>resize.disconnect();
  },[active,data,error]);
  return active?createPortal(<div ref={box} className="item-inspector" role="tooltip"><Inspector data={data} id={active.id} error={error}/></div>,document.body):null;
 }
+

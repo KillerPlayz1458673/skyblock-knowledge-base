@@ -3,6 +3,7 @@ import {useEffect,useState} from 'react';
 import GameData from './GameData';
 import ItemReferences from './ItemReferences';
 import ItemInspector from './ItemInspector';
+import ItemArtwork from './ItemArtwork';
 import WorldData,{WorldInspector,WorldSearch} from './WorldData';
 import {ItemSearchResults} from './GameData';
 
@@ -113,8 +114,9 @@ export default function GuideApp({path,initialQuery=''}){
  const all=catalog?.guides||[],parts=path.split('/').filter(Boolean);
  const grouped=all.filter(g=>g.path.startsWith(path)||('/'+g.source).startsWith(path));
  const title=path==='/systems/'?'Account progression':path==='/audits/'?'Project audit':path==='/progression/'?'Profile progression':nice(parts.at(-1)||'Articles');
- return <div className="shell"><ItemInspector/><WorldInspector/><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
+ return <div className="shell"><ItemArtwork/><ItemInspector/><WorldInspector/><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
  <main className="main"><div className="breadcrumbs"><a href="/">Main page</a>{parts.map((p,i)=><span key={i}> / <a href={'/'+parts.slice(0,i+1).join('/')+'/'}>{nice(p)}</a></span>)}</div>
  <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:path.startsWith('/world/')?<WorldData path={path}/>:path.startsWith('/items/')||path.startsWith('/game-data/')?<GameData path={path}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
- <footer><span>Unofficial Hypixel SkyBlock wiki.</span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
+ <footer><span>Unofficial Hypixel SkyBlock wiki. · Item images: <a href="https://hypixelskyblock.minecraft.wiki/">Hypixel SkyBlock Wiki</a></span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
 }
+

@@ -113,3 +113,17 @@ It includes current data coverage, unresolved internal links, reference review c
 ### Patch 0.28 reference continuation (v0.4.7)
 
 The world catalog now includes the Golemforge chapter NPCs, Fishing Outpost chapters and Hub Fishing Challenge, all six Hub sea creatures, and Packmaster Soul. Patch-confirmed bait ingredient rates are recorded separately from other drop data; direct item links are created only for IDs confirmed in the supplement repository. Normal and Ironman fishing guides include the same base drop rates.
+
+### Item artwork (v0.4.8)
+
+Visible item references in guides, item/search tables, acquisition and ingredient lists now display existing community-wiki images when available. Item detail headings and hover tooltips use larger icons. Repeated prose references stay compact; recognized armor-set names show a representative chestplate icon, not a fictional item record.
+
+The backend looks up exact PNG/GIF file titles using the community wiki MediaWiki imageinfo API on demand, in batches of up to 20 item IDs. It caches successful and missing metadata in memory, backs off after upstream failures, and does not download or redistribute the artwork. Five manually verified image URLs are included as a small fallback. Browsers load the returned images directly from the attributed Hypixel SkyBlock Wiki; the wiki may receive the client's IP address. Missing artwork is hidden without affecting text, tooltips or guide navigation. Coverage depends on matching filenames and external service availability; it is not guaranteed for every item or variant.
+
+After installation, verify the lookup (include an item outside the manually verified set):
+
+```sh
+curl -fsS 'http://192.168.50.16/api/item-artwork?ids=ASPECT_OF_THE_END&ids=LIVID_DAGGER&ids=GLACITE_CHESTPLATE' | python3 -m json.tool
+```
+
+Then open an item page and a mining/combat guide to check the icon, tooltip and equipment table. The first lookup for uncached artwork may take a few seconds. If a particular file is absent, its name remains visible; no substitute game asset is fabricated.

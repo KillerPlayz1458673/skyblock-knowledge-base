@@ -40,6 +40,37 @@ ALIASES = {
     "Livid Dagger": "LIVID_DAGGER",
     "SC3000": "SUPER_COMPACTOR_3000",
 }
+# Set names are not individual items. Show a clearly labelled representative
+# chestplate icon only when the real item ID exists in the official catalog.
+SET_ARTWORK = {
+    "Glacite Armor": "GLACITE_CHESTPLATE",
+    "Shadow Assassin Armor": "SHADOW_ASSASSIN_CHESTPLATE",
+    "Necron's Armor": "POWER_WITHER_CHESTPLATE",
+    "Storm's Armor": "WISE_WITHER_CHESTPLATE",
+    "Goldor's Armor": "TANK_WITHER_CHESTPLATE",
+    "Maxor's Armor": "SPEED_WITHER_CHESTPLATE",
+    "Mastiff Armor": "MASTIFF_CHESTPLATE",
+    "Sorrow Armor": "SORROW_CHESTPLATE",
+    "Mineral Armor": "MINERAL_CHESTPLATE",
+    "Fermento Armor": "FERMENTO_CHESTPLATE",
+    "Cropie Armor": "CROPIE_CHESTPLATE",
+    "Squash Armor": "SQUASH_CHESTPLATE",
+    "Armor of Divan": "DIVAN_CHESTPLATE",
+    "Divan's Armor": "DIVAN_CHESTPLATE",
+    "Divan Armor": "DIVAN_CHESTPLATE",
+    "Strong Dragon Armor": "STRONG_DRAGON_CHESTPLATE",
+    "Superior Dragon Armor": "SUPERIOR_DRAGON_CHESTPLATE",
+    "Young Dragon Armor": "YOUNG_DRAGON_CHESTPLATE",
+    "Wise Dragon Armor": "WISE_DRAGON_CHESTPLATE",
+    "Unstable Dragon Armor": "UNSTABLE_DRAGON_CHESTPLATE",
+    "Lapis Armor": "LAPIS_ARMOR_CHESTPLATE",
+    "Angler Armor": "ANGLER_CHESTPLATE",
+    "Backwater Armor": "BACKWATER_CHESTPLATE",
+    "Shark Scale Armor": "SHARK_SCALE_CHESTPLATE",
+    "Crimson Armor": "CRIMSON_CHESTPLATE",
+    "Aurora Armor": "AURORA_CHESTPLATE",
+    "Terror Armor": "TERROR_CHESTPLATE",
+}
 COLOR = re.compile(r"§[0-9a-fk-or]", re.I)
 WORDS = re.compile(r"[\w]+(?:['’][\w]+)*", re.UNICODE)
 VALID_ID = re.compile(r"^[A-Za-z0-9_:\-;.]+$")
@@ -71,6 +102,11 @@ class Matcher:
         for row in supplements:
             if VALID_ID.fullmatch(row["id"]) and clean(row["name"]):
                 self.by_id.setdefault(row["id"],row)
+        for name,item_id in SET_ARTWORK.items():
+            key=normalized(name)
+            if item_id in official_ids and key not in groups:
+                groups[key]=[{"id":"set:"+item_id,"name":name,"artwork_item":item_id,
+                              "artwork_name":self.by_id[item_id]["name"]}]
         # Keep ambiguous full names in the trie to suppress shorter false matches.
         self.trie = {}
         for name in groups:
@@ -187,6 +223,12 @@ class GuideParser(HTMLParser):
             value=escape(text[start:end],quote=False)
             if row:
                 item_id=row["id"]
+                if row.get("artwork_item"):
+                    self.out.append('<span data-artwork-id="'+escape(row["artwork_item"],quote=True)+
+                                    '" title="'+escape("Armor set preview: "+clean(row["artwork_name"]),quote=True)+
+                                    '">'+value+'</span>')
+                    cursor=end
+                    continue
                 if not row.get("world"):
                     self.counts[item_id]+=1
                 # Keep repeated mentions inspectable, but use unobtrusive styling

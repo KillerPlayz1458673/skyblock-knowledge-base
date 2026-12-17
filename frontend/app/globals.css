@@ -26,3 +26,11 @@ a.rarity-special,a.rarity-very_special{--item-color:#db6b6b;color:var(--item-col
 .world-reference{text-decoration:underline dotted;text-underline-offset:3px}.world-inspector{width:min(320px,calc(100vw - 16px));font-family:Arial,sans-serif}.world-inspector .inspect-name{color:#55ffff}
 
 .item-lore-panel{background:#100410;border:2px solid #35106b;padding:12px;max-width:550px;font:14px/1.4 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#aaa}.item-lore-panel div:empty{min-height:.8em}
+
+
+/* Only show artwork once its source image has actually loaded. The anchor text
+   and original rarity color remain unchanged, even when no image is available. */
+.has-item-artwork::before{content:"";display:inline-block;width:20px;height:20px;margin-right:4px;vertical-align:middle;background:var(--item-artwork) center/contain no-repeat;image-rendering:pixelated;pointer-events:none}
+td .has-item-artwork::before,th .has-item-artwork::before{width:26px;height:26px;margin-right:6px}
+.artwork-title.has-item-artwork::before{width:56px;height:56px;margin-right:10px;vertical-align:middle}
+.artwork-tooltip.has-item-artwork::before{width:30px;height:30px;margin-right:7px}

@@ -7,6 +7,7 @@ from catalog import Catalog
 import game_data
 import world_data
 import neu_data
+import item_artwork
 from threading import Thread
 from item_links import ReferenceIndex
 
@@ -47,7 +48,7 @@ async def lifespan(app: FastAPI):
             sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.4.7", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.4.8", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/api/health")
@@ -57,12 +58,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.4.7"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.4.8"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.4.7"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.4.8"}
 
 
 @app.get("/api/guide")
@@ -85,6 +86,7 @@ def link_audit(request: Request):
     return {"count": len(c.unresolved), "links": c.unresolved}
 
 app.include_router(game_data.router)
+app.include_router(item_artwork.router)
 
 
 @app.get("/api/item-reference-audit")
@@ -105,3 +107,4 @@ def related_guides(request: Request, kind: str=Query(...,pattern="^(item|world)$
         return {"status":"waiting","guides":[]}
     guides=index.related_guides(kind,entity_id)
     return {"status":"ready" if index.revision else "waiting","guides":guides}
+
