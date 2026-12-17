@@ -67,14 +67,16 @@ Required means an actual gate; recommended means an efficient default, not a har
 
 The Hub has a speed cap of 100. Do not buy extra speed solely for this location. Hub-specific creatures have reduced health; do not mistake these for the old global water pool. Each Fishing level now adds 4% sea creature damage. Angler and Backwater set abilities were removed. [1]
 
-| Hub creature | Key bait ingredient |
-|---|---|
-| Sea Walker | Walker Sinew |
-| Sea Archer | Soggy Skull |
-| Sea Leech | Leech Sucker |
-| Outpost Protector | Wilted Rose |
-| Hub Guardian | Glistening Scale |
-| Water Hydra | Hydra Heart |
+| Hub creature | Rarity | Key bait ingredient | Base drop chance |
+|---|---|---|---:|
+| Sea Walker | Common | Walker Sinew | 5% |
+| Sea Archer | Uncommon | Soggy Skull | 10% |
+| Sea Leech | Rare | Leech Sucker | 25% |
+| Outpost Protector | Epic | Wilted Rose | 50% |
+| Hub Guardian | Legendary | Glistening Scale | 100% |
+| Water Hydra | Mythic | Hydra Heart | 100% |
+
+Rates are from the December 8 release notes [1], before modifiers. The listed ingredient is not the complete drop table.
 
 The Hydra also unlocks the Massive Dolphin Charm through Marvin's challenge, for Mythic Dolphin. Do not buy a high-rarity pet before inspecting the challenge rewards and upgrade cost.
 

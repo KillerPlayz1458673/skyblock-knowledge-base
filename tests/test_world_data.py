@@ -19,6 +19,11 @@ class WorldTests(unittest.TestCase):
         self.assertEqual(search_records(self.records,"Ice Walker")[0]["id"],"glacite-walker")
         self.assertIn("farm-merchant",[r["id"] for r in search_records(self.records,"rookie hoe","npcs")])
         self.assertEqual(search_records(self.records,"glacite walker","bosses"),[])
+    def test_patch_028_records_and_routes(self):
+        self.assertEqual(search_records(self.records,"Golemsmith Gabriel")[0]["id"],"golemsmith-gabriel")
+        self.assertEqual(acquisition_for(self.records,"PLASMA_NUCLEUS")[0]["world_id"],"bosses/packmaster-soul")
+        self.assertEqual(acquisition_for(self.records,"HYDRA_HEART")[0]["world_id"],"mobs/water-hydra")
+        self.assertEqual(acquisition_for(self.records,"MASSIVE_DOLPHIN_CHARM")[0]["world_id"],"activities/hub-fishing-challenge")
     def test_existing_recipe_calculation(self):
         result=expand_recipe(self.records,"super-compactor-3000",1)
         self.assertEqual({r["name"]:r["quantity"] for r in result["materials"]},{"Cobblestone":36960,"Redstone Dust":5280})

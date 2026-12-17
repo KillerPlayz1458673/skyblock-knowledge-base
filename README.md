@@ -109,3 +109,7 @@ python3 /opt/skyblock/scripts/audit-wiki.py --base http://192.168.50.16
 ```
 
 It includes current data coverage, unresolved internal links, reference review counts and the most frequent candidates. These are editorial review priorities, not proof of inaccurate content. No database or guide data is modified.
+
+### Patch 0.28 reference continuation (v0.4.7)
+
+The world catalog now includes the Golemforge chapter NPCs, Fishing Outpost chapters and Hub Fishing Challenge, all six Hub sea creatures, and Packmaster Soul. Patch-confirmed bait ingredient rates are recorded separately from other drop data; direct item links are created only for IDs confirmed in the supplement repository. Normal and Ironman fishing guides include the same base drop rates.

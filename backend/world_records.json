@@ -774,17 +774,19 @@
   {
     "kind": "npcs",
     "id": "librarian",
-    "name": "Librarian",
+    "name": "Master Librarian",
     "description": "Enchanting supplies.",
     "fields": {
       "Location": "Library"
     },
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
     "related": [
       "locations/library"
     ],
-    "aliases": [],
-    "reviewed": "2026-12-15"
+    "aliases": [
+      "Librarian"
+    ],
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "npcs",
@@ -1804,5 +1806,350 @@
     ],
     "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
     "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "golemsmith-gabriel",
+    "name": "Golemsmith Gabriel",
+    "description": "Manages the three Golemforge chapters.",
+    "fields": {},
+    "related": [
+      "locations/golemforge",
+      "locations/deep-caverns"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "smelter-sienna",
+    "name": "Smelter Sienna",
+    "description": "Introduces the Smelting Talisman before access to Golemforge.",
+    "fields": {
+      "Location": "Coal Mine"
+    },
+    "related": [
+      "locations/coal-mine",
+      "locations/golemforge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "lift-operator",
+    "name": "Lift Operator",
+    "description": "Provides Deep Caverns chapter access and travel.",
+    "fields": {},
+    "related": [
+      "locations/deep-caverns",
+      "locations/dwarven-mines"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "locations",
+    "id": "golemheart-mine",
+    "name": "Golemheart Mine",
+    "description": "Collect Golemheart Chambers using a Ripper or Extractor.",
+    "fields": {
+      "Region": "Golemforge"
+    },
+    "related": [
+      "locations/golemforge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "GOLEMHEART_CHAMBER",
+        "item_name": "Golemheart Chamber",
+        "method": "Mining",
+        "detail": "Extract chambers with a Golemheart Ripper or Extractor.",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "fishing-outpost",
+    "name": "Fishing Outpost",
+    "description": "Hub fishing tutorial and challenge area.",
+    "fields": {
+      "Fishing Speed cap": "100 in the Hub"
+    },
+    "related": [
+      "locations/hub-island"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "fisherman-gerald",
+    "name": "Fisherman Gerald",
+    "description": "Runs the introductory fishing chapters.",
+    "fields": {
+      "Location": "Fishing Outpost"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "npcs/captain-baha"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "RUSTY_SHIP_ENGINE",
+        "item_name": "Rusty Ship Engine",
+        "method": "Chapter reward",
+        "detail": "Finish all three Fishing Outpost chapters.",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "captain-baha",
+    "name": "Captain Baha",
+    "description": "Allows ship travel after the player completes the outpost chapters and presents the engine.",
+    "fields": {
+      "Location": "Fishing Outpost"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "npcs/fisherman-gerald"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "angler-marvin",
+    "name": "Angler Marvin",
+    "description": "Runs the Hub Fishing Challenge.",
+    "fields": {
+      "Location": "Fishing Outpost"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "activities",
+    "id": "hub-fishing-challenge",
+    "name": "Hub Fishing Challenge",
+    "description": "Catch Hub-specific sea creatures to claim progression rewards.",
+    "fields": {
+      "Starter reward": "Common Dolphin for catching Sea Walker",
+      "Final challenge reward": "Massive Dolphin Charm for catching Water Hydra"
+    },
+    "related": [
+      "npcs/angler-marvin",
+      "locations/fishing-outpost"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "MASSIVE_DOLPHIN_CHARM",
+        "item_name": "Massive Dolphin Charm",
+        "method": "Challenge reward",
+        "detail": "Catch the Mythic Water Hydra.",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "sea-walker",
+    "name": "Sea Walker",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Common",
+      "Bait ingredient": "Walker Sinew",
+      "Base ingredient drop chance": "5%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "mobs",
+    "id": "sea-archer",
+    "name": "Sea Archer",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Uncommon",
+      "Bait ingredient": "Soggy Skull",
+      "Base ingredient drop chance": "10%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "SOGGY_SKULL",
+        "item_name": "Soggy Skull",
+        "method": "Mob drop",
+        "detail": "Base drop chance: 10%",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "sea-leech",
+    "name": "Sea Leech",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Rare",
+      "Bait ingredient": "Leech Sucker",
+      "Base ingredient drop chance": "25%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "LEECH_SUCKER",
+        "item_name": "Leech Sucker",
+        "method": "Mob drop",
+        "detail": "Base drop chance: 25%",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "outpost-protector",
+    "name": "Outpost Protector",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Epic",
+      "Bait ingredient": "Wilted Rose",
+      "Base ingredient drop chance": "50%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "mobs",
+    "id": "hub-guardian",
+    "name": "Hub Guardian",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Legendary",
+      "Bait ingredient": "Glistening Scale",
+      "Base ingredient drop chance": "100%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "GLISTENING_SCALE",
+        "item_name": "Glistening Scale",
+        "method": "Mob drop",
+        "detail": "Base drop chance: 100%",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "water-hydra",
+    "name": "Water Hydra",
+    "description": "Hub sea creature in the Fishing Outpost challenge.",
+    "fields": {
+      "Rarity": "Mythic",
+      "Bait ingredient": "Hydra Heart",
+      "Base ingredient drop chance": "100%"
+    },
+    "related": [
+      "locations/fishing-outpost",
+      "activities/hub-fishing-challenge"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "HYDRA_HEART",
+        "item_name": "Hydra Heart",
+        "method": "Mob drop",
+        "detail": "Base drop chance: 100%",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "bosses",
+    "id": "packmaster-soul",
+    "name": "Packmaster Soul",
+    "description": "Tier V Wolf Slayer boss. Target the possessed Alpha Chief during the possession phases.",
+    "fields": {
+      "Tier": "V",
+      "Plasma Nucleus gate": "Wolf Slayer VIII"
+    },
+    "related": [
+      "bosses/sven-packmaster",
+      "locations/moonglade-marsh"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "PLASMA_NUCLEUS",
+        "item_name": "Plasma Nucleus",
+        "method": "Boss drop",
+        "detail": "Tier V Wolf Slayer reward; removed from Darker Auction.",
+        "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+        "reviewed": "2026-12-16",
+        "requirement": "Wolf Slayer VIII"
+      }
+    ]
   }
 ]
