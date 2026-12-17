@@ -154,29 +154,51 @@ def status():
             "refresh_seconds":ttl,"stale":not fetched or (datetime.now(timezone.utc)-fetched).total_seconds()>ttl*2})
     return {"resources":out}
 
+# Community-only records may be variants, templates or historical entries. They
+# are searchable as a separate source, but not treated as official item records.
+COMMUNITY_NAME = "btrim(regexp_replace(data->>'displayname', '§[0-9a-fk-or]', '', 'gi'))"
+ITEM_CATALOG = """(
+    SELECT id,name,rarity,category,material,'hypixel' AS source FROM game_items
+    UNION ALL
+    SELECT id, """+COMMUNITY_NAME+""", data->>'rarity', NULL::text,
+           data->>'material','neu' AS source FROM neu_items n
+    WHERE NOT EXISTS (SELECT 1 FROM game_items g WHERE g.id=n.id)
+      AND """+COMMUNITY_NAME+""" <> ''
+) AS catalog"""
+
 @router.get("/items")
 def items(q: str=Query("",max_length=100), rarity: str=Query("",max_length=40),
-          limit: int=Query(50,ge=1,le=100), offset: int=Query(0,ge=0,le=100000)):
+          limit: int=Query(50,ge=1,le=100), offset: int=Query(0,ge=0,le=100000),
+          source: str=Query("all",pattern="^(all|hypixel|neu)$")):
     pattern = "%" + q.replace("!", "!!").replace("%","!%").replace("_","!_") + "%"
-    args = (pattern,pattern,rarity.upper(),rarity.upper())
-    where = "WHERE (name ILIKE %s ESCAPE '!' OR id ILIKE %s ESCAPE '!') AND (%s='' OR rarity=%s)"
+    args = (pattern,pattern,rarity.upper(),rarity.upper(),source,source)
+    where = " WHERE (name ILIKE %s ESCAPE '!' OR id ILIKE %s ESCAPE '!') AND (%s='' OR rarity=%s) AND (%s='all' OR source=%s)"
     with connect() as conn:
-        total = conn.execute("SELECT count(*) AS n FROM game_items "+where,args).fetchone()["n"]
-        rows = conn.execute("SELECT id,name,rarity,category,material FROM game_items "+where+
+        total = conn.execute("SELECT count(*) AS n FROM "+ITEM_CATALOG+where,args).fetchone()["n"]
+        rows = conn.execute("SELECT id,name,rarity,category,material,source FROM "+ITEM_CATALOG+where+
             " ORDER BY name,id LIMIT %s OFFSET %s",args+(limit,offset)).fetchall()
     return {"items":rows,"total":total,"limit":limit,"offset":offset}
 
 @router.get("/items/{item_id}")
 def item(item_id: str):
+    from neu_data import lookup,clean_name,rarity_from_lore
     with connect() as conn:
         row = conn.execute("SELECT data FROM game_items WHERE id=%s",(item_id,)).fetchone()
-        if not row:
+        supplement = lookup(conn,item_id)
+        if row:
+            data=row["data"]
+            source="hypixel"
+        elif supplement and clean_name(supplement.get("displayname")):
+            data={"id":item_id,"name":clean_name(supplement["displayname"]),
+                  "tier":supplement.get("rarity") or rarity_from_lore(supplement.get("lore",[])),
+                  "material":supplement.get("material")}
+            source="neu"
+        else:
             raise HTTPException(404,"Item not found")
         market = conn.execute("SELECT fetched_at,payload->'products'->%s->'quick_status' AS quote FROM game_snapshots WHERE resource='bazaar'",(item_id,)).fetchone()
-        from neu_data import lookup
-        supplement = lookup(conn,item_id)
-        candidates = conn.execute("SELECT data FROM world_records WHERE kind='recipes' AND (data->'fields'->>'Output item ID'=%s OR lower(name)=lower(%s))",(item_id,row["data"]["name"]+" recipe")).fetchall()
-    return {"item":row["data"],"bazaar":market if market and market["quote"] else None,
+        # Do not infer a curated recipe for a community variant by name alone.
+        candidates = conn.execute("SELECT data FROM world_records WHERE kind='recipes' AND (data->'fields'->>'Output item ID'=%s OR (%s='hypixel' AND lower(name)=lower(%s)))",(item_id,source,data["name"]+" recipe")).fetchall()
+    return {"item":data,"source":source,"bazaar":market if market and market["quote"] else None,
             "supplement":supplement,"recipes":[r["data"] for r in candidates]}
 
 @router.get("/skills")
@@ -229,6 +251,9 @@ def supplement_status():
             count(g.id) AS matched_hypixel_items,
             count(*) FILTER (WHERE g.id IS NULL) AS supplement_only_records,
             count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'lore')>0) AS matched_with_lore,
-            count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'ingredients')>0) AS matched_with_ingredients
+            count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'ingredients')>0) AS matched_with_ingredients,
+            count(*) FILTER (WHERE g.id IS NULL AND btrim(regexp_replace(n.data->>'displayname', '§[0-9a-fk-or]', '', 'gi')) <> '') AS searchable_community_records,
+            count(*) FILTER (WHERE g.id IS NOT NULL AND jsonb_array_length(n.data->'recipes')>0) AS matched_with_typed_recipes,
+            count(*) FILTER (WHERE EXISTS (SELECT 1 FROM jsonb_array_elements(coalesce(n.data->'recipes','[]'::jsonb)) r WHERE r->>'type'='forge')) AS records_with_forge_recipes
             FROM neu_items n LEFT JOIN game_items g ON g.id=n.id""").fetchone()
     return {"source":"https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",**(row or {}),"coverage":coverage}

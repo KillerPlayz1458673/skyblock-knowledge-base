@@ -22,14 +22,15 @@ function Inspector({data,id,error}){
  const stats=Object.entries(i.stats||{}).filter(([,v])=>typeof v==='number'||typeof v==='string');
  return <>
  <div className="inspect-name" style={{color:rarityColor[i.tier]||'#ffffff'}}>{String(i.name||id).replace(/§[0-9a-fk-or]/gi,'')}</div>
- {lore.length?<div className="inspect-lore">{lore.map((line,j)=><LoreLine key={j} text={line}/>)}</div>:<>
+ {lore.length?<div className="inspect-lore">{lore.map((line,j)=><LoreLine key={j} text={line}/>)}</div>:null}
+ {(!officialLore.length)&&<>
  {stats.length>0&&<div className="inspect-block">{stats.map(([k,v])=><div key={k}>{label(k)}: <span className="inspect-stat">{typeof v==='number'&&v>0?'+':''}{number(v)}</span></div>)}</div>}
  {typeof i.description==='string'&&<div className="inspect-block">{i.description.split('\n').map((line,j)=><LoreLine key={j} text={line}/>)}</div>}
+ </>}
  {Array.isArray(i.requirements)&&i.requirements.length>0&&<div className="inspect-requirements">{i.requirements.map((r,j)=><div key={j}>{typeof r==='object'&&r!==null?Object.entries(r).map(([k,v])=>label(k)+': '+(typeof v==='object'?JSON.stringify(v):String(v))).join(' · '):String(r)}</div>)}</div>}
  <div className="inspect-rarity" style={{color:rarityColor[i.tier]||'#aaaaaa'}}>{[i.tier,i.category].filter(Boolean).map(s=>s.replaceAll('_',' ')).join(' ')}</div>
- </>}
  {b?.quote&&<div className="inspect-market"><div>Bazaar buyPrice: <span>{number(b.quote.buyPrice)}</span></div><div>Bazaar sellPrice: <span>{number(b.quote.sellPrice)}</span></div><small>{b.fetched_at?new Date(b.fetched_at).toLocaleString():''}</small></div>}
- <div className="inspect-note">{officialLore.length?'Hypixel API':lore.length?'Community lore · NEU snapshot':'Base item · Hypixel API'}</div>
+ <div className="inspect-note">{data.source==='neu'?'Community-only NEU record':officialLore.length?'Hypixel API':lore.length?'Official item · NEU lore snapshot':'Base item · Hypixel API'}</div>
  </>;
 }
 export default function ItemInspector(){

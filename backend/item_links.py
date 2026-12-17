@@ -51,7 +51,7 @@ def normalized(value):
     return clean(value).replace("’", "'").casefold()
 
 class Matcher:
-    def __init__(self, rows, world=()):
+    def __init__(self, rows, world=(), supplements=()):
         self.by_id = {r["id"]: r for r in rows if VALID_ID.fullmatch(r["id"])}
         groups = defaultdict(list)
         for row in self.by_id.values():
@@ -62,16 +62,22 @@ class Matcher:
         for r in world:
             # Entity names are distinct from item IDs. Conflicts remain ambiguous.
             row={"id":"world:"+r["kind"]+"/"+r["id"],"name":r["name"],"rarity":None,"world":r["kind"]+"/"+r["id"]}
-            for name in [r["name"], *r.get("aliases",[])]:
+            for name in dict.fromkeys(normalized(n) for n in [r["name"], *r.get("aliases",[])]):
                 if name.casefold() not in GENERIC and len(name)>=4:
                     groups[normalized(name)].append(row)
+        official_ids=set(self.by_id)
+        # Supplement-only IDs can be linked explicitly without creating ambiguous
+        # automatic matches from historical items or pet templates.
+        for row in supplements:
+            if VALID_ID.fullmatch(row["id"]) and clean(row["name"]):
+                self.by_id.setdefault(row["id"],row)
         # Keep ambiguous full names in the trie to suppress shorter false matches.
         self.trie = {}
         for name in groups:
             self.add(name, name)
         for alias, item_id in ALIASES.items():
             key = normalized(alias)
-            if item_id in self.by_id and key not in groups:
+            if item_id in official_ids and key not in groups:
                 self.add(key, key)
                 groups[key] = [self.by_id[item_id]]
 
@@ -113,7 +119,7 @@ class Matcher:
             # Single-word items require canonical capitalization unless explicitly
             # presented as a label. Common words are never auto-linked in prose.
             single = len(WORDS.findall(original)) <= 1
-            blocked = key in GENERIC or (single and len(original)<4)
+            blocked = key in GENERIC or (single and len(original)<4 and original not in ALIASES)
             canonical = any(clean(r["name"]) == original for r in rows)
             alias = any(normalized(a)==key and a==original for a in ALIASES)
             permitted = (not blocked or exact) and (not single or exact or canonical or alias)
@@ -222,30 +228,38 @@ class ReferenceIndex:
         self.lock=threading.Lock()
         self.last_check=0
         self.revision=None
+        self.neu_revision=None
         self.pages={}
         self.error=None
 
     def refresh(self):
         with self.lock:
-            if time.monotonic()-self.last_check<60:
+            if self.last_check and time.monotonic()-self.last_check<60:
                 return
             self.last_check=time.monotonic()
             try:
                 with self.connect() as conn:
                     snapshot=conn.execute("SELECT fetched_at FROM game_snapshots WHERE resource='items'").fetchone()
-                    if not snapshot or snapshot["fetched_at"]==self.revision:
+                    neu=conn.execute("SELECT fetched_at FROM neu_sync").fetchone()
+                    neu_revision=neu["fetched_at"] if neu else None
+                    if not snapshot or (snapshot["fetched_at"]==self.revision and neu_revision==self.neu_revision):
+                        self.error=None
                         return
                     rows=conn.execute("SELECT id,name,rarity FROM game_items").fetchall()
+                    supplements=conn.execute("""SELECT n.id,n.data->>'displayname' AS name,n.data->>'rarity' AS rarity FROM neu_items n
+                        WHERE NOT EXISTS (SELECT 1 FROM game_items g WHERE g.id=n.id)
+                        AND coalesce(n.data->>'displayname','')<>''""").fetchall()
                 if not rows:
                     return
                 from world_data import load_records
-                matcher=Matcher(rows, load_records())
+                matcher=Matcher(rows, load_records(), supplements)
                 pages={}
                 for g in self.catalog.ordered:
                     html,counts,issues=annotate(g.html,matcher)
                     pages[g.path]={"html":html,"counts":counts,"issues":issues,"source":g.source,"path":g.path}
                 self.pages=pages
                 self.revision=snapshot["fetched_at"]
+                self.neu_revision=neu_revision
                 self.error=None
             except Exception as exc:
                 self.error=type(exc).__name__
@@ -257,6 +271,11 @@ class ReferenceIndex:
     def report(self):
         self.refresh()
         pages=[{"source":p["source"],"path":p["path"],"mentions":sum(p["counts"].values()),"unique_items":len(p["counts"]),"items":p["counts"],"unresolved":p["issues"]} for p in self.pages.values()]
-        return {"status":"ready" if self.revision else "waiting","snapshot":self.revision,"error":self.error,
+        issue_totals=Counter()
+        for p in pages:
+            for issue in p["unresolved"]:
+                issue_totals[issue["reason"]]+=issue["occurrences"]
+        return {"status":"ready" if self.revision else "waiting","snapshot":self.revision,"supplement_snapshot":self.neu_revision,"error":self.error,
+                "unresolved_occurrences":sum(issue_totals.values()),"unresolved_by_reason":dict(issue_totals),
                 "pages_expected":len(self.catalog.ordered),"pages_scanned":len(pages),
                 "mentions":sum(p["mentions"] for p in pages),"unique_items":len({i for p in pages for i in p["items"]}),"pages":pages}

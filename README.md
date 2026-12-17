@@ -78,6 +78,22 @@ Curated world records live in backend/world_records.json, with source and review
 
 79 curated records. The recipe calculator expands known recipes recursively, aggregates materials, accounts for output batch sizes and rejects cycles. Missing recipe branches remain terminal materials, not verified raw resources. The Super Compactor unlock has conflicting wiki entries (IX vs X); confirm in game. No custom textures or external lore bundle included. Build checks validate record links and a known recipe expansion.
 
-## Supplementary item data (v0.4.3)
+## Supplementary item data (v0.4.4)
 
-The backend downloads a bounded NEU repository archive once per 24 hours, imports exact internal IDs into a separate PostgreSQL table, and retains the last successful import on failure. Source: https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO (MIT; full notice in backend/NEU-LICENSE.txt). No raw NBT is executed or exposed. Official item stats remain separate; community lore and grid ingredients are labeled as such. The item detail endpoint includes curated recipe links and supplementary ingredients. Check /api/game/supplement-status. Outbound HTTPS to GitHub and its archive host is required. Custom textures, full acquisition methods and non-grid recipes are not implemented.
+The backend downloads a bounded NEU repository archive once per 24 hours, imports exact internal IDs into a separate PostgreSQL table, and retains the last successful import on failure. Source: https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO (MIT; full notice in backend/NEU-LICENSE.txt). No raw NBT is executed or exposed. Official item stats remain separate; community lore, crafting and Forge ingredients are labeled as such. The item detail endpoint includes curated recipe links and supplementary ingredients. Check /api/game/supplement-status. Outbound HTTPS to GitHub and its archive host is required. Custom textures, full acquisition methods, NPC shops, mob drops and other unsupported recipe types are not inferred.
+
+
+### Data coverage and reference accuracy (v0.4.4)
+
+- The Items catalog has an All / Hypixel / NEU-only source filter. Community-only records are discoverable by exact internal ID or display name, but may include historical items, templates or variants. Their details are explicitly marked community-only; unavailable official fields remain unset.
+- The parser handles legacy crafting grids plus typed crafting and Forge recipes, preserving alternatives, recorded output counts and Forge durations. Malformed or unsupported recipes are ignored, not partially interpreted. A parser-version change triggers one fresh import; previous data stays available if it fails.
+- The guide reference index refreshes on either snapshot and accepts explicit links to community-only IDs. Automatic prose matching remains restricted to official IDs and curated world entities; variants are not guessed. Unresolved counts are grouped by reason and may include non-item labels.
+- Official requirements remain visible alongside community tooltip lore. Source and snapshot labels distinguish official and community data.
+
+Deploy using the existing source checkout:
+
+```sh
+cd ~/skyblock-source && git pull --ff-only && bash install.sh
+```
+
+After the new supplement import finishes, verify `/api/health` (version 0.4.4), `/api/game/supplement-status` (new recipe and searchable-record counts), and `/api/item-reference-audit` (both snapshot timestamps and unresolved totals). Browse `/items/` and select NEU only; inspect Super Compactor 3000 and Refined Mithril to check the new crafting and Forge layouts. If the import failed, the previous snapshot remains available; do not delete database volumes.

@@ -36,3 +36,19 @@ class ReferenceTests(unittest.TestCase):
     def test_boundaries(self):
         _,counts,_=annotate("<p>Ender Pearls and SuperAOTE and AOTE.</p>",self.matcher)
         self.assertEqual(counts,{"ASPECT_OF_THE_END":1})
+    def test_short_alias(self):
+        m=Matcher([{"id":"FLOWER_OF_TRUTH","name":"Flower of Truth","rarity":"LEGENDARY"}])
+        _,counts,_=annotate("<p>FoT and fot.</p>",m)
+        self.assertEqual(counts,{"FLOWER_OF_TRUTH":1})
+
+    def test_world_alias_deduplicated(self):
+        m=Matcher([], [{"kind":"locations","id":"test","name":"Test Island","aliases":["TEST ISLAND"]}])
+        html,counts,issues=annotate("<p>Test Island</p>",m)
+        self.assertIn('href="/world/locations/test/"',html)
+        self.assertEqual(issues,[])
+
+    def test_supplement_is_explicit_only(self):
+        m=Matcher([], supplements=[{"id":"PET;4","name":"Example Pet","rarity":"LEGENDARY"}])
+        html,counts,_=annotate('<p>Example Pet <a href="/items/PET%3B4/">Legendary pet</a></p>',m)
+        self.assertEqual(counts,{"PET;4":1})
+        self.assertEqual(html.count("data-item-id"),1)

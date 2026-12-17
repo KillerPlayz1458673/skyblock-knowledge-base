@@ -10,28 +10,83 @@ ID=re.compile(r"^[A-Za-z0-9_:\-;.]{1,150}$")
 CELL=re.compile(r"^[ABC][123]$")
 MAX_ARCHIVE=80*1024*1024
 
+COLOR=re.compile(r"§[0-9a-fk-or]",re.I)
+RARITY=re.compile(r"^(VERY SPECIAL|COMMON|UNCOMMON|RARE|EPIC|LEGENDARY|MYTHIC|DIVINE|SPECIAL|SUPREME)(?: |$)")
+PARSER_VERSION=2
+
+def clean_name(value):
+    return COLOR.sub("",value).strip() if isinstance(value,str) else ""
+
+def rarity_from_lore(lore):
+    for line in reversed(lore):
+        m=RARITY.match(clean_name(line))
+        if m:
+            return m.group(1).replace(" ","_")
+    return None
+
+def parse_ingredients(values):
+    ingredients=Counter()
+    if not isinstance(values,list) or len(values)>100:
+        return None
+    for v in values:
+        if v=="":
+            continue
+        if not isinstance(v,str) or ":" not in v:
+            return None
+        item,count=v.rsplit(":",1)
+        if not ID.fullmatch(item) or not re.fullmatch(r"[0-9]{1,6}",count) or not 1<=int(count)<=100000:
+            return None
+        ingredients[item]+=int(count)
+    return [{"id":k,"quantity":v} for k,v in sorted(ingredients.items())] or None
+
+def parse_recipes(raw,item_id):
+    candidates=[]
+    legacy=raw.get("recipe")
+    if isinstance(legacy,dict) and legacy and all(CELL.fullmatch(k) for k in legacy):
+        candidates.append({**legacy,"type":"crafting"})
+    modern=raw.get("recipes")
+    if isinstance(modern,list):
+        candidates=modern[:100]+candidates
+    result=[]
+    for recipe in candidates:
+        if not isinstance(recipe,dict) or recipe.get("overrideOutputId",item_id)!=item_id:
+            continue
+        kind=recipe.get("type")
+        output=recipe.get("count")
+        if output is not None and (type(output) is not int or not 1<=output<=100000):
+            continue
+        if kind=="crafting":
+            values=[v for k,v in recipe.items() if CELL.fullmatch(k)]
+        elif kind=="forge":
+            values=recipe.get("inputs")
+        else:
+            continue
+        ingredients=parse_ingredients(values)
+        if not ingredients:
+            continue
+        duration=recipe.get("duration")
+        entry={"type":kind,"ingredients":ingredients,"output_quantity":output}
+        if kind=="forge" and type(duration) is int and duration>=0:
+            entry["duration_seconds"]=duration
+        if output is None and any(r["type"]==kind and r["ingredients"]==ingredients for r in result):
+            continue
+        if entry not in result:
+            result.append(entry)
+    return result
+
 def normalize(raw):
     if not isinstance(raw,dict) or not isinstance(raw.get("internalname"),str) or not ID.fullmatch(raw["internalname"]):
         return None
     lore=raw.get("lore",[])
     lore=[s[:2000] for s in lore[:150] if isinstance(s,str)] if isinstance(lore,list) else []
-    ingredients=Counter()
-    recipe=raw.get("recipe")
-    if isinstance(recipe,dict) and recipe and all(CELL.fullmatch(k) for k in recipe):
-        for v in recipe.values():
-            if v=="":
-                continue
-            if not isinstance(v,str) or ":" not in v:
-                ingredients.clear()
-                break
-            item,count=v.rsplit(":",1)
-            if not ID.fullmatch(item) or not count.isdigit() or not 1<=int(count)<=100000:
-                ingredients.clear()
-                break
-            ingredients[item]+=int(count)
-    return {"id":raw["internalname"],"lore":lore,"displayname":str(raw.get("displayname",""))[:300],
+    display=raw.get("displayname","")
+    display=display[:300] if isinstance(display,str) else ""
+    recipes=parse_recipes(raw,raw["internalname"])
+    first=next((r["ingredients"] for r in recipes if r["type"]=="crafting"),[])
+    return {"id":raw["internalname"],"lore":lore,"displayname":display,
+        "name":clean_name(display),"rarity":rarity_from_lore(lore),
         "material":str(raw.get("itemid",""))[:150],"crafttext":str(raw.get("crafttext",""))[:1000],
-        "ingredients":[{"id":k,"quantity":v} for k,v in sorted(ingredients.items())],"source":SOURCE}
+        "ingredients":first,"recipes":recipes,"source":SOURCE}
 
 def initialize():
     with connect() as c:
@@ -40,19 +95,20 @@ def initialize():
             singleton boolean PRIMARY KEY DEFAULT true CHECK(singleton),
             attempted_at timestamptz,fetched_at timestamptz,error text,
             count integer NOT NULL DEFAULT 0)""")
+        c.execute("ALTER TABLE neu_sync ADD COLUMN IF NOT EXISTS parser_version integer NOT NULL DEFAULT 1")
         c.execute("INSERT INTO neu_sync(singleton) VALUES(true) ON CONFLICT DO NOTHING")
 
 def sync():
     with connect() as lock:
         if not lock.execute("SELECT pg_try_advisory_lock(821990) AS ok").fetchone()["ok"]:
             return
-        state=lock.execute("SELECT attempted_at > now()-interval '24 hours' AS recent FROM neu_sync").fetchone()
+        state=lock.execute("SELECT attempted_at > now()-interval '24 hours' AND parser_version=%s AS recent FROM neu_sync",(PARSER_VERSION,)).fetchone()
         if state["recent"]:
             return
-        lock.execute("UPDATE neu_sync SET attempted_at=now(),error=NULL")
+        lock.execute("UPDATE neu_sync SET attempted_at=now(),error=NULL,parser_version=%s",(PARSER_VERSION,))
         lock.commit()
         try:
-            with urlopen(Request(SOURCE+"/archive/refs/heads/master.zip",headers={"User-Agent":"SkyBlock-Atlas/0.4.3"}),timeout=60) as response:
+            with urlopen(Request(SOURCE+"/archive/refs/heads/master.zip",headers={"User-Agent":"SkyBlock-Atlas/0.4.4"}),timeout=60) as response:
                 data=response.read(MAX_ARCHIVE+1)
             if len(data)>MAX_ARCHIVE:
                 raise ValueError("Archive too large")
@@ -100,10 +156,22 @@ def lookup(conn,item_id):
     if not row:
         return None
     data=row["data"]
-    ids=[i["id"] for i in data["ingredients"]]
+    recipes=data.get("recipes")
+    if recipes is None:
+        recipes=[{"type":"crafting","ingredients":data["ingredients"],"output_quantity":None}] if data.get("ingredients") else []
+    ids=list({i["id"] for r in recipes for i in r["ingredients"]})
     names=conn.execute("SELECT id,name FROM game_items WHERE id=ANY(%s)",(ids,)).fetchall() if ids else []
     known={r["id"]:r["name"] for r in names}
-    data["ingredients"]=[{**i,"name":known.get(i["id"],i["id"]),"known":i["id"] in known} for i in data["ingredients"]]
+    missing=[i for i in ids if i not in known]
+    if missing:
+        for r in conn.execute("SELECT id,data->>'displayname' AS name FROM neu_items WHERE id=ANY(%s)",(missing,)).fetchall():
+            name=clean_name(r["name"])
+            if name:
+                known[r["id"]]=name
+    for recipe in recipes:
+        recipe["ingredients"]=[{**i,"name":known.get(i["id"],i["id"]),"known":i["id"] in known} for i in recipe["ingredients"]]
+    data["recipes"]=recipes
+    data["ingredients"]=next((r["ingredients"] for r in recipes if r["type"]=="crafting"),[])
     state=conn.execute("SELECT fetched_at FROM neu_sync").fetchone()
     data["fetched_at"]=state["fetched_at"] if state else None
     return data
