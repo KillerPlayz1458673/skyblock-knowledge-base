@@ -127,3 +127,9 @@ curl -fsS 'http://192.168.50.16/api/item-artwork?ids=ASPECT_OF_THE_END&ids=LIVID
 ```
 
 Then open an item page and a mining/combat guide to check the icon, tooltip and equipment table. The first lookup for uncached artwork may take a few seconds. If a particular file is absent, its name remains visible; no substitute game asset is fabricated.
+
+### Expandable ingredient recipes (v0.4.9)
+
+On item acquisition pages, select the plus button beside a known ingredient to load its own crafting or Forge recipe, acquisition sources and material calculator links without navigating away. Expand further ingredients as needed; item icons and hover tooltips remain active. The target quantity is adjustable (1–10,000); nested requirements scale by the parent's displayed quantity, with batch rounding for multi-output recipes. Unknown output counts remain explicitly unscaled. Alternative recipes are independent, and repeated materials and surplus are not consolidated into a single shopping list. Cycles and deep nesting are bounded. Forge durations are shown per batch in readable units.
+
+Run the recipe calculation regression tests from the repository root with `node --test tests/test_recipe_math.mjs`. After deployment, open a drill's item page and expand Golden Plate or Drill Motor.

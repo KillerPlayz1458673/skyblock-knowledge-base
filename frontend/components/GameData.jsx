@@ -2,6 +2,7 @@
 import {useEffect,useState} from 'react';
 import {LoreLine} from './ItemInspector';
 import {RelatedGuides} from './WorldData';
+import RecipeExplorer from './RecipeExplorer';
 const label=s=>String(s??'').replaceAll('_',' ').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
 const date=s=>s?new Date(s).toLocaleString():'Not synchronized';
 const num=n=>typeof n==='number'?n.toLocaleString(undefined,{maximumFractionDigits:2}):'—';
@@ -30,8 +31,7 @@ function Acquisition({data}){
  const s=data.supplement;
  return <>{s?.lore?.length>0&&<><h2>Item lore</h2><div className="item-lore-panel">{s.lore.map((line,j)=><LoreLine key={j} text={line}/>)}</div><p className="muted">Community snapshot: {date(s.fetched_at)}. <a href={s.source}>NotEnoughUpdates repository (MIT)</a>. May differ from live item stats.</p></>}
  <h2>Acquisition</h2>{data.acquisition?.length>0&&<div className="table-wrap"><table className="wikitable"><thead><tr><th>Source</th><th>Method</th><th>Details / requirements</th><th>Cost</th></tr></thead><tbody>{data.acquisition.map((a,j)=><tr key={j}><td><a data-world-id={a.world_id} href={'/world/'+a.world_id+'/'}>{a.world_name}</a></td><td>{a.method}</td><td>{a.detail}{a.requirement&&<div>{a.requirement}</div>} <a href={a.source}>Source</a></td><td>{a.cost||'—'}</td></tr>)}</tbody></table></div>}{data.recipes?.length>0&&<ul>{data.recipes.map(r=><li key={r.id}><a href={'/world/recipes/'+r.id+'/'}>{r.name}</a> — material calculator</li>)}</ul>}
- {(s?.recipes||[]).map((r,j)=><section key={j}><h3>{r.type==='forge'?'Forge':'Crafting'}{s.recipes.length>1?' · '+(j+1):''}</h3><p>{r.output_quantity!=null?'Output: '+num(r.output_quantity):'Output quantity not recorded'}{r.duration_seconds!=null?' · Recorded duration: '+num(r.duration_seconds)+' seconds':''}{s.crafttext?' · '+s.crafttext:''}</p><table className="wikitable"><thead><tr><th>Ingredient</th><th>Quantity</th></tr></thead><tbody>{r.ingredients.map(m=><tr key={m.id}><td>{m.known?<a data-item-id={m.id} href={'/items/'+encodeURIComponent(m.id)+'/'}>{m.name}</a>:m.name}</td><td>{num(m.quantity)}</td></tr>)}</tbody></table></section>)}
- {s?.recipes?.length>0&&<p className="muted">Community recipe snapshot; verify requirements, output and duration in game.</p>}
+ <RecipeExplorer key={data.item.id} data={data}/>
  {!data.recipes?.length&&!s?.recipes?.length&&!data.acquisition?.length&&<p>No acquisition route recorded yet.</p>}</>;
 }
 function Item({id}){
