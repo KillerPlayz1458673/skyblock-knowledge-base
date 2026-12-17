@@ -5,6 +5,7 @@ import ItemReferences from './ItemReferences';
 import ItemInspector from './ItemInspector';
 import ItemArtwork from './ItemArtwork';
 import DailyTracker from './DailyTracker';
+import UpgradePlanner from './UpgradePlanner';
 import WorldData,{WorldInspector,WorldSearch} from './WorldData';
 import {ItemSearchResults} from './GameData';
 
@@ -36,7 +37,7 @@ function Navigation({path,open,setOpen,all}){
  return <><button className={'scrim '+(open?'visible':'')} onClick={()=>setOpen(false)} aria-label="Close navigation"/><aside className={'sidebar '+(open?'open':'')}>
  <a href="/" className="wordmark"><strong>SkyBlock Atlas</strong></a>
  <nav aria-label="Main navigation">
- <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}{link('/items/','Items')}{link('/game-data/','Game data')}{link('/world/','World reference')}</ul></section>
+ <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}{link('/items/','Items')}{link('/planner/','Upgrade planner')}{link('/game-data/','Game data')}{link('/world/','World reference')}</ul></section>
  <section><h2>Progression guides</h2><ul>{link(guideLink(all,'progression/standard.md','/progression/standard/'),'Standard')}{link(guideLink(all,'progression/ironman.md','/progression/ironman/'),'Ironman')}</ul></section>
  <section><h2>Skills</h2><ul>{skills.map(s=>link('/skills/'+s.toLowerCase()+'/',s))}</ul></section>
  <section><h2>Combat</h2><ul>{link('/skills/combat/slayers/','Slayers')}{link('/skills/combat/dungeons/','Catacombs')}</ul></section>
@@ -61,6 +62,7 @@ function Home({catalog}){
  <h1>Main page</h1>
  <div className="welcome"><h2>SkyBlock Atlas</h2><p>Hypixel SkyBlock guides for Standard and Ironman profiles.</p><p className="muted">{catalog.guide_count} articles · 8 skill categories</p></div>
  <DailyTracker/>
+ <Panel title="Planning tools"><ul><li><a href="/planner/">Upgrade planner</a> — combine equipment goals, materials and Forge requirements.</li></ul></Panel>
  <div className="home-columns"><div>
  <Panel title="Progression guides"><ul><li><a href={guideLink(all,'progression/standard.md','/progression/standard/')}>Standard progression guide</a></li><li><a href={guideLink(all,'progression/ironman.md','/progression/ironman/')}>Ironman progression guide</a></li></ul></Panel>
  <Panel title="Skills"><table className="skill-index"><tbody>{skills.map(s=><tr key={s}><th><a href={'/skills/'+s.toLowerCase()+'/'}>{s}</a></th><td>{descriptions[s]}</td></tr>)}</tbody></table></Panel>
@@ -118,7 +120,7 @@ export default function GuideApp({path,initialQuery=''}){
  const title=path==='/systems/'?'Account progression':path==='/audits/'?'Project audit':path==='/progression/'?'Profile progression':nice(parts.at(-1)||'Articles');
  return <div className="shell"><ItemArtwork/><ItemInspector/><WorldInspector/><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
  <main className="main"><div className="breadcrumbs"><a href="/">Main page</a>{parts.map((p,i)=><span key={i}> / <a href={'/'+parts.slice(0,i+1).join('/')+'/'}>{nice(p)}</a></span>)}</div>
- <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:path.startsWith('/world/')?<WorldData path={path}/>:path.startsWith('/items/')||path.startsWith('/game-data/')?<GameData path={path}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
+ <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:path==='/planner/'?<UpgradePlanner/>:path.startsWith('/world/')?<WorldData path={path}/>:path.startsWith('/items/')||path.startsWith('/game-data/')?<GameData path={path}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
  <footer><span>Unofficial Hypixel SkyBlock wiki. · Item images: <a href="https://hypixelskyblock.minecraft.wiki/">Hypixel SkyBlock Wiki</a></span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
 }
 

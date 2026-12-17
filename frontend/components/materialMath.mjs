@@ -12,8 +12,13 @@ export function selectedRoute(recipes, choice){
 
 // Breadth-first discovery, deduplicated by exact item ID. Unknown/limited
 // records remain visible as unresolved inputs rather than silently disappearing.
-export async function loadMaterialGraph(root, fetchItem, choices=new Map(), {maxNodes=200,maxDepth=12,signal}={}){
- const rootId=root.item.id, nodes=new Map(), queue=[];
+export async function loadMaterialGraph(root, fetchItem, choices=new Map(), options={}){
+ const graph=await loadTargetGraph([{id:root.item.id,name:root.item.name}],id=>id===root.item.id?root:fetchItem(id),choices,options);
+ return {...graph,rootId:root.item.id};
+}
+
+export async function loadTargetGraph(targets, fetchItem, choices=new Map(), {maxNodes=200,maxDepth=12,signal}={}){
+ const rootIds=[...new Set(targets.map(t=>t.id))], nodes=new Map(), queue=[];
  function add(id,name,known,depth){
   if(nodes.has(id))return;
   const limited=nodes.size>=maxNodes || depth>maxDepth;
@@ -22,12 +27,12 @@ export async function loadMaterialGraph(root, fetchItem, choices=new Map(), {max
   nodes.set(id,node);
   if(!node.reason)queue.push(node);
  }
- add(rootId,root.item.name,true,0);
+ for(const t of targets)add(t.id,t.name||t.id,true,0);
  while(queue.length){
   if(signal?.aborted)throw new Error('Cancelled');
   const batch=queue.splice(0,4);
   const results=await Promise.all(batch.map(async node=>{
-   try{return node.id===rootId?root:await fetchItem(node.id)}catch{return null}
+   try{return await fetchItem(node.id)}catch{return null}
   }));
   if(signal?.aborted)throw new Error('Cancelled');
   for(let n=0;n<batch.length;n++){
@@ -46,12 +51,18 @@ export async function loadMaterialGraph(root, fetchItem, choices=new Map(), {max
    for(const i of recipe.ingredients)add(i.id,i.name||i.id,Boolean(i.known),node.depth+1);
   }
  }
- return {rootId,nodes};
+ return {rootIds,nodes};
 }
 
 export function calculateMaterials(graph,target,inventory=new Map()){
  if(!positive(target))throw new Error('Invalid target quantity');
- const {rootId,nodes}=graph;
+ return calculateTargetMaterials(graph,new Map([[graph.rootId,target]]),inventory);
+}
+
+export function calculateTargetMaterials(graph,targets,inventory=new Map()){
+ const {nodes}=graph;
+ for(const [id,quantity] of targets)if(!nodes.has(id)||!positive(quantity))throw new Error('Invalid target quantity or missing target');
+ const roots=[...targets.keys()];
  // Reversible conversions can create cycles. Stop one entire recipe at the
  // back edge; leave that intermediate as an explicitly unresolved direct input.
  const blocked=new Set(),visited=new Set(),visiting=new Set();
@@ -64,7 +75,7 @@ export function calculateMaterials(graph,target,inventory=new Map()){
   }
   visiting.delete(id);visited.add(id);
  }
- detect(rootId);
+ for(const id of roots)detect(id);
  const order=[],seen=new Set();
  function sort(id){
   if(seen.has(id))return;
@@ -72,8 +83,8 @@ export function calculateMaterials(graph,target,inventory=new Map()){
   if(!blocked.has(id))for(const i of nodes.get(id)?.recipe?.ingredients||[])sort(i.id);
   order.push(id);
  }
- sort(rootId);order.reverse();
- const demands=new Map([[rootId,target]]),materials=[],steps=[],rows=[];
+ for(const id of roots)sort(id);order.reverse();
+ const demands=new Map(targets),materials=[],steps=[],rows=[];
  let forgeSeconds=0,unknownForge=0,subtotal=0,unpriced=0,unresolved=0;
  for(const id of order){
   const needed=demands.get(id)||0;
