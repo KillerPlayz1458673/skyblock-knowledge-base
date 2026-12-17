@@ -48,7 +48,7 @@ class SupplementTests(unittest.TestCase):
     def test_community_detail_is_not_official(self, lookup_mock, connect_mock):
         lookup_mock.return_value={"displayname":"§6Pet","lore":["§6§lLEGENDARY PET"],"material":"head"}
         conn=connect_mock.return_value.__enter__.return_value
-        conn.execute.side_effect=[MagicMock(**{"fetchone.return_value":None}),MagicMock(**{"fetchone.return_value":None}),MagicMock(**{"fetchall.return_value":[]})]
+        conn.execute.side_effect=[MagicMock(**{"fetchone.return_value":None}),MagicMock(**{"fetchone.return_value":None}),MagicMock(**{"fetchall.return_value":[]}),MagicMock(**{"fetchall.return_value":[]})]
         result=item("PET;4")
         self.assertEqual(result["source"],"neu")
         self.assertEqual(result["item"]["tier"],"LEGENDARY")

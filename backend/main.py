@@ -47,7 +47,7 @@ async def lifespan(app: FastAPI):
             sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.4.4", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.4.6", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/api/health")
@@ -57,12 +57,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.4.4"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.4.6"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.4.4"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.4.6"}
 
 
 @app.get("/api/guide")
@@ -95,3 +95,13 @@ def item_reference_audit(request: Request):
     return index.report()
 
 app.include_router(world_data.router)
+
+
+@app.get("/api/related-guides")
+def related_guides(request: Request, kind: str=Query(...,pattern="^(item|world)$"),
+                   entity_id: str=Query(...,min_length=1,max_length=150)):
+    index=request.app.state.references
+    if not index:
+        return {"status":"waiting","guides":[]}
+    guides=index.related_guides(kind,entity_id)
+    return {"status":"ready" if index.revision else "waiting","guides":guides}

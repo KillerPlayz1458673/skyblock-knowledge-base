@@ -17,12 +17,17 @@ function RecipeCalculator({record}){
  const state=useWorld('/api/world/recipes/'+record.id+'/materials?quantity='+submitted);
  return <section><h2>Material requirements</h2><form className="search-form" onSubmit={e=>{e.preventDefault();setSubmitted(Number(quantity))}}><label>Quantity <input type="number" min="1" max="10000" required value={quantity} onChange={e=>setQuantity(e.target.value)}/></label><button>Calculate</button></form>{state.loading?<p>Calculating…</p>:state.error?<p>{state.error}</p>:<><table className="wikitable"><thead><tr><th>Material</th><th>Quantity</th></tr></thead><tbody>{state.data.materials.map(m=><tr key={m.name}><td><a href={'/items/?q='+encodeURIComponent(m.name)}>{m.name}</a></td><td>{m.quantity.toLocaleString()}</td></tr>)}</tbody></table><h3>Crafting steps</h3><table className="wikitable"><thead><tr><th>Recipe</th><th>Batches</th><th>Unlock</th></tr></thead><tbody>{[...state.data.crafts].reverse().map(c=><tr key={c.id}><td><a href={'/world/recipes/'+c.id+'/'}>{c.name}</a></td><td>{c.batches.toLocaleString()}</td><td>{c.unlock}</td></tr>)}</tbody></table><p className="muted">{state.data.note}</p></>}</section>
 }
+export function RelatedGuides({kind,id}){
+ const state=useWorld('/api/related-guides?'+new URLSearchParams({kind,entity_id:id}));
+ if(state.loading||state.error||state.data?.status!=='ready'||!state.data.guides.length)return null;
+ return <section><h2>Related guides</h2><ul>{state.data.guides.map(g=><li key={g.path}><a href={g.path}>{g.title}</a>{g.profile&&g.profile!=='Shared'?' · '+g.profile:''}</li>)}</ul></section>;
+}
 function Detail({kind,id}){
  const state=useWorld('/api/world/'+kind+'/'+id);
  if(state.loading)return <p>Loading…</p>;
  if(state.error)return <p>{state.error}</p>;
  const r=state.data;
- return <><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{kind==='recipes'&&Array.isArray(r.fields.Ingredients)&&<RecipeCalculator record={r}/>}{r.related.length>0&&<><h2>Related entries</h2><ul>{r.related.map(k=><li key={k}><a data-world-id={k} href={'/world/'+k+'/'}>{k.split('/')[1].replaceAll('-',' ')}</a></li>)}</ul></>}<h2>Source</h2><p><a href={r.source}>Hypixel SkyBlock Wiki</a> · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
+ return <><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{kind==='recipes'&&Array.isArray(r.fields.Ingredients)&&<RecipeCalculator record={r}/>}{r.item_sources?.length>0&&<><h2>Items obtained here</h2><div className="table-wrap"><table className="wikitable"><thead><tr><th>Item</th><th>Method</th><th>Details / requirements</th><th>Cost</th></tr></thead><tbody>{r.item_sources.map((m,j)=><tr key={j}><td>{m.known?<a data-item-id={m.item_id} href={'/items/'+encodeURIComponent(m.item_id)+'/'}>{m.item_name}</a>:m.item_name}</td><td>{m.method}</td><td>{m.detail}{m.requirement&&<div>{m.requirement}</div>} <a href={m.source}>Source</a></td><td>{m.cost||'—'}</td></tr>)}</tbody></table></div></>}{r.related_entries?.length>0&&<><h2>Related entries</h2><ul>{r.related_entries.map(k=><li key={k.id}><a data-world-id={k.id} href={'/world/'+k.id+'/'}>{k.name}</a></li>)}</ul></>}<RelatedGuides kind="world" id={kind+'/'+id}/><h2>Source</h2><p><a href={r.source}>{r.source.startsWith("https://hypixel.net/")?"Hypixel patch notes":"Hypixel SkyBlock Wiki"}</a>{r.patch_source&&<> · <a href={r.patch_source}>Patch update</a></>} · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
 }
 function Directory({kind='',query=''}){
  const [input,setInput]=useState(query),[q,setQ]=useState(query);

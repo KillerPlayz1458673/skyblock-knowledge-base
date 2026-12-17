@@ -256,7 +256,9 @@ class ReferenceIndex:
                 pages={}
                 for g in self.catalog.ordered:
                     html,counts,issues=annotate(g.html,matcher)
-                    pages[g.path]={"html":html,"counts":counts,"issues":issues,"source":g.source,"path":g.path}
+                    world_ids=set(re.findall(r'data-world-id="([a-z-]+/[a-z0-9-]+)"',html))
+                    world_ids.update(re.findall(r'href="/world/([a-z-]+/[a-z0-9-]+)/"',html))
+                    pages[g.path]={"html":html,"counts":counts,"issues":issues,"source":g.source,"path":g.path,"world_ids":world_ids,"title":g.title,"profile":g.profile}
                 self.pages=pages
                 self.revision=snapshot["fetched_at"]
                 self.neu_revision=neu_revision
@@ -268,6 +270,15 @@ class ReferenceIndex:
         self.refresh()
         return self.pages.get(g.path,{}).get("html",g.html)
 
+    def related_guides(self,kind,entity_id):
+        self.refresh()
+        matches=[]
+        for p in self.pages.values():
+            count=p["counts"].get(entity_id,0) if kind=="item" else int(entity_id in p["world_ids"])
+            if count and not p["source"].startswith("audits/"):
+                matches.append({"title":p["title"],"path":p["path"],"profile":p["profile"],"references":count})
+        return sorted(matches,key=lambda m:(-m["references"],m["title"].casefold(),m["path"]))
+
     def report(self):
         self.refresh()
         pages=[{"source":p["source"],"path":p["path"],"mentions":sum(p["counts"].values()),"unique_items":len(p["counts"]),"items":p["counts"],"unresolved":p["issues"]} for p in self.pages.values()]
@@ -278,4 +289,4 @@ class ReferenceIndex:
         return {"status":"ready" if self.revision else "waiting","snapshot":self.revision,"supplement_snapshot":self.neu_revision,"error":self.error,
                 "unresolved_occurrences":sum(issue_totals.values()),"unresolved_by_reason":dict(issue_totals),
                 "pages_expected":len(self.catalog.ordered),"pages_scanned":len(pages),
-                "mentions":sum(p["mentions"] for p in pages),"unique_items":len({i for p in pages for i in p["items"]}),"pages":pages}
+                "mentions":sum(p["mentions"] for p in pages),"unique_items":len({i for p in pages for i in p["items"]}),"unique_world_entities":len({i for p in self.pages.values() for i in p["world_ids"]}),"pages":pages}

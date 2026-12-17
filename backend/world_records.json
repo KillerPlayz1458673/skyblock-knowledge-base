@@ -5,16 +5,17 @@
     "name": "Dwarven Mines",
     "description": "Mining region with commissions, mithril and titanium.",
     "fields": {
-      "Access": "Mining XII; complete Rhys's quest"
+      "Access": "Complete Deep Caverns Chapter IV (Diamond Reserve)."
     },
     "related": [
       "npcs/rhys",
       "activities/commissions",
-      "locations/crystal-hollows"
+      "locations/crystal-hollows",
+      "locations/deep-caverns"
     ],
     "aliases": [],
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
-    "reviewed": "2026-12-15"
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "locations",
@@ -98,14 +99,16 @@
     "kind": "locations",
     "id": "obsidian-sanctuary",
     "name": "Obsidian Sanctuary",
-    "description": "Deep Caverns area containing diamond and obsidian resources.",
-    "fields": {},
+    "description": "Historical Deep Caverns layer before Mining Remastered; not a separate layer in 0.28.",
+    "fields": {
+      "Status": "Historical location"
+    },
     "related": [
-      "npcs/rhys"
+      "locations/deep-caverns"
     ],
     "aliases": [],
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Deep_Caverns",
-    "reviewed": "2026-12-15"
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "locations",
@@ -137,17 +140,17 @@
     "kind": "npcs",
     "id": "rhys",
     "name": "Rhys",
-    "description": "Unlocks access to the Dwarven Mines through his quest.",
+    "description": "Dwarven Mines access NPC; the former unlock quest was removed in 0.28.",
     "fields": {
-      "Location": "Obsidian Sanctuary; also found in Dwarven Village"
+      "Access": "Complete Deep Caverns Chapter IV first."
     },
     "related": [
-      "locations/obsidian-sanctuary",
+      "locations/deep-caverns",
       "locations/dwarven-mines"
     ],
     "aliases": [],
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
-    "reviewed": "2026-12-15"
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "npcs",
@@ -273,7 +276,17 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Special_Zealot",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "SUMMONING_EYE",
+        "item_name": "Summoning Eye",
+        "method": "Mob drop",
+        "detail": "Awarded to the player responsible for spawning the Special Zealot on its death.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Special_Zealot",
+        "reviewed": "2026-12-16"
+      }
+    ]
   },
   {
     "kind": "mobs",
@@ -286,7 +299,33 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Ghost",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "SORROW",
+        "item_name": "Sorrow",
+        "method": "Mob drop",
+        "detail": "Possible Ghost drop.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Ghost",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "VOLTA",
+        "item_name": "Volta",
+        "method": "Mob drop",
+        "detail": "Possible Ghost drop.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Ghost",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "PLASMA",
+        "item_name": "Plasma",
+        "method": "Mob drop",
+        "detail": "Possible Ghost drop.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Ghost",
+        "reviewed": "2026-12-16"
+      }
+    ]
   },
   {
     "kind": "recipes",
@@ -294,7 +333,7 @@
     "name": "Super Compactor 3000 recipe",
     "description": "Crafting recipe for a minion upgrade.",
     "fields": {
-      "Unlock": "Cobblestone IX on item page; collection table lists X (conflicting sources; verify in game)",
+      "Unlock": "Cobblestone IX",
       "Method": "Crafting",
       "Output": 1,
       "Ingredients": [
@@ -316,7 +355,8 @@
     "related": [],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Super_Compactor_3000",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-16",
+    "patch_source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/"
   },
   {
     "kind": "recipes",
@@ -527,23 +567,35 @@
     "kind": "locations",
     "id": "gold-mine",
     "name": "Gold Mine",
-    "description": "Mining island.",
-    "fields": {},
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
-    "related": [],
+    "description": "Third mining area within Golemforge, previously the name of the entire island.",
+    "fields": {
+      "Region": "Golemforge",
+      "Chapter": "III"
+    },
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "related": [
+      "locations/golemforge"
+    ],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "locations",
     "id": "deep-caverns",
     "name": "Deep Caverns",
-    "description": "Mining island with several resource layers.",
-    "fields": {},
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
-    "related": [],
+    "description": "Mining island with four chapter-based layers: Lapis Quarry, Redstone Caverns, Slimehill and Diamond Reserve.",
+    "fields": {
+      "Access": "Complete Golemforge Chapter III",
+      "Next island": "Complete Chapter IV to unlock Dwarven Mines"
+    },
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "related": [
+      "locations/golemforge",
+      "locations/dwarven-mines",
+      "npcs/rhys"
+    ],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "locations",
@@ -635,15 +687,17 @@
   {
     "kind": "locations",
     "id": "blacksmith",
-    "name": "Blacksmith",
-    "description": "Reforging services.",
+    "name": "Blacksmith Bill",
+    "description": "Reforging service in the Hub; the former introductory quest was removed.",
     "fields": {
       "Island": "Hub Island"
     },
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
     "related": [],
-    "aliases": [],
-    "reviewed": "2026-12-15"
+    "aliases": [
+      "Blacksmith"
+    ],
+    "reviewed": "2026-12-16"
   },
   {
     "kind": "locations",
@@ -829,7 +883,18 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "AATROX_BATPHONE",
+        "item_name": "Maddox Batphone",
+        "method": "Slayer reward",
+        "detail": "Claim from Wolf Slayer III; also unlocks crafting.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Maddox_Batphone",
+        "reviewed": "2026-12-16",
+        "requirement": "Wolf Slayer III"
+      }
+    ]
   },
   {
     "kind": "bosses",
@@ -842,7 +907,36 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Slayer",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "SUMMONING_EYE",
+        "item_name": "Summoning Eye",
+        "method": "Slayer drop",
+        "detail": "Possible drop from Tier II or above.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Summoning_Eye",
+        "reviewed": "2026-12-16",
+        "requirement": "Enderman Slayer I"
+      },
+      {
+        "item_id": "JUJU_SHORTBOW",
+        "item_name": "Juju Shortbow",
+        "method": "Recipe unlock",
+        "detail": "Advance Enderman Slayer to unlock the crafting recipe.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Juju_Shortbow",
+        "reviewed": "2026-12-16",
+        "requirement": "Enderman Slayer V"
+      },
+      {
+        "item_id": "TERMINATOR",
+        "item_name": "Terminator",
+        "method": "Recipe unlock",
+        "detail": "Advance Enderman Slayer to unlock the crafting recipe.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Terminator",
+        "reviewed": "2026-12-16",
+        "requirement": "Enderman Slayer VII"
+      }
+    ]
   },
   {
     "kind": "bosses",
@@ -881,7 +975,17 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "BONZO_STAFF",
+        "item_name": "Bonzo's Staff",
+        "method": "Dungeon chest",
+        "detail": "Floor I Emerald or Obsidian chest.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Bonzo%27s_Staff",
+        "reviewed": "2026-12-16"
+      }
+    ]
   },
   {
     "kind": "bosses",
@@ -933,7 +1037,59 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "SHADOW_ASSASSIN_HELMET",
+        "item_name": "Shadow Assassin Helmet",
+        "method": "Dungeon chest",
+        "detail": "Available through Catacombs Floor V reward chests; chest varies by piece.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Armor",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "SHADOW_ASSASSIN_CHESTPLATE",
+        "item_name": "Shadow Assassin Chestplate",
+        "method": "Dungeon chest",
+        "detail": "Available through Catacombs Floor V reward chests; chest varies by piece.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Armor",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "SHADOW_ASSASSIN_LEGGINGS",
+        "item_name": "Shadow Assassin Leggings",
+        "method": "Dungeon chest",
+        "detail": "Available through Catacombs Floor V reward chests; chest varies by piece.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Armor",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "SHADOW_ASSASSIN_BOOTS",
+        "item_name": "Shadow Assassin Boots",
+        "method": "Dungeon chest",
+        "detail": "Available through Catacombs Floor V reward chests; chest varies by piece.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Shadow_Assassin_Armor",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "LIVID_DAGGER",
+        "item_name": "Livid Dagger",
+        "method": "Dungeon chest",
+        "detail": "Floor V Obsidian or Bedrock chest.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Livid_Dagger",
+        "reviewed": "2026-12-16",
+        "cost": "7,000,000 Coins"
+      },
+      {
+        "item_id": "LIVID_DAGGER",
+        "item_name": "Livid Dagger",
+        "method": "Boss collection",
+        "detail": "Claim the Livid III collection reward.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Livid_Dagger",
+        "reviewed": "2026-12-16",
+        "requirement": "150 Livid defeats"
+      }
+    ]
   },
   {
     "kind": "bosses",
@@ -959,7 +1115,18 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Catacombs",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "item_sources": [
+      {
+        "item_id": "NECRON_HANDLE",
+        "item_name": "Necron's Handle",
+        "method": "Dungeon chest",
+        "detail": "Floor VII Bedrock chest.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Necron%27s_Handle",
+        "reviewed": "2026-12-16",
+        "cost": "100,000,000 Coins"
+      }
+    ]
   },
   {
     "kind": "bosses",
@@ -1006,7 +1173,7 @@
     "name": "Enchanted Cobblestone recipe",
     "description": "Crafting materials and collection requirement.",
     "fields": {
-      "Unlock": "Cobblestone IV",
+      "Unlock": "Cobblestone III",
       "Method": "Crafting",
       "Output": 1,
       "Ingredients": [
@@ -1014,12 +1181,14 @@
           "name": "Cobblestone",
           "quantity": 160
         }
-      ]
+      ],
+      "Output item ID": "ENCHANTED_COBBLESTONE"
     },
     "source": "https://hypixelskyblock.minecraft.wiki/w/Crafting",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-16",
+    "patch_source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/"
   },
   {
     "kind": "recipes",
@@ -1060,7 +1229,8 @@
           "name": "Enchanted Redstone Dust",
           "quantity": 1
         }
-      ]
+      ],
+      "Output item ID": "COMPACTOR"
     },
     "source": "https://hypixelskyblock.minecraft.wiki/w/Compactor",
     "related": [],
@@ -1073,7 +1243,7 @@
     "name": "Auto Smelter recipe",
     "description": "Crafting materials and collection requirement.",
     "fields": {
-      "Unlock": "Cobblestone III",
+      "Unlock": "Cobblestone II",
       "Method": "Crafting",
       "Output": 1,
       "Ingredients": [
@@ -1090,7 +1260,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Cobblestone",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-16",
+    "patch_source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/"
   },
   {
     "kind": "recipes",
@@ -1176,5 +1347,462 @@
     ],
     "aliases": [],
     "reviewed": "2026-12-15"
+  },
+  {
+    "kind": "locations",
+    "id": "great-ice-wall",
+    "name": "Great Ice Wall",
+    "description": "Part of the Dwarven Mines with Glacite Walkers and emerald ore.",
+    "fields": {
+      "Region": "Dwarven Mines"
+    },
+    "related": [
+      "locations/dwarven-mines",
+      "mobs/glacite-walker"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "mobs",
+    "id": "glacite-walker",
+    "name": "Glacite Walker",
+    "description": "Hostile mining-region mob especially vulnerable to attacks with mining tools.",
+    "fields": {
+      "Location": "Great Ice Wall"
+    },
+    "related": [
+      "locations/great-ice-wall"
+    ],
+    "aliases": [
+      "Ice Walker",
+      "Ice Walkers",
+      "Glacite Walkers"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "GLACITE_HELMET",
+        "item_name": "Glacite Helmet",
+        "method": "Mob drop",
+        "detail": "A possible armor drop from Glacite Walkers.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "GLACITE_CHESTPLATE",
+        "item_name": "Glacite Chestplate",
+        "method": "Mob drop",
+        "detail": "A possible armor drop from Glacite Walkers.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "GLACITE_LEGGINGS",
+        "item_name": "Glacite Leggings",
+        "method": "Mob drop",
+        "detail": "A possible armor drop from Glacite Walkers.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "GLACITE_BOOTS",
+        "item_name": "Glacite Boots",
+        "method": "Mob drop",
+        "detail": "A possible armor drop from Glacite Walkers.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+        "reviewed": "2026-12-16"
+      },
+      {
+        "item_id": "GLACITE_JEWEL",
+        "item_name": "Glacite Jewel",
+        "method": "Mob drop",
+        "detail": "Dropped by Glacite Walkers.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Walker",
+        "reviewed": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "farm",
+    "name": "The Farm",
+    "description": "Early Hub farming area with wheat and introductory NPCs.",
+    "fields": {
+      "Island": "Hub Island"
+    },
+    "related": [
+      "locations/hub-island",
+      "npcs/farm-merchant",
+      "npcs/farmer-rigby"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farm",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "farm-merchant",
+    "name": "Farm Merchant",
+    "description": "Vendor of basic farming supplies.",
+    "fields": {
+      "Location": "The Farm"
+    },
+    "related": [
+      "locations/farm"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farm",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "ROOKIE_HOE",
+        "item_name": "Rookie Hoe",
+        "method": "Shop purchase",
+        "detail": "Buy a starter hoe.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+        "reviewed": "2026-12-16",
+        "requirement": "Farming I to use",
+        "cost": "10 Coins"
+      },
+      {
+        "item_id": "ROOKIE_FARMING_AXE",
+        "item_name": "Rookie Farming Axe",
+        "method": "Shop purchase",
+        "detail": "Purchase a basic farming axe.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Farming_Tools",
+        "reviewed": "2026-12-16",
+        "cost": "10 Coins"
+      }
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "farmer-rigby",
+    "name": "Farmer Rigby",
+    "description": "Introduces farming with a wheat delivery quest.",
+    "fields": {
+      "Location": "The Farm"
+    },
+    "related": [
+      "locations/farm"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "ROOKIE_HOE",
+        "item_name": "Rookie Hoe",
+        "method": "Quest reward",
+        "detail": "Deliver 10 Wheat to the farmer.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+        "reviewed": "2026-12-16",
+        "requirement": "Farming I to use"
+      }
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "windmill-operator",
+    "name": "Windmill Operator",
+    "description": "One of the vendors selling starter farming tools.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "ROOKIE_HOE",
+        "item_name": "Rookie Hoe",
+        "method": "Shop purchase",
+        "detail": "Buy a starter hoe.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe",
+        "reviewed": "2026-12-16",
+        "requirement": "Farming I to use",
+        "cost": "10 Coins"
+      }
+    ]
+  },
+  {
+    "kind": "shops",
+    "id": "skymart",
+    "name": "SkyMart",
+    "description": "Garden shop accessible from its Desk; sells gardening tools and other upgrades.",
+    "fields": {
+      "Location": "Garden Desk",
+      "Currency": "Brass (formerly Copper)"
+    },
+    "related": [
+      "locations/garden"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/SkyMart",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "BASIC_GARDENING_HOE",
+        "item_name": "Basic Gardening Hoe",
+        "method": "Shop purchase",
+        "detail": "Purchase from the Garden Desk shop.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Basic_Gardening_Hoe",
+        "reviewed": "2026-12-16",
+        "requirement": "Farming V and Garden I to use",
+        "cost": "5 Brass (older shop price; confirm in game)"
+      },
+      {
+        "item_id": "BASIC_GARDENING_AXE",
+        "item_name": "Basic Gardening Axe",
+        "method": "Shop purchase",
+        "detail": "Exchange the listed cost at SkyMart.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Farming_Tools",
+        "reviewed": "2026-12-16",
+        "cost": "5 Brass (older shop price; confirm in game)"
+      },
+      {
+        "item_id": "ADVANCED_GARDENING_HOE",
+        "item_name": "Advanced Gardening Hoe",
+        "method": "Shop purchase",
+        "detail": "Exchange the listed cost at SkyMart.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Farming_Tools",
+        "reviewed": "2026-12-16",
+        "cost": "Basic Gardening Hoe + 20 Brass (older shop price; confirm in game)"
+      },
+      {
+        "item_id": "ADVANCED_GARDENING_AXE",
+        "item_name": "Advanced Gardening Axe",
+        "method": "Shop purchase",
+        "detail": "Exchange the listed cost at SkyMart.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Farming_Tools",
+        "reviewed": "2026-12-16",
+        "cost": "Basic Gardening Axe + 20 Brass (older shop price; confirm in game)"
+      }
+    ],
+    "patch_source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/"
+  },
+  {
+    "kind": "locations",
+    "id": "galatea",
+    "name": "Galatea",
+    "description": "Foraging archipelago containing Moonglade Marsh and Torrhus Canyon.",
+    "fields": {
+      "Access": "Foraging XII; via The Park"
+    },
+    "related": [
+      "locations/the-park",
+      "locations/moonglade-marsh",
+      "locations/torrhus-canyon"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Galatea",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "locations",
+    "id": "torrhus-canyon",
+    "name": "Torrhus Canyon",
+    "description": "Second Galatea island with Helix Trees, honeyhives, contests and hunting activities.",
+    "fields": {
+      "Access": "Foraging XII and Heart of the Forest IV"
+    },
+    "related": [
+      "locations/galatea",
+      "locations/critter-safari"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "locations",
+    "id": "critter-safari",
+    "name": "Critter Safari",
+    "description": "Hunting area accessed from Torrhus Canyon.",
+    "fields": {
+      "Access": "Foraging XII, Hunting XV and Heart of the Forest IV"
+    },
+    "related": [
+      "locations/torrhus-canyon"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Critter_Safari",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "locations",
+    "id": "rift",
+    "name": "Rift Dimension",
+    "description": "Separate progression area with timecharms and its own equipment.",
+    "fields": {
+      "Access": "SkyBlock Level 12; Dimensional Infusion"
+    },
+    "related": [
+      "npcs/wizard",
+      "locations/wizard-tower"
+    ],
+    "aliases": [
+      "The Rift"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Rift",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "locations",
+    "id": "wizard-tower",
+    "name": "Wizard Tower",
+    "description": "Hub tower associated with entry to the Rift.",
+    "fields": {},
+    "related": [
+      "locations/hub-island",
+      "npcs/wizard",
+      "locations/rift"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Wizard",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "wizard",
+    "name": "Wizard",
+    "description": "NPC responsible for Rift access.",
+    "fields": {
+      "Location": "Wizard Tower"
+    },
+    "related": [
+      "locations/wizard-tower",
+      "locations/rift"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Wizard",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "npcs",
+    "id": "odger",
+    "name": "Odger",
+    "description": "Trophy fishing NPC on the Crimson Isle; awards milestones and handles Trophy Fish.",
+    "fields": {
+      "Location": "Odger's Hut",
+      "Coordinates": "-373.5, 207, -810.5"
+    },
+    "related": [
+      "locations/crimson-isle",
+      "activities/trophy-fishing"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Odger",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "ODGERS_BRONZE_TOOTH",
+        "item_name": "Odger's Bronze Tooth",
+        "method": "Milestone reward",
+        "detail": "Claim the Novice Trophy Hunter rewards.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Odger",
+        "reviewed": "2026-12-16",
+        "requirement": "15 Bronze-or-higher Trophy Fish"
+      },
+      {
+        "item_id": "MAGMA_FISH",
+        "item_name": "Magmafish",
+        "method": "Milestone reward",
+        "detail": "Novice Trophy Hunter reward includes 20 Magmafish.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Odger",
+        "reviewed": "2026-12-16",
+        "requirement": "15 Bronze-or-higher Trophy Fish"
+      }
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "trophy-fishing",
+    "name": "Trophy Fishing",
+    "description": "Collect fish of different trophy rarities for Odger's progression rewards.",
+    "fields": {},
+    "related": [
+      "npcs/odger",
+      "locations/crimson-isle"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Odger",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "events",
+    "id": "jacobs-contest",
+    "name": "Jacob's Farming Contest",
+    "description": "Crop competition awarding medals and farming rewards.",
+    "fields": {},
+    "related": [
+      "shops/anita"
+    ],
+    "aliases": [
+      "Jacob's Contest",
+      "Farming Contest"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Contest",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "shops",
+    "id": "anita",
+    "name": "Anita's Shop",
+    "description": "Exchanges farming contest medals and tickets for farming upgrades.",
+    "fields": {},
+    "related": [
+      "events/jacobs-contest"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Medals",
+    "reviewed": "2026-12-16"
+  },
+  {
+    "kind": "activities",
+    "id": "experiments",
+    "name": "Experiments",
+    "description": "Enchanting minigames through the Experimentation Table.",
+    "fields": {},
+    "related": [
+      "locations/private-island"
+    ],
+    "aliases": [
+      "Enchanting Experiments"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Experiments",
+    "reviewed": "2026-12-16",
+    "item_sources": [
+      {
+        "item_id": "EXPERIMENTATION_TABLE",
+        "item_name": "Experimentation Table",
+        "method": "Recipe unlock",
+        "detail": "Craft the table and place it on the private island.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table",
+        "reviewed": "2026-12-16",
+        "requirement": "Enchanting X"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "golemforge",
+    "name": "Golemforge",
+    "description": "Early mining island with Copper, Iron and Gold Mine chapters.",
+    "fields": {
+      "Access": "Obtain Smelting Talisman for Smelter Sienna",
+      "Next island": "Complete Chapter III to unlock Deep Caverns"
+    },
+    "related": [
+      "locations/gold-mine",
+      "locations/deep-caverns"
+    ],
+    "aliases": [
+      "Old Gold Mine"
+    ],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-16"
   }
 ]

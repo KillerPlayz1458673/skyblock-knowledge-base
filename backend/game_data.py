@@ -176,7 +176,7 @@ def items(q: str=Query("",max_length=100), rarity: str=Query("",max_length=40),
     with connect() as conn:
         total = conn.execute("SELECT count(*) AS n FROM "+ITEM_CATALOG+where,args).fetchone()["n"]
         rows = conn.execute("SELECT id,name,rarity,category,material,source FROM "+ITEM_CATALOG+where+
-            " ORDER BY name,id LIMIT %s OFFSET %s",args+(limit,offset)).fetchall()
+            " ORDER BY (lower(id)=lower(%s)) DESC,(lower(name)=lower(%s)) DESC,(name ILIKE %s ESCAPE '!') DESC,(source='hypixel') DESC,name,id LIMIT %s OFFSET %s",args+(q,q,pattern[1:],limit,offset)).fetchall()
     return {"items":rows,"total":total,"limit":limit,"offset":offset}
 
 @router.get("/items/{item_id}")
@@ -198,7 +198,11 @@ def item(item_id: str):
         market = conn.execute("SELECT fetched_at,payload->'products'->%s->'quick_status' AS quote FROM game_snapshots WHERE resource='bazaar'",(item_id,)).fetchone()
         # Do not infer a curated recipe for a community variant by name alone.
         candidates = conn.execute("SELECT data FROM world_records WHERE kind='recipes' AND (data->'fields'->>'Output item ID'=%s OR (%s='hypixel' AND lower(name)=lower(%s)))",(item_id,source,data["name"]+" recipe")).fetchall()
-    return {"item":data,"source":source,"bazaar":market if market and market["quote"] else None,
+        from world_data import acquisition_for
+        sources=conn.execute("SELECT data FROM world_records WHERE data->'item_sources' @> %s",
+            (Jsonb([{"item_id":item_id}]),)).fetchall()
+        acquisition=acquisition_for([r["data"] for r in sources],item_id)
+    return {"item":data,"source":source,"acquisition":acquisition,"bazaar":market if market and market["quote"] else None,
             "supplement":supplement,"recipes":[r["data"] for r in candidates]}
 
 @router.get("/skills")

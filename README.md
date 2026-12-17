@@ -97,3 +97,15 @@ cd ~/skyblock-source && git pull --ff-only && bash install.sh
 ```
 
 After the new supplement import finishes, verify `/api/health` (version 0.4.4), `/api/game/supplement-status` (new recipe and searchable-record counts), and `/api/item-reference-audit` (both snapshot timestamps and unresolved totals). Browse `/items/` and select NEU only; inspect Super Compactor 3000 and Refined Mithril to check the new crafting and Forge layouts. If the import failed, the previous snapshot remains available; do not delete database volumes.
+
+### World acquisition and cross-reference search (v0.4.5–0.4.6)
+
+Curated world entries now include item acquisition routes keyed by exact internal IDs, with source URLs and review dates. Item pages show these routes separately from NEU recipes; world pages expose the same information and reciprocal entity links. Related guides are drawn from the real reference index and ranked by item mentions; an absent guide link does not imply that the item is inaccessible. The initial expansion covers starter farming tools, Glacite Walker drops, several dungeon and Slayer rewards, trophy fishing and newer Galatea regions. Incomplete routes, unknown odds and unverified requirements are not inferred.
+
+World search accepts names, aliases, item names and structured fields. Item search prioritizes exact IDs and names. After deploying, verify the version and produce a read-only content-audit report from the server:
+
+```sh
+python3 /opt/skyblock/scripts/audit-wiki.py --base http://192.168.50.16
+```
+
+It includes current data coverage, unresolved internal links, reference review counts and the most frequent candidates. These are editorial review priorities, not proof of inaccurate content. No database or guide data is modified.
