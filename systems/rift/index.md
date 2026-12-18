@@ -1,11 +1,20 @@
 ---
 title: The Rift
 permalink: /systems/rift/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # The Rift
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Progress accessible areas and Rift Time upgrades first, then pursue Timecharms and specific unlocks. | Record objective completed per visit, entry cost and remaining Rift Time. |
 
 [All system guides](../index.md)
 
@@ -31,7 +40,7 @@ Entry at SkyBlock 12 is verified. The eight charms in order are Supreme, Chicken
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Timecharm)
 

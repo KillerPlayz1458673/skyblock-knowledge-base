@@ -1,11 +1,26 @@
 ---
 title: "Enchanting — Normal"
 permalink: /skills/enchanting/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
+
+# Normal Enchanting progression
 
 Updated December 15, 2026.
 
-# Normal Enchanting progression
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Below 10 | Use cheap enchants on existing gear and gather vanilla experience without wasting expensive books. | Experimentation Table recipe unlocked. |
+| Experiments unlocked | Do eligible add-ons and Superpairs; prepare enough vanilla experience and equip the pet appropriate for claim rewards. | Repeatable charges without running out of experience. |
+| Advanced | Use highest eligible tier that can be sustained; compare extra charges against XP and target book goals. | Record XP per charge and per calendar day; track skill cap separately from rare rewards. |
+
+**Standard acquisition:** Compare experience bottle cost and charge expenditure against actual XP and useful rewards.
+
+**Compare upgrades:** If a charge gives 250,000 eligible XP, an XP deficit of 1,000,000 requires four such charges. Calendar time depends on actual available charges and reset/cooldown, not game execution time alone. This is a hypothetical calculation, not a measured game rate. Record experiment tier, base and bonus XP, matching rewards, active pet, vanilla levels, charge cost and calendar eligibility.
 
 ## 0–10: unlock experiments
 Use the Hub Library or an island enchantment table. Buy inexpensive experience bottles from the Librarian (30 coins each) or compare Bazaar costs for larger bottles. Apply useful low-cost enchantments to your existing gear, then repeat inexpensive application/removal only if necessary. Avoid using expensive books merely to gain skill XP. Stop when the experiment recipe unlocks.
@@ -47,7 +62,7 @@ Sell unneeded books or pets only after checking Bazaar/Auction House fees and pr
 - [ ] Enchanting 60
 - [ ] Post-60 RNG target selected
 
-## References
+## Sources and verification
 - [Enchanting](https://hypixelskyblock.minecraft.wiki/w/Enchanting)
 - [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments)
 - [Guardian](https://hypixelskyblock.minecraft.wiki/w/Guardian_Pet)

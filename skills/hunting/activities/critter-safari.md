@@ -1,11 +1,20 @@
 ---
 title: "Critter Safari"
 permalink: /skills/hunting/activities/critter-safari/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Critter Safari
 
 Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Choose ticket tier by desired shard and available budget; use capture tools matched to the critter. | Shards, XP and essence per ticket and elapsed session; do not conflate premium ticket cost with regular catch rate. |
 
 [Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
 
@@ -21,7 +30,7 @@ Reach Hunting 15, Foraging 12 and HOTF 4; complete the entry quest in Torrhus Ca
 
 Main and Ironman share the same mechanics. Ironman should retain rare shards for attributes and fusion; main may sell surpluses. Ticket limits matter even when hourly rates look high.
 
-## References
+## Sources and verification
 - [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)
 - [Safari Belt](https://hypixelskyblock.minecraft.wiki/w/Safari_Belt)
 - [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune)

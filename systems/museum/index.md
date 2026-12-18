@@ -1,11 +1,20 @@
 ---
 title: Museum
 permalink: /systems/museum/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Museum
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Donate spare items or completed sets after checking binding and collection entry; keep active progression gear. | Compare actual SkyBlock XP and irreversible tradeability cost; Special items differ. |
 
 [All system guides](../index.md)
 
@@ -38,7 +47,7 @@ One milestone is awarded per 100 Museum-earned XP. Do not confuse total profile 
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Museum](https://hypixelskyblock.minecraft.wiki/w/Museum)
 - [SkyBlock Levels](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Levels)

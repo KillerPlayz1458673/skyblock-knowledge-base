@@ -1,12 +1,27 @@
 ---
 title: Farming Progression
 permalink: /skills/farming/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
 # Farming Progression
 
 > Version 1.1 — expanded audited research edition | 2026-12-15 | Normal profile
 > Trading is available. See [Ironman Farming](../ironman/) for self-obtained progression.
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Garden progression | Open plots and complete visitors; unlock pests and Greenhouse as eligible. Level the matching crop tool while working toward armor. | Farm runs without replanting or storage downtime. |
+| Below Farming 40 | Use the best sustainable XP route with affordable Wisdom and matching tool; progress armor only when requirements are met. | Farming 40 and one reliable crop or pest setup. |
+| Farming 40+ | Specialize for crop income, pests or contests; work on unique gold medals and Anita cap unlocks in parallel. | Compare net coins, XP and needed materials per full session; avoid upgrades to unused crop tools. |
+
+**Standard acquisition:** Buy only improvements for the current crop or contest target; use actual net prices and resale assumptions.
+
+**Compare upgrades:** If 240,000 repeatable XP is gained in 20 minutes, the observed rate is 720,000 XP/hour. Compare against the same crop and buffs; exclude one-off visitor rewards from crop-only rate. This is a hypothetical calculation, not a measured game rate. Record crop, tool and armor, Wisdom/Fortune, pest downtime, net proceeds and costs.
 
 ## Quick start — what should I do next?
 
@@ -15,22 +30,6 @@ Find your first unfinished milestone below. If you are below Farming 40, priorit
 ## Activity guides
 
 See the [Farming activity index](../activities/) for dedicated how-to guides covering contests, pests, Greenhouse, feasts, visitors, DNA, chips, plots, crop farming, XP and profit.
-
-## Contents
-
-- [Progression roadmap](#progression-roadmap)
-- [Garden unlocks](#garden-unlocks)
-- [Early farming](#stages-02--establish-the-garden)
-- [Greenhouse](#stage-3--greenhouse-and-beth)
-- [Farming XP](#stage-4--farming-2040)
-- [Tools](#tool-progression)
-- [Armor, equipment and pets](#armor-equipment-and-pets)
-- [Pests](#stage-5--pest-progression)
-- [Advanced Garden](#stage-6--advanced-garden-progression)
-- [Contests and Farming 60](#stage-7--contests-and-farming-60)
-- [Money-making](#stage-8--choose-a-money-making-method)
-- [Endgame optimization](#endgame-optimization)
-- [Sources](#sources)
 
 ## Progression roadmap
 
@@ -555,7 +554,7 @@ A single strong Helianthus set is the sensible default before buying duplicate h
 | Old fixed crop profit rankings | Compare current price and full-session yield |
 | Old passive mutation income estimates | August 2026 balance changes invalidate historical rates |
 
-## Sources
+## Sources and verification
 
 Research accessed December 15, 2026. Official release notes take precedence for changes; wiki pages establish mechanics; creator material informs practical priorities. No video transcript was inspected; the creator's published written version was used.
 

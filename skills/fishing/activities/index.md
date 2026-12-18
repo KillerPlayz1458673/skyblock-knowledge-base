@@ -1,9 +1,18 @@
 ---
 title: Fishing Activity Guides
 permalink: /skills/fishing/activities/
+guide_type: "Guide index"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Fishing Activity Guides
+
+## Guide selection
+
+| Start here | Next checkpoint |
+|---|---|
+| Choose water or lava by unlocked location; select trophies, frogs, treasure, Bestiary or event guides by target reward. | Use a separate catch setup when the goal changes. |
 
 Choose the objective rather than a single universal fishing build. These guides supplement [Normal progression](../normal/) and [Ironman progression](../ironman/).
 
@@ -25,4 +34,6 @@ Choose the objective rather than a single universal fishing build. These guides 
 
 Check /scg, item requirements and effective stats at the target location. Bring the correct rod, appropriate hook, line, sinker, bait, pet, combat gear and inventory space. Avoid spending on stats already capped. Compare timed sessions; rare drops are not guaranteed income.
 
-Sources: [0.28 patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/), [community fishing guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Fishing_Guide), [Asxent progression](https://asxent.gg/guides/fishing/fishing-progression) and [trophy guide](https://asxent.gg/guides/fishing/trophy-fishing). Reviewed December 15, 2026; no in-game testing.
+## Sources and verification
+
+[0.28 patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/), [community fishing guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Fishing_Guide), [Asxent progression](https://asxent.gg/guides/fishing/fishing-progression) and [trophy guide](https://asxent.gg/guides/fishing/trophy-fishing). Reviewed December 15, 2026; no in-game testing.

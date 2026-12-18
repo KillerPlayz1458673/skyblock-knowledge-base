@@ -1,11 +1,20 @@
 ---
 title: "Hunting Fortune"
 permalink: /skills/hunting/activities/hunting-fortune/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Hunting Fortune
 
 Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Improve tool, cloak and applicable attribute/zone bonuses for target shards. | Compare base catches and total shards separately; Hunting Wisdom scales XP, not shard quantity directly. |
 
 [Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
 
@@ -24,7 +33,7 @@ Expected ordinary shards per successful single-base-shard hunt = 1 + fortune/100
 
 Ironman: invest Forest Whispers into Hunter's Luck and build cloak through attribute stacks. Main: buy only the next efficient attribute tier.
 
-## References
+## Sources and verification
 - [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune)
 - [David%27s Cloak](https://hypixelskyblock.minecraft.wiki/w/David%27s_Cloak)
 - [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)

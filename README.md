@@ -155,3 +155,9 @@ Open **Upgrade planner** in navigation or use **Add to upgrade planner** from an
 Targets, inventory and route choices are saved in browser localStorage under `atlas-upgrade-planner-v1`; there is no new server-side persistence, account integration or cross-device sync. This is a planning tool, not an automatic inventory reader or a cheapest-route optimizer. Missing data and cyclic recipes remain flagged; price and time estimates may be partial.
 
 Test from the repository root with `node --test tests/test_upgrade_planner.mjs tests/test_material_calculator.mjs tests/test_recipe_math.mjs tests/test_daily_tracker.mjs`. After deployment, add two equipment targets from different item pages, change quantities, mark a material owned and reload the planner to verify persistence.
+
+### Phase 2 guide corpus revision (2026-12-17)
+
+The 100 in-scope skill, activity, Slayer, account-system and index pages now follow a common editorial format with profile-aware progression and measurable checkpoints. The two master drafts received a cross-skill dependency matrix. The existing nine Dungeon guides were preserved. The [roadmap](ROADMAP.md), [guide standard](docs/GUIDE-STANDARD.md) and [revision audit](audits/phase-2-revision-2026-12-17.md) record current scope, targeted source checks and remaining empirical/mechanical validation. This is a content revision, not an assertion of exhaustive game-fact validation or measured optimum rates.
+
+The deployed catalog should contain 111 guides and two audit pages after installation. API version stays 0.5.2. Run `python -m unittest discover -s tests -p test_phase2_guides.py -v` with the backend requirements installed. Use the established installer for the new content snapshot and verify the catalog, item references and rendered guides on the VM.

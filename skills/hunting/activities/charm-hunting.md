@@ -1,11 +1,20 @@
 ---
 title: "Charm hunting"
 permalink: /skills/hunting/activities/charm-hunting/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Charm hunting
 
 Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Choose eligible charm targets and required tool; preserve rare inputs for useful shards. | Record successful charms, XP and shards per session, excluding one-time milestones. |
 
 [Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
 
@@ -13,7 +22,7 @@ Use salts with a normal lethal combat build, not a Huntaxe or Black Hole. Select
 
 Main: compare cost of salts against value of drops and XP. Ironman: reserve salts for mobs unavailable by other methods or simultaneous combat progression. Record kills, shards and salt consumption over a full buff.
 
-## References
+## Sources and verification
 - [Salts](https://hypixelskyblock.minecraft.wiki/w/Salts)
 - [Charm Chance](https://hypixelskyblock.minecraft.wiki/w/Charm_Chance)
 - [Hunting](https://hypixelskyblock.minecraft.wiki/w/Hunting)

@@ -1,19 +1,36 @@
 ---
 title: Combat Progression
 permalink: /skills/combat/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
-# Combat Progression — Normal
+# Combat Progression — Standard
 
 > Version 1.0 — 2026-12-15 | Normal profile
 > [Ironman route](../ironman/)
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Early access | Finish early combat equipment and End access; build healing, reliable damage and accessories together. | Kills are sustainable without repeated deaths. |
+| Slayer or dungeon entry | Pick the next actual unlock; consult the dedicated boss/floor guide and prepare its mechanics-specific setup. | Repeatable clears at current tier before spending on higher-tier gear. |
+| Advanced | Compare training routes including downtime, Bestiary milestones and relevant permanent upgrades. | Use successful clears per hour, repeatable XP and net cost; avoid purchasing armor before tier requirements. |
+
+**Standard acquisition:** Keep a fee and consumable reserve; compare gear by successful clears rather than nominal damage.
+
+**Compare upgrades:** If six successful quests each give 500 Slayer XP over 30 elapsed minutes, the observed rate is 6,000 Slayer XP/hour. A 12,000 XP deficit needs 2 hours at that rate, plus any distinct prerequisite. This is a hypothetical calculation, not a measured game rate. Record spawn time, combat time, kills, deaths, tier XP, fees, consumables, and repeatable vs milestone XP.
+
+**December 15 hotfix:** Maddox’s displayed base-drop information received a correction. Use eligible boss drops and the current menu rather than an older tooltip screenshot. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
 
 ## Quick start
 
 Reach Combat 12, acquire Void Sword and eight Ender pieces, then build accessories, healing and mobility. Choose one main damage route; unlock the Crimson Isle at 22 and continue efficient training and Bestiary alongside gear progression.
 
 ## Scope
-General overworld combat, skill XP, gear and account-wide improvements. Dungeon floors, Slayer boss strategies and optimal activity-specific loadouts belong in future dedicated guides. Recommendations are not hard requirements unless explicitly marked.
+General overworld combat, skill XP, gear and account-wide improvements. Use the existing dedicated Dungeon and Slayer guides for encounter-specific loadouts and mechanics. Recommendations are not hard requirements unless explicitly marked.
 
 ## Milestones
 | Combat | Cumulative XP | Unlock / objective |
@@ -127,7 +144,9 @@ The August 25, 2026 balancing change recorded on the mob wiki pages raised regul
 | 600 regular Zealots | 65,400 | 98,100 |
 | 400 Bruisers | 68,800 | 103,200 |
 
-Sources: [Zealot](https://hypixelskyblock.minecraft.wiki/w/Zealot), [Zealot Bruiser](https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser), [October update](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6).
+## Sources and verification
+
+[Zealot](https://hypixelskyblock.minecraft.wiki/w/Zealot), [Zealot Bruiser](https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser), [October update](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6).
 
 ### Troubleshooting your build
 
@@ -177,7 +196,9 @@ Apply accessible ordinary enchants before recombobulators, premium ultimate ench
 ### Healing and movement
 Obtain Aspect of the End early for movement; reserve mana for healing. Wand of Healing (Zombie Slayer I) and Radiant Power Orb (Wolf Slayer II) are accessible starter support items, not mandatory for every activity. The 2026 healing overhaul changed wands and orbs: the Wand of Healing currently heals 60 HP/s for 5 seconds, and Radiant provides flat healing and Health Regen rather than its historical percentage-based heal. Radiant also has a Vitality cost. Read the current tooltip before budgeting mana or relying on old boss guides. Upgrade only when survival is limiting progress.
 
-Sources: [Powers](https://hypixelskyblock.minecraft.wiki/w/Accessory_Powers), [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets), [Lion](https://hypixelskyblock.minecraft.wiki/w/Lion_Pet), [Reforging guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Reforging_Guide), [Enchantments](https://hypixelskyblock.minecraft.wiki/w/Enchantments), [Sharpness](https://hypixelskyblock.minecraft.wiki/w/Sharpness), [Wand of Healing](https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing), [Radiant Power Orb](https://hypixelskyblock.minecraft.wiki/w/Radiant_Power_Orb).
+## Sources and verification
+
+[Powers](https://hypixelskyblock.minecraft.wiki/w/Accessory_Powers), [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets), [Lion](https://hypixelskyblock.minecraft.wiki/w/Lion_Pet), [Reforging guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Reforging_Guide), [Enchantments](https://hypixelskyblock.minecraft.wiki/w/Enchantments), [Sharpness](https://hypixelskyblock.minecraft.wiki/w/Sharpness), [Wand of Healing](https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing), [Radiant Power Orb](https://hypixelskyblock.minecraft.wiki/w/Radiant_Power_Orb).
 
 ## Equipment progression by slot
 Keep the eight-piece Ender setup while using Void Sword in The End. Outside The End, replace individual slots when the new piece solves a real problem; there is no mandatory four-piece Molten upgrade.
@@ -193,7 +214,9 @@ Rift Necklace scales with secured Timecharms (eight in total); David's Cloak sca
 
 For equipment reforges compare available Strength/Crit Damage options for physical attacks, Intelligence options for magic, and defensive options when dying. Do not spend premium reforge stones on temporary gear unless the improvement unlocks a valuable activity.
 
-Sources: [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment), [Timecharms](https://hypixelskyblock.minecraft.wiki/w/Timecharm), [Hunting milestones](https://hypixelskyblock.minecraft.wiki/w/Hunting_Milestones), [Mycelium collection](https://hypixelskyblock.minecraft.wiki/w/Mycelium), [community equipment discussion, May 2026](https://hypixel.net/threads/question-about-equipment-progression.6100467/), [overworld equipment discussion, June 2026](https://hypixel.net/threads/best-equipment-out-of-dungeons.6116340/). Community opinions are candidates, not universal best-in-slot proofs.
+## Sources and verification
+
+[Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment), [Timecharms](https://hypixelskyblock.minecraft.wiki/w/Timecharm), [Hunting milestones](https://hypixelskyblock.minecraft.wiki/w/Hunting_Milestones), [Mycelium collection](https://hypixelskyblock.minecraft.wiki/w/Mycelium), [community equipment discussion, May 2026](https://hypixel.net/threads/question-about-equipment-progression.6100467/), [overworld equipment discussion, June 2026](https://hypixel.net/threads/best-equipment-out-of-dungeons.6116340/). Community opinions are candidates, not universal best-in-slot proofs.
 
 ## Bestiary route and claim strategy
 Open the Bestiary and compare remaining kills to the next family tier. Different families have different brackets, so avoid applying a universal kill count. Prioritize many inexpensive tiers over completing one long family. Each aggregate milestone adds health; every fifth milestone awards Combat XP and every tenth awards SkyBlock XP. Rewards can accumulate before claiming.
@@ -223,7 +246,7 @@ Evaluate each purchase or grind using a repeatable baseline: same target, pet, b
 ### Normal equipment priorities
 Compare current auction listings for tradeable pieces with the opportunity cost of accessories or healing. Rift and Hunting progression cannot be replaced by merely purchasing a stat upgrade. Buy a single affordable filler rather than all four Molten pieces by default. Check use gates and whether a listing already has useful upgrades.
 
-## References and verification status
+## Sources and verification
 - [Combat skill](https://hypixelskyblock.minecraft.wiki/w/Combat) — unlocks, XP and Warrior bonus.
 - [Armor guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Armor_Guide), [Melee guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Melee_Weapon_Guide), [Ranged guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Ranged_Weapon_Guide) — candidate equipment paths.
 - [Lone Adventurer](https://hypixelskyblock.minecraft.wiki/w/Lone_Adventurer), [Bestiary](https://hypixelskyblock.minecraft.wiki/w/Bestiary), [Combat Wisdom](https://hypixelskyblock.minecraft.wiki/w/Combat_Wisdom).

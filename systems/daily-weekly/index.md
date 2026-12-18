@@ -1,11 +1,20 @@
 ---
 title: Daily and Weekly Activities
 permalink: /systems/daily-weekly/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Daily and Weekly Activities
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Prioritize unlocked time-limited allowances that advance a current milestone; skip low-value chores. | Record completion by actual in-game reset or cooldown; distinguish manual dashboard midnight. |
 
 [All system guides](../index.md)
 
@@ -41,7 +50,7 @@ Experimentation Table unlocks at Enchanting X. Separate actual daily resets from
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table)
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Periodic_Tasks)

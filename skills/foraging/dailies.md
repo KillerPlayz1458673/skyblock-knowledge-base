@@ -1,11 +1,20 @@
 ---
 title: Daily Foraging Routine
 permalink: /skills/foraging/dailies/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Daily Foraging Routine
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Claim accessible time-limited gifts, hives and contest opportunities before a repeatable grind. | Track available rewards per day, not a universal midnight game reset. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -22,6 +31,8 @@ Use first 250 gifts with relevant Early Bird and 250 Gifts perks active. Fit hiv
 ## Weekly review
 Compare actual Sweep, Fortune, whispers and material deficits. Reallocate HOTF only if needed. Ironman reserve rare rewards; normal calculate net profit before shopping. No fixed reset timezone assumed; use live counters.
 
-Sources: [periodic tasks](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Periodic_Tasks), [contests](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests), [hives](https://hypixelskyblock.minecraft.wiki/w/Honeyhives).
+## Sources and verification
+
+[periodic tasks](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Periodic_Tasks), [contests](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests), [hives](https://hypixelskyblock.minecraft.wiki/w/Honeyhives).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

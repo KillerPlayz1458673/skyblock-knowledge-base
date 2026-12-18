@@ -1,11 +1,20 @@
 ---
 title: "Farming Fortune and Profit Optimization"
 permalink: /skills/farming/activities/fortune-and-profit/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Farming Fortune and Profit Optimization
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Choose active crops, pests or event income and optimize the corresponding stats. | Compare realized net coins/hour or target materials; compute marginal payback before buying. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -27,7 +36,7 @@ Crop Fortune applies to a specific crop; Farming Fortune applies broadly; Wisdom
 | Visitors | Cost per XP/currency rather than presumed profit |
 Run three 20-minute sessions per comparable active method. Record actual sales after fees, expenses, gear, buffs and event state. Net coins/hour = (sales minus costs) × 60 / minutes. Upgrade payback = net upgrade cost / incremental net hourly income. A 30m upgrade adding 500k/hour takes 60 hours to repay, illustrative only.
 Normal: compare Bazaar and NPC realized prices; no fixed crop ranking is evergreen. Ironman: use NPC proceeds and retain progression materials; track time saved collecting needed items separately from coin income.
-## Sources
+## Sources and verification
 - [Farming Fortune](https://hypixelskyblock.minecraft.wiki/w/Farming_Fortune)
 - [Farming tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Farming_Guide)
 - [Creator progression](https://asxent.gg/guides/farming/farming-progression)

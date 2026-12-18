@@ -1,11 +1,20 @@
 ---
 title: Economy
 permalink: /systems/economy/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Economy
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Establish one sustainable income route and retain working capital before buying luxury gear. | Use net realized coins/hour after fees and consumables; keep Ironman NPC coins separate from material value. |
 
 [All system guides](../index.md)
 
@@ -39,7 +48,7 @@ Reliable repeatable method, reserve for next objective, measured net rates, a re
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Tutorial:Tips and Tricks](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Tips_and_Tricks)
 - [Tutorial:Farming Guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Farming_Guide)

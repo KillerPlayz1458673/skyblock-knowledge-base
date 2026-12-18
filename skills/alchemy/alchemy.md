@@ -1,11 +1,26 @@
 ---
 title: "Alchemy Progression"
 permalink: /skills/alchemy/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
-# Alchemy progression — Main profile
+# Alchemy progression — Standard
 
 Research baseline: December 15, 2026. Version 1.0. Level ranges are planning checkpoints, not recipe gates.
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Before bulk brewing | Test three bottles using a useful ingredient; measure actual XP when collecting. | Correct potion, collection XP and sale value confirmed. |
+| Repeatable batches | Choose ingredient by net cost or self-gathering time per usable XP; prepare bottles, wart and storage. | Enough materials and active Wisdom for next level target. |
+| Completion | Allocate brewing to the remaining XP deficit, with pet leveling as a separate benefit; stop skill-only spending at cap. | Remaining XP divided by tested XP per three-bottle batch, rounded up. |
+
+**Standard acquisition:** Calculate batch cost net of realizable sale proceeds; compare ingredient prices before committing to a large order.
+
+**Compare upgrades:** If three collected bottles give 60,000 XP in a test, a 300,000 XP deficit needs five identical batches (15 bottles), excluding any separately measured intermediate XP. This is a hypothetical calculation, not a measured game rate. Record ingredient, three-bottle XP, active Wisdom, claim behavior, ingredient cost or gathering time, sale recovery and leftovers.
 
 ## Quick route
 
@@ -55,7 +70,7 @@ Pet prices, rarity-upgrade costs and resale demand vary. Do not promise profitab
 - [ ] Track remaining XP rather than blindly buying a fixed number of stacks.
 - [ ] Claim level 50 and stop unnecessary skill spending.
 
-## Sources and related guides
+## Sources and verification
 
 - [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy)
 - [God Potion](https://hypixelskyblock.minecraft.wiki/w/God_Potion)

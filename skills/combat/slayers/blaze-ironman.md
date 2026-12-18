@@ -1,11 +1,24 @@
 ---
 title: Blaze Slayer — Inferno Demonlord — Ironman
 permalink: /skills/combat/slayers/blaze-ironman/
+guide_type: "Slayer"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
 
 # Blaze Slayer — Inferno Demonlord — Ironman
 
 > Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Ironman profile
+
+## Boss progression priorities
+
+| Priority | Readiness check |
+|---|---|
+| Meet entry requirements; learn attunement switches and demon phase mechanics with appropriate daggers. | Clear cycles, phase failures and fees; prioritize reliable survival over sheet DPS. |
+
+**Ironman acquisition:** Reserve boss drops and complete recipe/collection gates; budget NPC coins or Motes for repeated quests.
+
+For a fair tier comparison, record at least three full sessions: total time, successful quests, failed fees, consumables and earned Slayer XP. Compare median XP/hour and net cost; never infer guaranteed drops from a small sample.
 
 [Ironman Combat]({{ site.baseurl }}/skills/combat/ironman/) · [Switch to Normal]({{ site.baseurl }}/skills/combat/slayers/blaze/)
 
@@ -65,7 +78,7 @@ If the RNG Meter is available for this Slayer, set it only to an eligible desire
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
 
-## Sources and maintenance
+## Sources and verification
 
 - [Boss mechanics and drop table](https://hypixelskyblock.minecraft.wiki/w/Inferno_Demonlord)
 - [Slayer levels and recipes](https://hypixelskyblock.minecraft.wiki/w/Blaze_Slayer)

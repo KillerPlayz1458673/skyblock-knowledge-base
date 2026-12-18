@@ -1,11 +1,24 @@
 ---
 title: Enderman Slayer — Voidgloom Seraph — Normal
 permalink: /skills/combat/slayers/enderman/
+guide_type: "Slayer"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
-# Enderman Slayer — Voidgloom Seraph — Normal
+# Enderman Slayer — Voidgloom Seraph — Standard
 
 > Version 1.2 — 2026-12-15 | SkyBlock 0.28 | Normal profile
+
+## Boss progression priorities
+
+| Priority | Readiness check |
+|---|---|
+| Fix hitshield handling, glyphs and healing before replacing damage gear; unlock the next Final Destination/katana step. | Successful cycles including shield phases; do not advance on one lucky clear. |
+
+**Standard acquisition:** Maintain coins or Motes for fees; compare purchase cost and actual eligibility before upgrading.
+
+For a fair tier comparison, record at least three full sessions: total time, successful quests, failed fees, consumables and earned Slayer XP. Compare median XP/hour and net cost; never infer guaranteed drops from a small sample.
 
 [Normal Combat]({{ site.baseurl }}/skills/combat/normal/) · [Switch to Ironman]({{ site.baseurl }}/skills/combat/slayers/enderman-ironman/)
 
@@ -67,7 +80,7 @@ If the RNG Meter is available for this Slayer, set it only to an eligible desire
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
 
-## Sources and maintenance
+## Sources and verification
 
 - [Boss mechanics and drop table](https://hypixelskyblock.minecraft.wiki/w/Voidgloom_Seraph)
 - [Slayer levels and recipes](https://hypixelskyblock.minecraft.wiki/w/Enderman_Slayer)

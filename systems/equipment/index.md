@@ -1,11 +1,20 @@
 ---
 title: Equipment
 permalink: /systems/equipment/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Equipment
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Fill missing slots, then specialize accessories/equipment for current activity and actual requirements. | Compare full loadout performance under the same conditions before costly reforges. |
 
 [All system guides](../index.md)
 
@@ -41,7 +50,7 @@ Peony is the current name of Lotus equipment (May 6, 2026). Rift Necklace no lon
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Peony_Set)
 

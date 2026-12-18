@@ -34,6 +34,20 @@ Start at the first incomplete milestone. Activities can overlap; do not max a sk
 - [ ] Start accessory collection and redstone collection for bag capacity.
 - [ ] Complete enchanting tutorial; start experiments once available.
 
+## Cross-skill prerequisites
+
+| Goal | Supporting progression | Check before committing |
+|---|---|---|
+| Early accessories and minion logistics | Redstone and cobblestone collections | Bag capacity, exact recipe collection gate |
+| Efficient mining and Forge | Mining chapters, HOTM, powder and required collections | Unlock the tool and its breaking power; reserve Forge fees/materials |
+| Farming progression | Garden, visitors, Greenhouse and crop collection | Garden and Farming level gates are separate; retain unique contest medals for cap upgrades |
+| Fishing worm and lava routes | Crystal Hollows access/appropriate mining gate for worms; Combat and Fishing access for lava | Check target creature and rod requirements; maintain a reliable kill setup |
+| Hunting and Foraging advancement | Galatea chapters, HOTF, cloak and catch tools | Foraging and Hunting level requirements are not interchangeable |
+| Combat equipment | Accessories, Enchanting, pet and equipment progress; relevant Slayer/dungeon completions | Verify actual use requirement before buying or crafting |
+| Rift and Vampire Slayer | Rift access and zone progression; prior Sven completion | Check Rift-specific gear and remaining Rift Time |
+
+Follow the linked skill guides for the precise applicable gate. This matrix is a dependency check, not a fully validated master route.
+
 ## Parallel progression and spending rules
 
 1. Keep a liquid reserve for ongoing fees and upcoming upgrades.
@@ -79,4 +93,4 @@ Measure active minutes, net coins per hour, XP per hour, unlock dependencies and
 - [Community ultimate guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Ultimate_Guide)
 - [2026 Ironman community guide (WIP)](https://hypixel.net/threads/in-depth-ironman-guide-2026-wip.6100868/)
 
-Community routes are hypotheses, not proof of optimality. Detailed loadouts remain in the skill guides; individual skill and dungeon files are unchanged.
+Community routes are hypotheses, not proof of optimality. Detailed loadouts remain in the skill guides; skill guides have received the Phase 2 structural pass; existing dungeon guides remain unchanged.

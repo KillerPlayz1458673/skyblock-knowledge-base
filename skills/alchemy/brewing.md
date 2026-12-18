@@ -1,11 +1,20 @@
 ---
 title: "Alchemy brewing and optimization"
 permalink: /skills/alchemy/brewing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Bulk brewing and optimization
 
 Research baseline: December 15, 2026. All rates below are planning values, not measured gameplay benchmarks. Test one batch before committing supplies.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Test three-bottle XP and sale recovery for your chosen ingredient before bulk brewing. | Batches = round up remaining XP / observed XP per batch; count ingredient, bottles, wart, and net costs. |
 
 ## Recipe selection
 
@@ -55,7 +64,7 @@ Net batch cost = ingredient + wart (if needed) + three bottles + modifier − to
 
 Time 10–20 stands including filling, waiting, collection and sale. XP/hour = earned XP × 60 / minutes. For Ironman add gathering and processing time; on Main include order fulfillment when relevant. Keep raw inputs and measured rates for future calculators. No universal hourly XP or coin figure is asserted.
 
-## Sources
+## Sources and verification
 
 - [Alchemy skill and XP table](https://hypixelskyblock.minecraft.wiki/w/Alchemy)
 - [Community alchemy tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Alchemy_Guide)

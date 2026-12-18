@@ -1,11 +1,20 @@
 ---
 title: Mining Commissions and HOTM XP
 permalink: /skills/mining/commissions/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Mining Commissions and HOTM XP
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Complete daily bonuses, then compare Dwarven, Hollows and Tunnel loops at unlocked tiers. | HOTM XP per full minute including travel/claim; separate bonus and repeatable samples. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -62,7 +71,7 @@ Calculated scenarios, not observed rates. Include travel, claim, rerouting and b
 For a fixed remaining XP target R within one reward band, n commissions completed per day give daily XP = n × base + 900 × min(n,4). Calendar days ≈ ceiling(R/daily XP); split the calculation if base reward changes. Use the same model for Ironman, but favor parallel recipe materials when the slower route saves more downstream gathering time than it adds now.
 
 
-## Sources
+## Sources and verification
 
 - [Commissions: reward and milestone tables](https://hypixelskyblock.minecraft.wiki/w/Commissions)
 - [Mining tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Mining_Guide)

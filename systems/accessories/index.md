@@ -1,11 +1,22 @@
 ---
 title: Accessory Power
 permalink: /systems/accessories/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Accessory Power
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Collect cheap unique families and bag capacity before expensive tier upgrades; select power and tuning for active build. | Compare incremental Accessory Power and relevant stats per coin or self-gather hour. |
+
+**December 15 hotfix:** the Accessory Bag acquisition hint for Scavenger Talisman was corrected. Check the live family entry rather than a pre-hotfix instruction. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
 
 [All system guides](../index.md)
 
@@ -44,7 +55,7 @@ A complete accessory-by-accessory price-ranked catalogue is not yet validated; t
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Accessories](https://hypixelskyblock.minecraft.wiki/w/Accessories)
 - [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power)

@@ -1,11 +1,20 @@
 ---
 title: Mayors and Events
 permalink: /systems/mayors-events/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Mayors and Events
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Plan around currently active perks and future event opportunities, not an assumed rotating schedule. | Prepare consumables/targets in advance; compare event reward with non-event baseline. |
 
 [All system guides](../index.md)
 
@@ -42,7 +51,7 @@ Confirm live perk and start/end in Calendar, define target reward and quantity, 
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixel.net/threads/hypixel-skyblock-0-27-2-the-minister-update-greenhouse-qol-and-more.6159904/)
 

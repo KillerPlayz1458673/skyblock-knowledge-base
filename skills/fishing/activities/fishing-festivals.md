@@ -1,9 +1,18 @@
 ---
 title: Fishing Festivals and Contests
 permalink: /skills/fishing/activities/fishing-festivals/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Fishing Festivals and Contests
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare shark catch and kill gear plus bait for the desired festival materials. | Record fins/teeth and kills per event including travel; reserve recipe requirements. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -40,7 +49,7 @@ Ironman full combined target for Rod of the Sea, Shark Scale and Ichthyic-to-Gil
 No verified separate ranked fishing contest reward ladder was found in the sources used for this edition. The Hub Fishing Challenge is a permanent progression challenge, not a timed shark contest.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Fishing Festival](https://hypixelskyblock.minecraft.wiki/w/Fishing_Festival)

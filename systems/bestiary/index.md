@@ -1,11 +1,20 @@
 ---
 title: Bestiary
 permalink: /systems/bestiary/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Bestiary
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Prioritize accessible low-kill family tiers and combine them with combat/fishing/hunting goals. | Milestone progress per elapsed session; separate one-time claims from repeatable XP. |
 
 [All system guides](../index.md)
 
@@ -37,7 +46,7 @@ Account for the August 4, 2026 Bestiary rebalance and 0.28 families including Re
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/August_4)
 - [Audit reference](https://skyblockprogress.com/changelog)

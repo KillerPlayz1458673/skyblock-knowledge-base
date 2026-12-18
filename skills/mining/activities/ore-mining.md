@@ -1,11 +1,20 @@
 ---
 title: Ore and Dwarven Metal Mining
 permalink: /skills/mining/ore-mining/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Ore and Dwarven Metal Mining
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Pick ore/metal and route based on the exact recipe deficit or realized sale value. | Measure ore units per minute including movement and fuel; stop when your next craft is funded. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -44,7 +53,7 @@ Pure ore yields and balance have changed; compare the actual current block drops
 
 Reserve enchanted gold blocks, refined Mithril/Titanium, Glacite Jewels and Umber/Tungsten components for drill and Forge recipes. Use remaining NPC-sellable stock as income only after reserving needs. Normal profiles should compare the value of spread armor versus Divan by measured net profit and gear cost.
 
-## Sources
+## Sources and verification
 
 - [Ores and Pure Ores](https://hypixelskyblock.minecraft.wiki/w/Ores)
 - [Dwarven Mines](https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines)

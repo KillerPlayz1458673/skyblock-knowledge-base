@@ -1,9 +1,18 @@
 ---
 title: "Hunting Guides"
 permalink: /skills/hunting/
+guide_type: "Guide index"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Hunting guide collection
+
+## Guide selection
+
+| Start here | Next checkpoint |
+|---|---|
+| Choose profile route, then matching capture method and shard/attribute guide. | Prioritize eligible tools, target attribute and sustainable XP. |
 
 [Main profile]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman]({{ site.baseurl }}/skills/hunting/ironman/)
 

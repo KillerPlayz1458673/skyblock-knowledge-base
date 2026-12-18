@@ -1,11 +1,20 @@
 ---
 title: Collections
 permalink: /systems/collections/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Collections
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Choose next needed recipe, bag or account unlock; allocate minions to slow self-gather deficits. | Track actual collection progress, not purchased stock; confirm live unlock and quantity. |
 
 [All system guides](../index.md)
 
@@ -45,7 +54,7 @@ Filter incomplete collections in the menu, group by location, use a compatible f
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Collections](https://hypixelskyblock.minecraft.wiki/w/Collections)
 - [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions)

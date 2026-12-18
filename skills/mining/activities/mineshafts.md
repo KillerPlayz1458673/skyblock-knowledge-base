@@ -1,11 +1,20 @@
 ---
 title: Glacite Tunnels and Mineshafts
 permalink: /skills/mining/mineshafts/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Glacite Tunnels and Mineshafts
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Enter with cold protection, a suitable drill and enough supplies for the intended shaft target. | Record eligible shafts entered, time outside shafts, corpse keys spent and target loot separately. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -49,7 +58,7 @@ Agree on entry, loot and vein allocation before mining someone else's shaft. Lea
 
 Evaluate gemstone or metal demand, block strength, cold budget and route density. A low-value or slow-breaking shaft can still be worthwhile for corpses, crystals or commissions. For powder-only routes see [Powder Mining](../powder-mining.md); for scraps see [Fossil Excavation](fossil-excavation.md).
 
-## Sources
+## Sources and verification
 
 - [Glacite Mineshafts](https://hypixelskyblock.minecraft.wiki/w/Glacite_Mineshafts)
 - [Frozen Corpses](https://hypixelskyblock.minecraft.wiki/w/Frozen_Corpses)

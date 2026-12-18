@@ -1,12 +1,29 @@
 ---
 title: Ironman Mining Progression
 permalink: /skills/mining/ironman/
+guide_type: "Progression"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
 
 # Ironman Mining Progression
 
 > Version 1.1 — audited progression guide (research edition) | 2026-12-15 | SkyBlock 0.28
 > Standalone Ironman route; self-obtained materials, NPC income and Forge scheduling.
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Chapter or access gate incomplete | Finish Golemforge and Deep Caverns chapters, then commission access. Use chapter gear; postpone luxury drills. | Next island and commission menu accessible. |
+| HOTM below 7 | Claim daily bonuses; compare Dwarven and Hollows commissions using full travel-to-claim time. | HOTM 7 and a working collection/Forge plan. |
+| HOTM 7+ | Build Gemstone then Mithril powder for chosen method; unlock tunnels and progress Glacite powder. | Perks and breaking power match the resource; compare time per commission and material yield before upgrades. |
+
+**Ironman acquisition:** Reserve metals, gemstone mixtures, fuel and Forge inputs; track overlapping Forge waits separately from gathering time.
+
+**Compare upgrades:** If 75,000 powder is earned in 25 elapsed minutes, the observed rate is 180,000/hour; a 540,000 remaining perk budget would take 3 hours at that rate. Track all three powders separately. This is a hypothetical calculation, not a measured game rate. Record powder gained, target resource units, travel/claims, fuel, current HOTM perks and active events.
+
+**December 15 hotfix:** several chapter progression blockers and the Compact interaction on copper were fixed. Reattempt the affected chapter objective if previously stuck. The NPC sale value of Uncommon Mining Growth Boost is now 5,000 coins, so older 10,000-coin assumptions do not apply to this item. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
 
 > For practical builds, routes and reward-specific bonuses for all three powders, see the [Powder Mining how-to guide](../powder/).
 
@@ -24,21 +41,6 @@ permalink: /skills/mining/ironman/
 ## Quick start — what should I do next?
 
 Find your first unfinished stage below. Keep Forge slots active, reserve recipe materials, and take advantage of limited-time Mining Fiestas. At HOTM 7 build powder and gather Nucleus supplies together; at HOTM 10 specialize for NPC coins or account materials. Ironman cannot rely on player trading, Auction House or ordinary Bazaar purchases; check permitted NPC transactions and limits [34].
-
-## Contents
-
-- [Progression roadmap](#progression-roadmap)
-- [Early chapters](#stage-1--golemforge)
-- [Commissions](#stages-35--commission-progression-hotm-17)
-- [Tools](#tool-progression--three-independent-branches)
-- [Armor, equipment and pets](#armor-equipment-and-pet-progression)
-- [Powder](#stage-6--powder-foundation-hotm-7)
-- [Glacite Tunnels](#stages-78--glacite-tunnels-hotm-710)
-- [HOTM loadouts](#hotm-loadouts-and-powder-budgets)
-- [Money-making](#stage-9--choose-a-money-making-method)
-- [Endgame optimization](#endgame-equipment-optimization)
-- [Patch audit](#patch-028-audit-and-practical-readiness-checks)
-- [Sources](#sources)
 
 ## Progression roadmap
 
@@ -595,7 +597,7 @@ Drill upgrade chains preserve existing upgrades per the drill reference [15]. Di
 - NPC price changes: iron ingot 3 coins, emerald 6 coins, lapis 0.5 coins. These are explicit 0.28 changes, not a complete NPC price list. [1]
 - Before a major purchase or craft, check Breaking Power, HOTM/collection requirements, available fuel, slots, and the exact recipe in-game. Never require a rare pet, Alloy or all twenty chambers just to begin commissions.
 
-## Sources
+## Sources and verification
 
 1. [Hypixel 0.28 release notes (Dec 8, 2026)](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/) — authoritative for changed early unlocks.
 2. [Asxent — Mining progression](https://asxent.gg/guides/mining/mining-progression) — practical pre-remaster route; early-game details may be obsolete.

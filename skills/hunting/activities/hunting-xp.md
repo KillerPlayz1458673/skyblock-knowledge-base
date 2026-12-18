@@ -1,11 +1,20 @@
 ---
 title: "Hunting XP"
 permalink: /skills/hunting/activities/hunting-xp/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Hunting XP
 
 Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Compare eligible repeatable capture, Safari and fusion routes on equal time and inputs. | Track XP per full session, per ticket or per material batch; use actual Wisdom. |
 
 [Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
 
@@ -20,7 +29,7 @@ Ordinary base XP per shard by rarity: 75/150/300/500/1000. Ghosts and Glacite Wa
 ## Benchmark worksheet
 Record starting and ending XP, total elapsed minutes, shards, consumable cost, tickets and deaths. XP/hour = 60 × XP gained / minutes. For Safari also record XP/ticket; for Ironman fusion count gathering time; for main fusion count net costs. Repeat three samples per method and compare median rates. No measured in-game rates are claimed here.
 
-## References
+## Sources and verification
 - [Hunting](https://hypixelskyblock.minecraft.wiki/w/Hunting)
 - [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)
 - [Hunting Wisdom](https://hypixelskyblock.minecraft.wiki/w/Hunting_Wisdom)

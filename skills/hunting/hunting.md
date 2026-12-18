@@ -1,11 +1,26 @@
 ---
 title: "Hunting Progression"
 permalink: /skills/hunting/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
-# Hunting progression — Main profile
+# Hunting progression — Standard
 
 Research baseline: December 15, 2026. Version 1.0; post-0.27.2 mechanics. Recommendations are progression priorities, not mandatory level gates.
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Entry | Claim cloak and start eligible forest/water catches; place available traps and level the matching hunting tool. | Repeatable catch route and target shard family identified. |
+| Attribute and Safari unlocks | Progress Hunting and HOTF together; obtain Safari access and tickets when eligible; prioritize relevant attributes rather than all expensive shards. | Target attribute tier usable, cloak/belt milestones advancing. |
+| Advanced | Compare repeatable catches, Safari and fusion; choose by XP, target shards and costs, not rarity alone. | Compare XP per full session, shard surplus and ticket costs; separate one-time milestones. |
+
+**Standard acquisition:** Compare shard buys/fusion costs with measured captures; purchased shards improve attributes, not ordinary hunting XP.
+
+**Compare upgrades:** If 18,000 Hunting XP is earned in 15 minutes, that is 72,000 XP/hour. Compare capture and fusion only after counting gathering, purchase cost and travel. This is a hypothetical calculation, not a measured game rate. Record target, tool, zone, rarity, Fortune/Wisdom, catches, shards, tickets, consumables and time.
 
 ## Quick route
 
@@ -122,7 +137,7 @@ Compare finished-tool Auction House prices against incremental crafting costs. B
 - [Hunting Fortune]({{ site.baseurl }}/skills/hunting/activities/hunting-fortune/)
 - [Hunting XP]({{ site.baseurl }}/skills/hunting/activities/hunting-xp/)
 
-## Sources and maintenance
+## Sources and verification
 
 - [Hunting mechanics and XP](https://hypixelskyblock.minecraft.wiki/w/Hunting)
 - [Tool progression](https://hypixelskyblock.minecraft.wiki/w/Hunting_Toolkit)

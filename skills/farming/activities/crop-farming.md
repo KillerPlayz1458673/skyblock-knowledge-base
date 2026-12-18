@@ -1,11 +1,20 @@
 ---
 title: "Crop Farming and Farm Building"
 permalink: /skills/farming/activities/crop-farming/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Crop Farming and Farm Building
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Use a matching tool and farm that can replenish during a continuous route. | Track eligible harvested blocks, crop units and downtime per elapsed minute. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -31,7 +40,7 @@ Measure one full lap, missed crops and maturity at return. Aim toward 20 crop bl
 Mk. I → II at tool level 15 → III at 30; level 40 requires 16.922m cumulative tool XP, level 50 49.722m and ten Overclockers. Apply compatible Harvesting, Turbo, Cultivating and Dedication; compare Bountiful income vs Blessed XP. Avoid costly modifiers on a tool you will rarely use.
 ## Loadouts
 Starter: Farmhand through Tater, gardening tools, Rabbit for XP. Established: Cropie/Squash/Fermento, matching tools, Blossom and Elephant/Cow. Advanced: Helianthus, Rooted equipment and optimized chips. Ironman must farm armor-chain materials in order; normal can buy missing materials.
-## Sources
+## Sources and verification
 - [Farming tools](https://hypixelskyblock.minecraft.wiki/w/Farming_Tools)
 - [Garden](https://hypixelskyblock.minecraft.wiki/w/The_Garden)
 - [Farming tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Farming_Guide)

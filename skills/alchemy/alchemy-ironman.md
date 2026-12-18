@@ -1,11 +1,26 @@
 ---
 title: "Alchemy Progression — Ironman"
 permalink: /skills/alchemy/ironman/
+guide_type: "Progression"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
 
 # Alchemy progression — Ironman
 
 Research baseline: December 15, 2026. Version 1.0. Optimize total gathering plus brewing time, not Bazaar prices.
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Before bulk brewing | Test three bottles using a useful ingredient; measure actual XP when collecting. | Correct potion, collection XP and sale value confirmed. |
+| Repeatable batches | Choose ingredient by net cost or self-gathering time per usable XP; prepare bottles, wart and storage. | Enough materials and active Wisdom for next level target. |
+| Completion | Allocate brewing to the remaining XP deficit, with pet leveling as a separate benefit; stop skill-only spending at cap. | Remaining XP divided by tested XP per three-bottle batch, rounded up. |
+
+**Ironman acquisition:** Measure gathering hours for ingredients, reserve other progression materials and include NPC cash recovery.
+
+**Compare upgrades:** If three collected bottles give 60,000 XP in a test, a 300,000 XP deficit needs five identical batches (15 bottles), excluding any separately measured intermediate XP. This is a hypothetical calculation, not a measured game rate. Record ingredient, three-bottle XP, active Wisdom, claim behavior, ingredient cost or gathering time, sale recovery and leftovers.
 
 ## Quick route
 
@@ -56,7 +71,7 @@ Follow the [shared brewing guide]({{ site.baseurl }}/skills/alchemy/brewing/) fo
 - [ ] Confirm active Wisdom and event XP on a test batch.
 - [ ] Recalculate after each stockpile and finish Alchemy 50.
 
-## Sources
+## Sources and verification
 
 - [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy)
 - [Community tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Alchemy_Guide)

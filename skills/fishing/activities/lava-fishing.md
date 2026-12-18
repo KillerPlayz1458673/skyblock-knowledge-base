@@ -1,9 +1,18 @@
 ---
 title: Lava Fishing
 permalink: /skills/fishing/activities/lava-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Lava Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Meet lava rod and region gates; fix mob kill reliability before optimizing the speed cap. | Measure Fishing XP, catches and deaths; preserve Magmafish for the next rod/armor craft. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -54,7 +63,7 @@ Ordinary Crimson Isle sea creatures and magmafish; trophy fishing uses a differe
 Magma Rod: 10 Silver Magmafish; Inferno: previous rod +16 Gold; Hellfire: previous rod +80 Gold. Reserve fragments for full armor and necklace (29 Thunder or Magma Lord fragments each) before stars. Ironman: keep both armor sets, collect Heavy Pearls in parallel, reserve Lava Shells for equipment, and do not sacrifice functional gear to chase an expensive marginal stat.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Sea Creature Guide](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Guide)

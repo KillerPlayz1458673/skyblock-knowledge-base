@@ -6,7 +6,7 @@ This file is the project backlog and decision log. The goal is a progression-fir
 
 ## How to use this roadmap
 
-- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. The next task is **P2-01: Mining progression validation**.
+- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. The next task is **P2-01: Mining progression validation — remaining mechanics and benchmark evidence**, then P2-02 and the other P2 validation tasks. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
 - Keep stable IDs. Add new tasks here before starting them; record scope changes and deferred work instead of dropping them.
 - Statuses: **Done** = implementation delivered; **Partial** = implemented or written but scope/validation incomplete; **Planned** = not started or not established; **Deferred** = intentionally postponed. **Done** does not imply every game fact or deployment was independently verified.
 - Treat a written guide, imported item record, working calculator and verified game mechanic as separate milestones.
@@ -56,9 +56,11 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
 
+**2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced.
+
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
-| P2-01 | Mining: Standard and Ironman | Partial — NEXT | Audit gear milestones, HotM requirements, tools/drills, powder paths, activity routes and relevant perk trees. Validate early/mid/late game choices, unlock gates, upgrades, stat breakpoints, realistic XP/profit assumptions and Ironman acquisition. Link exact items and activity guides. |
+| P2-01 | Mining: Standard and Ironman | Partial — editorial pass done; NEXT verification | Audit gear milestones, HotM requirements, tools/drills, powder paths, activity routes and relevant perk trees. Validate early/mid/late game choices, unlock gates, upgrades, stat breakpoints, realistic XP/profit assumptions and Ironman acquisition. Link exact items and activity guides. |
 | P2-02 | Mining activity guides | Partial | Validate powder methods, commission paths, gemstone/ore activities, relevant mineshaft and other supported methods; indicate prerequisites and alternatives. Separate measured rates from estimates. |
 | P2-03 | Farming: Standard and Ironman | Partial | Verify Garden progression, equipment milestones, crops, contests, visitors, pests, fortune, costs and activity-specific paths; quantify rates with assumptions. |
 | P2-04 | Fishing: Standard and Ironman | Partial | Validate fishing equipment, water/lava routes, trophies, contests, sea creatures, requirements and rates by progression bracket. |
@@ -68,7 +70,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | P2-08 | Alchemy | Partial | Verify brewing routes, ingredient costs, XP calculations, and Ironman alternatives. |
 | P2-09 | Combat and Slayer guides | Partial | Validate practical gear/loadouts, boss tier readiness, slayer progression, actual requirements versus suggested thresholds, cost/rates, Standard/Ironman alternatives and item links. |
 | P2-10 | Account-wide systems | Partial | Revisit accessories/Magical Power, pets, equipment, minions, economy, SkyBlock Levels, collections, Bestiary, Museum, Rift, mayors/events and recurring activities. Add milestone targets, requirements, tradeoffs and cross-skill effects. |
-| P2-11 | Cross-skill and progression consistency pass | Planned | Ensure later guides do not assume gear or levels unavailable on the recommended earlier path. Audit duplicated/contradictory advice and terminology. |
+| P2-11 | Cross-skill and progression consistency pass | Partial | Ensure later guides do not assume gear or levels unavailable on the recommended earlier path. Audit duplicated/contradictory advice and terminology. |
 
 **Definition of a completed guide (all six gates):**
 
@@ -176,13 +178,14 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | 2026-12-16 | Self-hosted wiki and data integration developed, including NEU supplement, item audit, artwork, expandable recipes and acquisition links. |
 | 2026-12-17 | Owner requested homepage daily tracker and then skipped server-side tracker storage in favor of calculations. v0.5.1 materials calculator and v0.5.2 browser-local upgrade planner shipped. |
 | 2026-12-17 | Owner flagged roadmap drift. Establish this living roadmap and resume the original progression/data objectives before further dashboard expansion. |
+| 2026-12-17 | Owner approved the full Phase 2 revision. All 100 in-scope pages structurally revised, two master drafts reconciled, selected patch/mechanics checked and corpus tests added. Empirical and exhaustive fact verification remains open; no dashboard expansion. |
 
-### Immediate next task: P2-01
+### Immediate next task: P2-01 remaining verification
 
-1. Inspect the current Standard and Ironman Mining guides and associated source/audit notes in the repository.
-2. Build a specific gap checklist against the six guide-quality gates, including current patch, equipment requirements, upgrade breakpoints and activity/route ordering.
-3. Verify current mechanics and formulas from reliable sources; flag conflicts and uncertain rates instead of estimating them as fact.
-4. Update both guides with concise ordered, item-linked milestones and evidence; validate math, references and presentation.
-5. Record findings, tests, exact commits, outstanding issues and the next unfinished task in this file.
+1. Use the Phase 2 revision audit's per-guide status and common format; the structural revision already covers both profiles and Mining activities.
+2. Verify remaining actual mining tool/armor unlocks, thresholds, full token-valid HOTM builds, exact costs and applicable powder sources, resolving conflicting records.
+3. Obtain comparable live-session measurements or source-backed reproducible benchmark evidence for sustainable commission, powder and ore/gemstone routes. No invented rates.
+4. Validate the item links and artwork in the deployed instance and compare Ironman self-acquisition with Standard routes.
+5. Record source evidence, tests and open gaps before closing P2-01; move to P2-02 only when the six applicable gates are evidenced.
 
-**No application-version bump or server deployment is necessary for creating this roadmap alone.** It does not change app behavior. Any new content/code release must still go through the established installer and post-deployment checks.
+The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.

@@ -1,9 +1,18 @@
 ---
 title: Treasure Fishing
 permalink: /skills/fishing/activities/treasure-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Treasure Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Choose a treasure pool and relevant stat modifiers rather than using a sea-creature XP setup. | Calculate treasure output net of bait, fees and travel; rare jackpots are a separate scenario. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -31,7 +40,7 @@ Bayou for junk and local treasure; Atoll for Lotus and local collections; Jerry 
 Record 20 minutes of catches, treasure quality, bait consumed, saleable drops and rare outcomes separately. Normal: value only realized sales after taxes, not speculative auction listings. Ironman: prioritize missing collection materials and useful unique catches; NPC sell value is secondary. Do not extrapolate a single rare catch into guaranteed hourly income.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Fishing](https://hypixelskyblock.minecraft.wiki/w/Fishing)

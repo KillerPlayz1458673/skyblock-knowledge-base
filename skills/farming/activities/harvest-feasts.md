@@ -1,11 +1,20 @@
 ---
 title: "Harvest Feast and Grand Feast"
 permalink: /skills/farming/activities/harvest-feasts/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Harvest Feast and Grand Feast
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Select a feast objective and matching loadout before event starts. | Record contest/event rewards separately from ordinary crop yield and consumption. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -29,7 +38,7 @@ Starter: matching tool, best usable farming armor, existing Fortune pet. Establi
 5. Reserve Kernels for permanent upgrades and required crafting materials before consumables. Inspect Mason Jar/Feast Flask upgrade paths and the current shop.
 6. Compare net revenue over total event playtime; do not apply event rates to non-event hours.
 Normal: compare realized sale proceeds and the value of spending materials. Ironman: prioritize unique rare materials and permanent unlocks; reserve ingredients before NPC sales.
-## Sources
+## Sources and verification
 - [Harvest Feast](https://hypixelskyblock.minecraft.wiki/w/Harvest_Feast)
 - [Seasoning](https://hypixelskyblock.minecraft.wiki/w/Seasoning)
 - [Rare Crops](https://hypixelskyblock.minecraft.wiki/w/Rare_Crop)

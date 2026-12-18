@@ -1,9 +1,18 @@
 ---
 title: Farming Activities
 permalink: /skills/farming/activities/
+guide_type: "Guide index"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Farming Activities
+
+## Guide selection
+
+| Start here | Next checkpoint |
+|---|---|
+| Start with plot/crop guides, then visitors, Greenhouse and pests; use contests and chips for specific later goals. | Choose the guide tied to your next unlocked Garden objective. |
 
 [Normal progression](../normal/) · [Ironman progression](../ironman/)
 

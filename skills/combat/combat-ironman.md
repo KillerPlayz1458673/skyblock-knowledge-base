@@ -1,12 +1,29 @@
 ---
 title: Combat Progression — Ironman
 permalink: /skills/combat/ironman/
+guide_type: "Progression"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
 
 # Combat Progression — Ironman
 
 > Version 1.0 — 2026-12-15 | Ironman profile
 > [Normal route](../normal/)
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Early access | Finish early combat equipment and End access; build healing, reliable damage and accessories together. | Kills are sustainable without repeated deaths. |
+| Slayer or dungeon entry | Pick the next actual unlock; consult the dedicated boss/floor guide and prepare its mechanics-specific setup. | Repeatable clears at current tier before spending on higher-tier gear. |
+| Advanced | Compare training routes including downtime, Bestiary milestones and relevant permanent upgrades. | Use successful clears per hour, repeatable XP and net cost; avoid purchasing armor before tier requirements. |
+
+**Ironman acquisition:** Route collection and Slayer prerequisites before crafting gear; reserve cash for fees and materials for next unlock.
+
+**Compare upgrades:** If six successful quests each give 500 Slayer XP over 30 elapsed minutes, the observed rate is 6,000 Slayer XP/hour. A 12,000 XP deficit needs 2 hours at that rate, plus any distinct prerequisite. This is a hypothetical calculation, not a measured game rate. Record spawn time, combat time, kills, deaths, tier XP, fees, consumables, and repeatable vs milestone XP.
+
+**December 15 hotfix:** Maddox’s displayed base-drop information received a correction. Use eligible boss drops and the current menu rather than an older tooltip screenshot. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
 
 ## Quick start
 
@@ -110,7 +127,9 @@ The August 25, 2026 balancing change recorded on the mob wiki pages raised regul
 | 600 regular Zealots | 65,400 | 98,100 |
 | 400 Bruisers | 68,800 | 103,200 |
 
-Sources: [Zealot](https://hypixelskyblock.minecraft.wiki/w/Zealot), [Zealot Bruiser](https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser), [October update](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6).
+## Sources and verification
+
+[Zealot](https://hypixelskyblock.minecraft.wiki/w/Zealot), [Zealot Bruiser](https://hypixelskyblock.minecraft.wiki/w/Zealot_Bruiser), [October update](https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/October_6).
 
 ### Troubleshooting your build
 
@@ -160,7 +179,9 @@ Apply accessible ordinary enchants before recombobulators, premium ultimate ench
 ### Healing and movement
 Obtain Aspect of the End early for movement; reserve mana for healing. Wand of Healing (Zombie Slayer I) and Radiant Power Orb (Wolf Slayer II) are accessible starter support items, not mandatory for every activity. The 2026 healing overhaul changed wands and orbs: the Wand of Healing currently heals 60 HP/s for 5 seconds, and Radiant provides flat healing and Health Regen rather than its historical percentage-based heal. Radiant also has a Vitality cost. Read the current tooltip before budgeting mana or relying on old boss guides. Upgrade only when survival is limiting progress.
 
-Sources: [Powers](https://hypixelskyblock.minecraft.wiki/w/Accessory_Powers), [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets), [Lion](https://hypixelskyblock.minecraft.wiki/w/Lion_Pet), [Reforging guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Reforging_Guide), [Enchantments](https://hypixelskyblock.minecraft.wiki/w/Enchantments), [Sharpness](https://hypixelskyblock.minecraft.wiki/w/Sharpness), [Wand of Healing](https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing), [Radiant Power Orb](https://hypixelskyblock.minecraft.wiki/w/Radiant_Power_Orb).
+## Sources and verification
+
+[Powers](https://hypixelskyblock.minecraft.wiki/w/Accessory_Powers), [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets), [Lion](https://hypixelskyblock.minecraft.wiki/w/Lion_Pet), [Reforging guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Reforging_Guide), [Enchantments](https://hypixelskyblock.minecraft.wiki/w/Enchantments), [Sharpness](https://hypixelskyblock.minecraft.wiki/w/Sharpness), [Wand of Healing](https://hypixelskyblock.minecraft.wiki/w/Wand_of_Healing), [Radiant Power Orb](https://hypixelskyblock.minecraft.wiki/w/Radiant_Power_Orb).
 
 ## Ironman material staging checklist
 Quantities below are direct recipe ingredients, not total raw materials. Check collection unlocks for intermediate ingredients before committing minion slots.
@@ -192,7 +213,9 @@ Rift Necklace scales with secured Timecharms (eight in total); David's Cloak sca
 
 For equipment reforges compare available Strength/Crit Damage options for physical attacks, Intelligence options for magic, and defensive options when dying. Do not spend premium reforge stones on temporary gear unless the improvement unlocks a valuable activity.
 
-Sources: [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment), [Timecharms](https://hypixelskyblock.minecraft.wiki/w/Timecharm), [Hunting milestones](https://hypixelskyblock.minecraft.wiki/w/Hunting_Milestones), [Mycelium collection](https://hypixelskyblock.minecraft.wiki/w/Mycelium), [community equipment discussion, May 2026](https://hypixel.net/threads/question-about-equipment-progression.6100467/), [overworld equipment discussion, June 2026](https://hypixel.net/threads/best-equipment-out-of-dungeons.6116340/). Community opinions are candidates, not universal best-in-slot proofs.
+## Sources and verification
+
+[Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment), [Timecharms](https://hypixelskyblock.minecraft.wiki/w/Timecharm), [Hunting milestones](https://hypixelskyblock.minecraft.wiki/w/Hunting_Milestones), [Mycelium collection](https://hypixelskyblock.minecraft.wiki/w/Mycelium), [community equipment discussion, May 2026](https://hypixel.net/threads/question-about-equipment-progression.6100467/), [overworld equipment discussion, June 2026](https://hypixel.net/threads/best-equipment-out-of-dungeons.6116340/). Community opinions are candidates, not universal best-in-slot proofs.
 
 ## Bestiary route and claim strategy
 Open the Bestiary and compare remaining kills to the next family tier. Different families have different brackets, so avoid applying a universal kill count. Prioritize many inexpensive tiers over completing one long family. Each aggregate milestone adds health; every fifth milestone awards Combat XP and every tenth awards SkyBlock XP. Rewards can accumulate before claiming.

@@ -1,11 +1,20 @@
 ---
 title: Foraging Fortune, Wisdom and Profit
 permalink: /skills/foraging/fortune-profit/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Foraging Fortune, Wisdom and Profit
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Optimize effective Sweep before Fortune if cuts are slow; then compare output for your intended tree. | Compare logs/XP/net coins per elapsed minute with matching buffs. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -21,6 +30,8 @@ Fig: inexpensive starter grind, collection and gift materials. Mangrove: its own
 ## Measure profitability
 Record a 10–20 minute session: start/end logs, gifts, shard drops, pet XP, costs and taxes. Net coins/hour = (realizable sale value minus costs) × 60 / minutes. Use NPC floor separately from Bazaar/AH realizable prices. Do not annualize a lucky rare drop; use multiple runs. Compare at same buffs and contest status. Spend on next breakpoint if it improves actual output enough to repay cost.
 
-Sources: [Fortune](https://hypixelskyblock.minecraft.wiki/w/Foraging_Fortune), [Wisdom guide](https://www.foragingstats.com/guides/foraging-wisdom), [community optimization](https://www.foragingstats.com/guides/foraging-fortune), [November creator guide](https://www.youtube.com/watch?v=dje2QES1ecE) (chapter list reviewed, not full video).
+## Sources and verification
+
+[Fortune](https://hypixelskyblock.minecraft.wiki/w/Foraging_Fortune), [Wisdom guide](https://www.foragingstats.com/guides/foraging-wisdom), [community optimization](https://www.foragingstats.com/guides/foraging-fortune), [November creator guide](https://www.youtube.com/watch?v=dje2QES1ecE) (chapter list reviewed, not full video).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

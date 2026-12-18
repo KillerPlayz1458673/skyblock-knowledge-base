@@ -1,11 +1,20 @@
 ---
 title: Sweep Optimization
 permalink: /skills/foraging/sweep/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Sweep Optimization
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Target the next actual extra-log threshold and distinguish effective conditional Sweep from displayed speed. | At 220 effective Helix Sweep, 10 more reaches the listed five-log threshold; measure full-tree time before buying. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -50,6 +59,8 @@ Displayed Sweep controls break time separately: at four ticks Fig trunk needs 36
 ## Build audit
 Check every armor and equipment booster, axe stars/counter, cloak milestones, both shop powers, three personal bests, HOTF perks, relevant sharpening and echo attributes, pet item and day/night conditions. Mochibear movement-dependent bonuses and temporary first-hit effects are not guaranteed steady stats. Compare Sloth with Jade Dragon using actual session results. Jade Dragon depends on maxed attributes and collection progression; it is not an early purchase. Winding Ivy competes with other pet items.
 
-Sources: [Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep), [stat breakdown](https://www.foragingstats.com/guides/sweep), [attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes).
+## Sources and verification
+
+[Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep), [stat breakdown](https://www.foragingstats.com/guides/sweep), [attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

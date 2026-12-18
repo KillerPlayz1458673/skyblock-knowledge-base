@@ -1,9 +1,18 @@
 ---
 title: Crystal Hollows Worm Fishing
 permalink: /skills/fishing/activities/worm-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Crystal Hollows Worm Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Verify eligible worm pool, coordinate access and kill setup; bring sufficient bait/supplies. | Track membranes per full session and compare against actual gemstone chamber requirement. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -29,7 +38,7 @@ Locate a lava pool actually within Precursor Remnants. Verify the scoreboard reg
 Ironman: reserve membranes for mining recipes, coordinate with the Mining guide, and avoid unlocking an expensive rod solely for a short membrane target if an existing legal rod works.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Flaming Worm](https://hypixelskyblock.minecraft.wiki/w/Flaming_Worm)

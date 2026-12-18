@@ -1,9 +1,18 @@
 ---
 title: Winter Fishing
 permalink: /skills/fishing/activities/winter-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Winter Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare winter access, rod and bait for the intended creature or event reward. | Record winter catch yield and material deficits; separate limited event opportunity from ordinary XP. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -28,7 +37,7 @@ Use Jerry's Workshop when accessible; check calendar and island rules. Fish at J
 Prepare bait, healing and empty sacks; verify winter catch conditions. Choose creature or treasure objective before equipping a hook. For winter creature targets, prioritize SCC and local weighting; for gifts/treasure, compare Reindeer and treasure stats. Do not use outdated Auger Rod progression as the default. Kill eligible creatures and handle Reindrake according to its encounter mechanics; check reward credit rather than assuming all participants receive identical drops. Ironman: retain gifts and winter crafting materials for unique progression, and plan future sessions around island access.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Jerry%27s Workshop](https://hypixelskyblock.minecraft.wiki/w/Jerry%27s_Workshop)

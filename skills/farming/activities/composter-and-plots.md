@@ -1,11 +1,20 @@
 ---
 title: "Composter and Plot Expansion"
 permalink: /skills/farming/activities/composter-and-plots/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Composter and Plot Expansion
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Unlock useful farm plots and compost for the next upgrade before buying capacity beyond collection needs. | Track compost per day, fuel/organic input, overflow and plot unlock cost. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -22,7 +31,7 @@ Storage if capacity causes idle time; throughput if compost supply delays expans
 Normal: compare marginal production cost per compost with Bazaar acquisition, including fuel and opportunity cost. Ironman: produce excess common crops, reserve armor and visitor materials, use available fuel and avoid idle time.
 ## Completion
 Unlock all plots eventually for permanent Fortune and XP. Keep enough space for the primary farm, contest crops and Greenhouse; do not overwrite a functioning farm without saving its layout. Custom presets paste non-crop blocks, so account for replanting.
-## Sources
+## Sources and verification
 - [Garden plots](https://hypixelskyblock.minecraft.wiki/w/The_Garden)
 - [Composter](https://hypixelskyblock.minecraft.wiki/w/Composter)
 - [Compost](https://hypixelskyblock.minecraft.wiki/w/Compost)

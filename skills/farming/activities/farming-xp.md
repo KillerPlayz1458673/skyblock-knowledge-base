@@ -1,11 +1,20 @@
 ---
 title: "Farming XP and Garden Milestones"
 permalink: /skills/farming/activities/farming-xp/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Farming XP and Garden Milestones
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Select route by sustainable XP rather than crop resale value; prioritize accessible Wisdom and armor. | Measure repeatable XP per hour with identical buffs and elapsed time. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -23,7 +32,7 @@ Use best level-appropriate armor, high-level Rabbit, compatible Blessed tool, So
 Normal: compare Bachelor Rose visitor acceleration and direct crop XP by coins per XP. Ironman: use affordable visitor offers and crop rotation for armor materials even when mushroom XP is faster.
 ## Measurement
 Record beginning and ending Farming XP, Garden XP and tool XP over 20 minutes including visitor stops and turns. Multiply deltas by three for hourly rates. Repeat three times. Include visitor costs and material needs when choosing between methods.
-## Sources
+## Sources and verification
 - [Farming skill](https://hypixelskyblock.minecraft.wiki/w/Farming)
 - [Crop milestones](https://hypixelskyblock.minecraft.wiki/w/Crop_Milestones)
 - [Creator progression](https://asxent.gg/guides/farming/farming-progression)

@@ -1,11 +1,20 @@
 ---
 title: Crystal Nucleus Runs
 permalink: /skills/mining/crystal-nucleus/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Crystal Nucleus Runs
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Collect crystals and return items in parallel; reserve targeted repeat rewards. | Completed runs per hour including gathering, travel and failed lobbies; do not treat rare loot as guaranteed. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -52,7 +61,7 @@ Track Divan Fragments, Gemstone Mixtures, fossils, rare alloy opportunities and 
 
 Normal: net run value = realized loot value minus supplies and fees; compare per-hour value over many runs, not a lucky alloy. Ironman: measure total acquisition plus run time and use progress toward specific recipes.
 
-## Sources
+## Sources and verification
 
 - [Crystal Nucleus](https://hypixelskyblock.minecraft.wiki/w/Crystal_Nucleus)
 - [Gemstone Crystals](https://hypixelskyblock.minecraft.wiki/w/Gemstone_Crystals)

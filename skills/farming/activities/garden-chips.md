@@ -1,11 +1,20 @@
 ---
 title: "Garden Chips and Sowdust"
 permalink: /skills/farming/activities/garden-chips/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Garden Chips and Sowdust
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Spend on the chip that improves the currently used route, not a theoretical max setup. | Measure gain in useful output against Sowdust and other cost. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -36,7 +45,7 @@ Early example: Cropshot, Sowledge, Quickdraw level 5 for 3m. Established crop ex
 ## How to earn and spend
 Run Greenhouse consistently, diversify mutations and collect Sowdust and chip drops through eligible activities. Check each chip's listed drop source. Reallocate if goals change; inspect the reset screen before confirming. Measure the benefit on your actual activity rather than maxing every chip indiscriminately.
 Both profiles use the same permanent upgrade system; Ironman should favor self-obtained duplicates and avoid sacrificing essential mutation stock.
-## Sources
+## Sources and verification
 - [Garden Chips](https://hypixelskyblock.minecraft.wiki/w/Garden_Chips)
 - [Greenhouse](https://hypixelskyblock.minecraft.wiki/w/Greenhouse)
 - [Creator progression](https://asxent.gg/guides/farming/farming-progression)

@@ -1,9 +1,18 @@
 ---
 title: Water Fishing
 permalink: /skills/fishing/activities/water-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Water Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Pick accessible water location and keep speed near its actual cap, with reliable creature kills. | Measure XP/hour and target catches including travel and combat. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -37,7 +46,7 @@ Complete Gerald's three chapters and Marvin's challenge; do not follow the old c
 Ironman: keep Lily Pads for the 192 enchanted-pad rod chain, retain Sponge and shark fins, use collection minions while doing other skills. Atoll compressed drops can avoid some of the revised Sponge/Lily Pad gathering burden; check actual drop tables.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Fishing](https://hypixelskyblock.minecraft.wiki/w/Fishing)

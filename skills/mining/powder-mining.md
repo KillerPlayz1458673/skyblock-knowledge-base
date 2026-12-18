@@ -1,11 +1,20 @@
 ---
 title: Powder Mining — Practical How-to Guide
 permalink: /skills/mining/powder/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Powder Mining: Mithril, Gemstone and Glacite
 
 > v1.0 | Research baseline: December 15, 2026 | SkyBlock 0.28. Shared guide for Normal and Ironman. Builds are practical perk priorities, not verified full token layouts or guaranteed world-record rates.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Fund chest-opening and powder perks for Gemstone, then mine Mithril and progress Tunnel/Glacite sources. | Track earned powder by source with active buffs; stop at the next selected perk budget, not an arbitrary total. |
 
 [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -27,15 +36,6 @@ permalink: /skills/mining/powder/
 | Gemstone | Hard Stone treasure chests, Crystal Hollows | Jasper Drill X; Jungle Pickaxe alternative | Armadillo or Legendary Scatha | Great Explorer, Powder Buff, Mole |
 | Mithril | Mithril and Titanium in Dwarven Mines, plus events | Mithril Drill SX-R326 | Legendary/Mythic Mithril Golem | Efficient Miner, Titanium Insanium, mining speed, Powder Buff |
 | Glacite | Tunnel commissions, shaft corpses and excavation | Fast metal-capable drill | Glacite Golem | Powder Buff, Strong Arm, Surveyor, Warm Heart; corpse perks at HOTM 10 |
-
-## Contents
-
-- [Preparation and universal bonuses](#preparation-and-universal-bonuses)
-- [Gemstone Powder](#gemstone-powder)
-- [Mithril Powder](#mithril-powder)
-- [Glacite Powder](#glacite-powder)
-- [Testing and stopping points](#testing-and-stopping-points)
-- [Sources and verification](#sources-and-verification)
 
 ## Preparation and universal bonuses
 

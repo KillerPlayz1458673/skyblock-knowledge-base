@@ -1,9 +1,18 @@
 ---
 title: Hotspot Fishing
 permalink: /skills/fishing/activities/hotspot-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Hotspot Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Pick an eligible hotspot with bonuses that match the target catch and relocate when it ends. | Compare actual target catches per elapsed minute including movement. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -31,7 +40,7 @@ Water pool includes Frog Man, Inkling, Snapping Turtle, Manta Ray, Blue Ringed O
 Unlock Roddy and inspect part sources. Pick the desired creature, find a ring in the eligible region, check the bonus and effective stats, cast inside, and monitor ring expiration. Move promptly when inactive; do not assume all rings share the same creature pool. Compare unique kills per minute with ordinary fishing. Ironman: retain hotspot drops for part upgrades and accessories; avoid spending rare materials before the required fishing level.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Fishing Hotspots](https://hypixelskyblock.minecraft.wiki/w/Fishing_Hotspots)

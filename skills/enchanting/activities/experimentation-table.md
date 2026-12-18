@@ -1,11 +1,20 @@
 ---
 title: "Experimentation Table"
 permalink: /skills/enchanting/activities/experimentation-table/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
+
+# Experimentation Table: optimal daily routine
 
 Updated December 15, 2026.
 
-# Experimentation Table: optimal daily routine
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare vanilla levels, eligible add-ons and available experiment charges; equip intended pet before claiming. | XP per charge, calendar-day XP and useful rewards; report rare books separately. |
 
 [Normal progression]({{ site.baseurl }}/skills/enchanting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/enchanting/ironman/)
 
@@ -35,7 +44,7 @@ RNG Meter accrues one point per 1,000 Superpairs skill XP. Example targets inclu
 ## Optimization and benchmark
 At maximum add-on scores, top-tier add-ons provide 90,000 + 140,000 base XP, and main completion adds 400,000: 630,000 base before matched pairs and Wisdom. This is a conditional calculation, not a measured average. Log five to ten runs at each tier; compare average XP, bottle yield, loot value and elapsed time. For main profiles calculate net return after bottles, fees and the opportunity cost of Bits; for Ironman track useful upgrades and resource gathering time. Free charges remain valuable after 60. Paid runs should be justified by a specific target or measured return.
 
-## References
+## Sources and verification
 - [Enchanting](https://hypixelskyblock.minecraft.wiki/w/Enchanting)
 - [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments)
 - [Guardian](https://hypixelskyblock.minecraft.wiki/w/Guardian_Pet)

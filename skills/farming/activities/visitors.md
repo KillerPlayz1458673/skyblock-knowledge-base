@@ -1,11 +1,20 @@
 ---
 title: "Garden Visitors and Beth"
 permalink: /skills/farming/activities/visitors/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Garden Visitors and Beth
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Complete valuable unlock visitors and Beth steps; evaluate ordinary offers by input cost and useful reward. | Track copper/XP and time per offer; do not exchange needed progression crops blindly. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -21,7 +30,7 @@ Normal: calculate cost using actual Bazaar buy prices and guaranteed rewards; Ba
 Meet Beth at Desert Settlement, around 164,77,-359. Accept her visits. After four accepted visits, investigate the Underground Lab and complete the first Jake quest. Follow the next quest after the fifth accepted visit and Garden 7 to unlock Crop Analyzer. If Beth stops appearing, check pending lab objectives before grinding additional visitors.
 ## Reward decisions
 Record requested material, quantity, opportunity cost, Garden XP, Farming XP, shop currency and unique reward. Compare cost per XP or currency, not visitor rarity alone. Do not value a rare possible drop as guaranteed.
-## Sources
+## Sources and verification
 - [Visitors](https://hypixelskyblock.minecraft.wiki/w/Garden_Visitors)
 - [Beth](https://hypixelskyblock.minecraft.wiki/w/Beth)
 - [Creator progression](https://asxent.gg/guides/farming/farming-progression)

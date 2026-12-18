@@ -1,11 +1,20 @@
 ---
 title: Minions
 permalink: /systems/minions/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Minions
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Open cheap unique tiers and keep slots working; reserve outputs for next collection or upgrade. | Collect at known intervals and compare net daily proceeds or self-gather hours saved. |
 
 [All system guides](../index.md)
 
@@ -47,7 +56,7 @@ Start with five slots; the documented maximum is 32 including Elizabeth upgrades
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Super_Compactor_3000)
 - [Audit reference](https://hypixelskyblock.minecraft.wiki/w/Minion_Storage)

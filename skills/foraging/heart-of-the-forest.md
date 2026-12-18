@@ -1,11 +1,20 @@
 ---
 title: Heart of the Forest Builds
 permalink: /skills/foraging/heart-of-the-forest/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Heart of the Forest Builds
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Unlock connected perks relevant to the target wood or hunting goal before luxury nodes. | Check token connectivity and exact whisper budget in the live tree before spending/resetting. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -27,6 +36,8 @@ Unlock connectors before allocating remaining tokens. Center of the Forest suppl
 ## Reset checklist
 Screenshot current tree; identify must-have connectors; check available tokens and both whisper balances; build path in game or external calculator; compare ten-minute sessions before spending more. Exact node-by-node token builds are not yet validated, so this page is a priority plan rather than a guaranteed importable layout.
 
-Sources: [HOTF](https://hypixelskyblock.minecraft.wiki/w/Heart_of_the_Forest), [perk cost reference](https://www.foragingstats.com/guides/heart-of-the-forest).
+## Sources and verification
+
+[HOTF](https://hypixelskyblock.minecraft.wiki/w/Heart_of_the_Forest), [perk cost reference](https://www.foragingstats.com/guides/heart-of-the-forest).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

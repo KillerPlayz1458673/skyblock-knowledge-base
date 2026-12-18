@@ -1,9 +1,18 @@
 ---
 title: Spooky Fishing
 permalink: /skills/fishing/activities/spooky-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Spooky Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare event gear and eligible spawn location before the window. | Record event drops and catches separately from baseline water fishing; include restocking. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -29,7 +38,7 @@ Spooky Bait grants +25 speed and improves spooky weighting. Prepare it before th
 Check event window, choose water location, equip spooky hook and bait, confirm a spooky catch, then maintain a consistent catch/kill rhythm. Save Deep Sea Orbs and other unique drops for recipes, check Bestiary credit, and compare remaining event time before relocating. Ironman: stock pumpkin and other bait ingredients ahead of time; prioritize seasonal drops that cannot be reliably replaced outside the event.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Spooky Festival](https://hypixelskyblock.minecraft.wiki/w/Spooky_Festival)

@@ -1,9 +1,18 @@
 ---
 title: Account-wide Systems
 permalink: /systems/
+guide_type: "Guide index"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Account-wide Systems
+
+## Guide selection
+
+| Start here | Next checkpoint |
+|---|---|
+| Work on collection/minion infrastructure and applicable gear/pet/accessory milestones in parallel with active skill progression. | Choose a system guide only when its next unlock helps a current goal. |
 
 All twelve systems have foundational guides for Standard and Ironman profiles. These are initial research editions, not final optimized guides. Exact gear/item acquisition, rates, price rankings, exhaustive walkthroughs and link audits remain open where identified in each guide. Master progression drafts are intentionally deferred.
 

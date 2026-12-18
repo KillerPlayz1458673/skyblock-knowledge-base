@@ -1,11 +1,20 @@
 ---
 title: Fossil Excavation
 permalink: /skills/mining/fossil-excavation/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Fossil Excavation
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Use inexpensive valid excavation supplies and learn to identify fossil patterns before buying expensive attempts. | Powder, fossils and desired rewards per scrap; count consumables and failed attempts. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -45,7 +54,7 @@ A manual pattern reference or permitted solver can assist; do not automate click
 
 Record at least 30 attempts when practical: scraps used, fossils completed, essence, repeatable powder, elapsed time, and cost. Success rate = completed fossils / attempts; powder per scrap = repeatable powder / scraps; cost per successful fossil = net input cost / completions. Ironman should add the time to earn scraps, not just click time. Stop if a needed fossil is obtained or another method better serves your powder target.
 
-## Sources
+## Sources and verification
 
 - [Fossil Excavator](https://hypixelskyblock.minecraft.wiki/w/Fossil_Excavator)
 - [Fossil Essence](https://hypixelskyblock.minecraft.wiki/w/Fossil_Essence)

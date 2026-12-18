@@ -1,11 +1,20 @@
 ---
 title: Mining Events and Mining Fiesta
 permalink: /skills/mining/mining-events/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Mining Events and Mining Fiesta
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare gear for the specific event rather than waiting idle for bonuses. | Compare event-only gains and full elapsed session gains; separate rare rewards. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -47,7 +56,7 @@ Ironman: reserve Refined Minerals for Mineral Armor, Titanium Equipment and acce
 
 For Raffle, prioritize depositing collected tickets in time; don't chase distant tickets near the end. For Goblin Raid, use a reliable combat loadout and follow the event prompt. During 2x Powder, use the matching pet and perk build from [Powder Mining](../powder-mining.md). Avoid standing idle between events; continue a normal resource or commission loop.
 
-## Sources
+## Sources and verification
 
 - [Mining Fiesta](https://hypixelskyblock.minecraft.wiki/w/Mining_Fiesta)
 - [Cole](https://hypixelskyblock.minecraft.wiki/w/Cole)

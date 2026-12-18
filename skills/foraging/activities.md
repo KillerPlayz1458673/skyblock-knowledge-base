@@ -1,9 +1,18 @@
 ---
 title: Foraging Activity Library
 permalink: /skills/foraging/activities/
+guide_type: "Guide index"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Foraging Activity Library
+
+## Guide selection
+
+| Start here | Next checkpoint |
+|---|---|
+| Start chapters and tree cutting; add HOTF and Sweep optimization, then contests and rewards. | Choose the next access gate or useful wood breakpoint. |
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
 

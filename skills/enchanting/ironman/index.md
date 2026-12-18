@@ -1,11 +1,26 @@
 ---
 title: "Enchanting — Ironman"
 permalink: /skills/enchanting/ironman/
+guide_type: "Progression"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
+
+# Ironman Enchanting progression
 
 Updated December 15, 2026.
 
-# Ironman Enchanting progression
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Below 10 | Use cheap enchants on existing gear and gather vanilla experience without wasting expensive books. | Experimentation Table recipe unlocked. |
+| Experiments unlocked | Do eligible add-ons and Superpairs; prepare enough vanilla experience and equip the pet appropriate for claim rewards. | Repeatable charges without running out of experience. |
+| Advanced | Use highest eligible tier that can be sustained; compare extra charges against XP and target book goals. | Record XP per charge and per calendar day; track skill cap separately from rare rewards. |
+
+**Ironman acquisition:** Build a sustainable lapis/experience supply and preserve rare books for usable gear.
+
+**Compare upgrades:** If a charge gives 250,000 eligible XP, an XP deficit of 1,000,000 requires four such charges. Calendar time depends on actual available charges and reset/cooldown, not game execution time alone. This is a hypothetical calculation, not a measured game rate. Record experiment tier, base and bonus XP, matching rewards, active pet, vanilla levels, charge cost and calendar eligibility.
 
 ## 0–10: self-sufficient start
 Use the Hub table, or craft your own. Gather lapis in the Deep Caverns; ordinary bottles can be bought from the Librarian or crafted with six lapis and a glass bottle after unlocking the recipe. Mine ores wearing Lapis Armor when obtainable; use the vanilla XP to enchant gear you actually use. Do not wait for a Guardian before starting experiments.
@@ -47,7 +62,7 @@ Prioritize a durable weapon or armor upgrade you cannot otherwise source; a usef
 - [ ] Bottle reserve maintained for top tier
 - [ ] Enchanting 60 and long-term RNG goal
 
-## References
+## Sources and verification
 - [Enchanting](https://hypixelskyblock.minecraft.wiki/w/Enchanting)
 - [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments)
 - [Guardian](https://hypixelskyblock.minecraft.wiki/w/Guardian_Pet)

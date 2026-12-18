@@ -1,9 +1,18 @@
 ---
 title: Trophy Fishing
 permalink: /skills/fishing/activities/trophy-fishing/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Trophy Fishing
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Complete missing rank/species and use conditional bait, location and Trophy Chance where appropriate. | Track species/rank and eligible catches; consult live pity counters, not guessed guarantees. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -64,7 +73,7 @@ Target location-specific rares first; generic catches accumulate during other hu
 No trophies: confirm Crimson Isle lava, species requirements, correct rod and bait. Too many creatures: equip earned Hunter armor; do not assume low SCC alone eliminates creatures. Slow catches: inspect speed in the actual location, then compare Trophy Chance per minute rather than stat totals. Ironman: use earned armor and affordable bait before expensive stars; keep Magmafish for the next rod.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Trophy Fish](https://hypixelskyblock.minecraft.wiki/w/Trophy_Fish)

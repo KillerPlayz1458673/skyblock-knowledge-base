@@ -1,11 +1,22 @@
 ---
 title: Pets
 permalink: /systems/pets/
+guide_type: "Account system"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Pets
 
 > Version 0.2 — targeted mechanics audit | 2026-12-15 | SkyBlock 0.28. Recommended stage order is editorial; detailed optimization and exhaustive item audits remain pending.
+
+## Account priorities
+
+| Next action | Success measure |
+|---|---|
+| Choose actual useful pet ability at attainable rarity and level; prioritize growth and compatible items. | Compare performance at current level, upgrade materials and Kat wait; do not assume former Pet Luck drop mechanics. |
+
+**December 15 hotfix:** Uncommon Mining Growth Boost now sells to NPCs for 5,000 coins; other boost values should be checked separately. Pet Growth display for the two urns was also fixed. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
 
 [All system guides](../index.md)
 
@@ -40,7 +51,7 @@ One leveled activity pet → correct rarity for key ability → specialized pet 
 - [Standard master progression draft](../../progression/standard.md)
 - [Ironman master progression draft](../../progression/ironman.md)
 
-## Sources
+## Sources and verification
 
 - [Pets](https://hypixelskyblock.minecraft.wiki/w/Pets)
 - [Kat](https://hypixelskyblock.minecraft.wiki/w/Kat)

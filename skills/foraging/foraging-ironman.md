@@ -1,12 +1,27 @@
 ---
 title: Ironman Foraging Progression
 permalink: /skills/foraging/ironman/
+guide_type: "Progression"
+profile_scope: "Ironman"
+editorial_review: "2026-12-17"
 ---
 
 # Ironman Foraging Progression
 
 > Version 1.0 — 2026-12-15 | Ironman | SkyBlock 0.28
 > [Normal route](../normal/)
+
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Before Galatea | Complete Park to unlock Marsh; follow Hina and cloak milestones. | Foraging 12 and access to the next chapter. |
+| Marsh and Canyon | Compare current effective Sweep to the target tree breakpoint; spend whispers and contest rewards on useful permanent upgrades. | New tree improves full-loop logs or XP rather than just displayed stats. |
+| Advanced | Use contests, gifts and selected wood to progress permanent bonuses; do not buy rare upgrades solely for sheet Sweep. | Track logs and XP per full elapsed session; compare alternate trees with same buffs. |
+
+**Ironman acquisition:** Reserve wood, whispers and essence for next axe, armor and HOTF goals; account for contest and gift opportunities.
+
+**Compare upgrades:** If 3,000 usable logs are collected in 15 minutes, that is 12,000 logs/hour; a 24,000-log deficit takes 2 hours at that rate. Compare different wood types separately. This is a hypothetical calculation, not a measured game rate. Record tree type, displayed and effective Sweep, Fortune, buffs, full-tree time, route travel and gifts.
 
 ## Activity and optimization guides
 
@@ -176,7 +191,7 @@ The seven additional levels come from Fig IX, Mangrove IX, Helix IX (+1 each), A
 Track XP/hour and whispers/hour separately. Normal profiles can compare net coin value after taxes, consumables and pet costs; Ironman should compare retained material deficits and NPC-liquid coins. Avoid fixed profit promises. Reinvest only after preserving the resources for the next gear gate.
 
 
-## Sources and maintenance
+## Sources and verification
 - [Official 0.27 release](https://hypixel.net/threads/hypixel-skyblock-0-27-torrhus-canyon-critter-safari.6132090/)
 - [August 24 balance patch](https://hypixel.net/threads/august-24-skyblock-patch-notes.6142558/)
 - [0.28 release](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)

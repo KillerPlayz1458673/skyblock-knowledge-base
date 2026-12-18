@@ -1,11 +1,20 @@
 ---
 title: Starlyn Contests
 permalink: /skills/foraging/contests/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Starlyn Contests
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Pick Agatha or Miria based on the needed reward and wood/catch loadout. | Record score, bracket and coupons/tickets per full contest. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -49,6 +58,8 @@ Hunting also scores; Canyon shard points scale with rarity (9/25/50/100/200). A 
 
 Normal and Ironman use the same scoring. Ironman should retain Safari Tickets and prize materials. Fishing as an alternative is supported by community reports, not a guaranteed ranking.
 
-Sources: [contest tables](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests), [Agatha](https://hypixelskyblock.minecraft.wiki/w/Agatha), [Miria](https://hypixelskyblock.minecraft.wiki/w/Miria).
+## Sources and verification
+
+[contest tables](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests), [Agatha](https://hypixelskyblock.minecraft.wiki/w/Agatha), [Miria](https://hypixelskyblock.minecraft.wiki/w/Miria).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

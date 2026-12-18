@@ -1,11 +1,20 @@
 ---
 title: "Greenhouse and Mutations"
 permalink: /skills/farming/activities/greenhouse/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Greenhouse and Mutations
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Unlock plot with visitor blueprint; start mutation and time-gated research early. | Track needed mutations and time to harvest; distinguish calendar wait from active labor. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -37,7 +46,7 @@ Work backward from a desired mutation using the encyclopedia. Record surface, oc
 | Sowdust | Higher-tier sustainable mutations |
 | Profit | Compare actual harvest value per calendar day |
 Normal: compare purchased inputs with harvest value. Ironman: reserve seeds and mutations for subsequent recipes; never sell the only copy needed for a dependency.
-## Sources and layout tools
+## Sources and verification
 - [Greenhouse](https://hypixelskyblock.minecraft.wiki/w/Greenhouse)
 - [Mutations](https://hypixelskyblock.minecraft.wiki/w/Mutations)
 - [Recipe encyclopedia](https://asxent.gg/greenhouse)

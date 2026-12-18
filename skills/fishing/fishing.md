@@ -1,6 +1,9 @@
 ---
 title: Fishing Progression
 permalink: /skills/fishing/normal/
+guide_type: "Progression"
+profile_scope: "Standard"
+editorial_review: "2026-12-17"
 ---
 
 # Fishing Progression
@@ -8,35 +11,22 @@ permalink: /skills/fishing/normal/
 > Version 1.2 — patch-audited edition | 2026-12-15 | Normal profile | SkyBlock 0.28
 > See [Ironman Fishing](../ironman/) for self-obtained progression.
 
+## Progression priorities
+
+| Current checkpoint | Next action | Exit criterion |
+|---|---|---|
+| Starter water fishing | Complete Fishing Outpost chapters, open eligible water locations and assemble a usable rod and kill setup. | No unmet access, gear or catch requirements. |
+| Water to lava | Keep water fishing until lava entry and catch kills are reliable; use dedicated lava and trophy builds rather than one universal loadout. | Stable catch-to-kill loop; no frequent deaths or uncaught mobs. |
+| Advanced fishing | Progress Thunder/Magma Lord when usable; optimize actual location speed cap before spending on additional speed. | Compare eligible XP, target catches and materials per elapsed hour; preserve distinct trophy goals. |
+
+**Standard acquisition:** Compare rod/armor direct purchase with progression unlock and ingredient cost; never assume purchases bypass fishing requirements.
+
+**Compare upgrades:** If a 20-minute session gives 150,000 repeatable XP, that is 450,000 XP/hour. Estimate hours as XP deficit divided by that rate, not by the rare-catch jackpot. This is a hypothetical calculation, not a measured game rate. Record island, effective speed, SCC, Wisdom, pet, bait, catches, kill time and deaths.
+
+**December 15 hotfix:** an unobtainable Fishing Fairy Soul on affected profiles was fixed; recheck the live objective if previously blocked. [Official hotfix](https://hypixel.net/threads/december-15-skyblock-patch-notes.6182349/).
+
 
 > For dedicated builds and step-by-step methods, see the [Fishing Activity Guides](../activities/).
-
-## Contents
-
-- [Quick start — what should I do next?](#quick-start--what-should-i-do-next)
-- [Progression roadmap](#progression-roadmap)
-- [Stage 0 — Fishing Outpost (0.28)](#stage-0--fishing-outpost-028)
-- [Stage 1 — Backwater Bayou](#stage-1--backwater-bayou)
-- [Stage 2 — Lotus Atoll and water XP](#stage-2--lotus-atoll-and-water-xp)
-- [Stage 3 — Water to lava transition](#stage-3--water-to-lava-transition)
-- [Stage 4 — Lava fishing 27–35](#stage-4--lava-fishing-2735)
-- [Stage 5 — Thunder 36–44](#stage-5--thunder-3644)
-- [Stage 6 — Magma Lord 45–50](#stage-6--magma-lord-4550)
-- [Rod progression](#rod-progression)
-- [Crafting ledger and collection checkpoints](#crafting-ledger-and-collection-checkpoints)
-- [Armor, equipment and pets](#armor-equipment-and-pets)
-- [Rod parts, enchants and reforges](#rod-parts-enchants-and-reforges)
-- [Bait and permanent upgrades](#bait-and-permanent-upgrades)
-- [Trophy Fishing](#trophy-fishing)
-- [Trophy Frog completion route](#trophy-frog-completion-route)
-- [Specialized activities and events](#specialized-activities-and-events)
-- [Money-making and endgame optimization](#money-making-and-endgame-optimization)
-- [Alternative XP routes and creator cross-check](#alternative-xp-routes-and-creator-cross-check)
-- [Sea creature and Bestiary progression](#sea-creature-and-bestiary-progression)
-- [Final readiness checklist](#final-readiness-checklist)
-- [Practical loadout and session audit](#practical-loadout-and-session-audit)
-- [Sources](#sources)
-- [Maintenance and verification notes](#maintenance-and-verification-notes)
 
 ## Quick start — what should I do next?
 
@@ -505,7 +495,7 @@ Sources [1,40]. Check the effective stat in the current location, including temp
 - [ ] Compare two timed sessions under similar event and hotspot conditions.
 - [ ] Recheck the live tooltip whenever a patch and a wiki disagree.
 
-## Sources
+## Sources and verification
 
 1. [Hypixel 0.28 live patch, December 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/) — overrides older guides.
 2. [Community fishing guide](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Fishing_Guide) — detailed gear and trophy conditions; cross-check against patch.

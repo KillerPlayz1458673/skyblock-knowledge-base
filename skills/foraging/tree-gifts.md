@@ -1,11 +1,20 @@
 ---
 title: Tree Gift Farming
 permalink: /skills/foraging/tree-gifts/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Tree Gift Farming
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Collect tree gifts for relevant permanent milestones while cutting the wood you need. | Gifts per elapsed minute plus normal log output; stop at the next useful milestone. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -18,6 +27,8 @@ Fig for Stretching Sticks, early Forest Whispers and boosters. Mangrove for Deep
 ## Optimization
 Choose size by reward per minute rather than gift count alone. For milestone count, prioritize completed eligible gifts; for rare drops compare size-adjusted opportunities. Tree Whisperer helps currency; Harpy's Tree Lurker affects creature appearances. Bring appropriate Hunting tools and enough inventory. Save rare materials before selling; Ironman should maintain separate stacks for axe/armor crafting.
 
-Sources: [Tree Gifts](https://hypixelskyblock.minecraft.wiki/w/Tree_Gifts), [Swoop](https://hypixelskyblock.minecraft.wiki/w/Swoop), [Flexbone](https://hypixelskyblock.minecraft.wiki/w/Flexbone).
+## Sources and verification
+
+[Tree Gifts](https://hypixelskyblock.minecraft.wiki/w/Tree_Gifts), [Swoop](https://hypixelskyblock.minecraft.wiki/w/Swoop), [Flexbone](https://hypixelskyblock.minecraft.wiki/w/Flexbone).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

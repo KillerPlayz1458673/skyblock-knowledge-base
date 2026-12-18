@@ -1,9 +1,18 @@
 ---
 title: Fishing Bestiary and Completion
 permalink: /skills/fishing/activities/fishing-bestiary/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Fishing Bestiary and Completion
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Target reachable missing creature families while using a reliable catch-and-kill setup. | Track incremental family kills and milestone XP separately from repeatable fishing XP. |
 
 > Activity guide v1.0 | 2026-12-15 | Normal and Ironman
 
@@ -68,7 +77,7 @@ Entry: current rod, speed/SCC gear, Dolphin and cheap bait. Intermediate: correc
 Start with the Hub challenge and low-count local pools, then seasonal creatures whenever their events occur. Plan difficult rare creatures around eligibility, survivability and credit. Record required kills, current kills, remaining kills and target pool in a personal checklist. Check the Bestiary after each session. Catching, killing, Hunting capture and lootshare are distinct actions; verify which grants the desired reward. Ironman: combine completion with collection, accessory, equipment and shard dependencies rather than discarding useful drops.
 
 
-## References and maintenance
+## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
 - [Sea Creature Guide](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Guide)

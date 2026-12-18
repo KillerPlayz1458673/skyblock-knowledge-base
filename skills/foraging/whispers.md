@@ -1,11 +1,20 @@
 ---
 title: Forest and Desert Whisper Grinding
 permalink: /skills/foraging/whispers/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Forest and Desert Whisper Grinding
 
 > v1.0 | 2026-12-15 | Normal and Ironman | 0.28-era reference
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Choose Forest or Desert currency by the exact HOTF perk deficit; claim eligible bonuses before long grinds. | Whispers per full session and progress toward chosen perk; avoid counting one-off rewards as steady rate. |
 
 [Activity library](../activities/) · [Normal progression](../normal/) · [Ironman progression](../ironman/)
 
@@ -26,6 +35,8 @@ At low Sweep, choose small Fig trees you can finish quickly; move to larger tree
 
 Measure a ten-minute interval with starting and ending balances, excluding one-time chapter rewards. Multiply net gain by six for an estimate. Divide remaining target by measured hourly rate; subtract daily rewards separately. Stop at the next useful perk level instead of blindly maxing the entire tree. Ironman has the same currency route; no market shortcut.
 
-Sources: [Forest Whispers](https://hypixelskyblock.minecraft.wiki/w/Forest_Whispers), [Desert Whispers](https://hypixelskyblock.minecraft.wiki/w/Desert_Whispers), [floor drops](https://hypixelskyblock.minecraft.wiki/w/Floor_Drop), [gift loot](https://hypixelskyblock.minecraft.wiki/w/Tree_Gifts).
+## Sources and verification
+
+[Forest Whispers](https://hypixelskyblock.minecraft.wiki/w/Forest_Whispers), [Desert Whispers](https://hypixelskyblock.minecraft.wiki/w/Desert_Whispers), [floor drops](https://hypixelskyblock.minecraft.wiki/w/Floor_Drop), [gift loot](https://hypixelskyblock.minecraft.wiki/w/Tree_Gifts).
 
 > Maintenance: verify live menu after balance patches; recommendations are not in-game benchmarked.

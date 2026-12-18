@@ -1,11 +1,20 @@
 ---
 title: "Combat hunting"
 permalink: /skills/hunting/activities/combat-hunting/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Combat hunting
 
 Updated December 15, 2026. Recommendations are conditional on unlocks and target.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Use the appropriate huntaxe or Black Hole where supported and survive the target mobs. | Successful captures per minute and shard/XP yield including kill failures and respawn. |
 
 [Main progression]({{ site.baseurl }}/skills/hunting/normal/) · [Ironman progression]({{ site.baseurl }}/skills/hunting/ironman/)
 
@@ -21,7 +30,7 @@ Place hole, weaken eligible targets below 10% HP, allow capture. Axe tiers have 
 
 Main: buy the next upgrade only if it reduces cycle time. Ironman: use the strongest already-owned weapon and unlock Vinesap recipes alongside foraging.
 
-## References
+## Sources and verification
 - [Huntaxes](https://hypixelskyblock.minecraft.wiki/w/Huntaxes)
 - [Black Holes](https://hypixelskyblock.minecraft.wiki/w/Black_Holes)
 - [Attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes)

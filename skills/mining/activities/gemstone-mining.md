@@ -1,11 +1,20 @@
 ---
 title: Gemstone Mining
 permalink: /skills/mining/gemstone-mining/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Gemstone Mining
 
 > v1.0 | December 15, 2026 | Shared Normal / Ironman activity reference. Practical builds and measurement methods, not independently tested optimal token layouts.
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Match breaking power and speed to gemstone, then prioritize Fortune/Pristine for the resource you actually mine. | Measure breaks per minute and sellable or needed gemstone units per full session. |
 
 [Normal progression](../mining.md) · [Ironman progression](../mining-ironman.md) · [Powder Mining](../powder-mining.md)
 
@@ -75,7 +84,7 @@ The [Pristine reference](https://hypixelskyblock.minecraft.wiki/w/Pristine) mode
 At 1,000 Fortune, Pristine 10 and 6 ticks with 0.10 s overhead, a true one-tick improvement beats either listed stat increase in isolation. If extra speed fails to cross a breakpoint, its direct break-time gain is zero. Choose cheaper upgrades by incremental output, then include actual costs and uptime in the later market model. Use the same yield equation for Ironman recipe deficits rather than market revenue. These are calculated scenarios, not live benchmarks.
 
 
-## Sources
+## Sources and verification
 
 - [Gemstones and block requirements](https://hypixelskyblock.minecraft.wiki/w/Gemstone)
 - [Mining tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Mining_Guide)

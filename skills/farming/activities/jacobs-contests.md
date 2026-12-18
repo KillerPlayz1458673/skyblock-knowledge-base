@@ -1,11 +1,20 @@
 ---
 title: "Jacob’s Farming Contests"
 permalink: /skills/farming/activities/jacobs-contests/
+guide_type: "Activity"
+profile_scope: "Shared"
+editorial_review: "2026-12-17"
 ---
 
 # Jacob’s Farming Contests
 
 > v1.0 — December 15, 2026 | Normal and Ironman | Research edition
+
+## Activity plan
+
+| Priority | Success measure |
+|---|---|
+| Prepare the selected crop and target a missing unique gold or needed medal reward. | Compare personal contest score and bracket; preserve medals/tickets for level-cap unlock. |
 
 [Activity index](../) · [Normal progression](../../normal/) · [Ironman progression](../../ironman/)
 
@@ -31,7 +40,7 @@ Bronze allows Turbo IV, silver Turbo V for that crop. Ten distinct eligible gold
 Normal: buy affordable gear upgrades, not medals as a substitute for achievements. Ironman: reserve tickets for tool recipes and cap upgrades; choose gold attempts on your strongest crops first.
 ## Troubleshooting
 If gold is out of reach, measure blocks per second, crop Fortune, downtime and the actual cutoff. Improve the weakest input, then retest. Track each of the 13 crops separately; verify live eligibility for cap progress.
-## Sources
+## Sources and verification
 - [Contest mechanics](https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Contest)
 - [Anita](https://hypixelskyblock.minecraft.wiki/w/Anita)
 - [Farming tutorial](https://hypixelskyblock.minecraft.wiki/w/Tutorial:Farming_Guide)
