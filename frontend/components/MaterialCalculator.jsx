@@ -2,6 +2,8 @@
 import {useEffect,useMemo,useState} from 'react';
 import {calculateMaterials,loadMaterialGraph,DIRECT} from './materialMath.mjs';
 import {formatForgeDuration} from './recipeMath.mjs';
+import {useProfile,ProfileInventoryControl} from './ProfileDashboard';
+import {observedInventory} from './profileState.mjs';
 
 const num=n=>n==null?'—':n.toLocaleString(undefined,{maximumFractionDigits:2});
 const label=(r,i)=> (r.type==='forge'?'Forge':'Crafting')+' '+(i+1)+' (output: '+num(r.output_quantity)+')';
@@ -10,6 +12,9 @@ export function MaterialItem({row}){
 }
 export default function MaterialCalculator({data,target}){
  const [active,setActive]=useState(false),[choices,setChoices]=useState(()=>new Map()),[inventory,setInventory]=useState(()=>new Map());
+ const {profile}=useProfile();
+ const [profileEnabled,setProfileEnabled]=useState(false);
+ const effective=useMemo(()=>profileEnabled?observedInventory(profile,inventory):inventory,[profileEnabled,profile,inventory]);
  const [state,setState]=useState({}),[retry,setRetry]=useState(0);
  // Cache only for one graph load; reloading explicitly refreshes the market snapshot.
  useEffect(()=>{
@@ -24,12 +29,12 @@ export default function MaterialCalculator({data,target}){
    .catch(()=>{if(!c.signal.aborted)setState({error:true})});
   return()=>c.abort();
  },[active,data,choices,retry]);
- const plan=useMemo(()=>state.graph&&target?calculateMaterials(state.graph,target,inventory):null,[state.graph,target,inventory]);
+ const plan=useMemo(()=>state.graph&&target?calculateMaterials(state.graph,target,effective):null,[state.graph,target,effective]);
  function setOwned(id,value){
   if(value!==''&&(!/^\d+$/.test(value)||!Number.isSafeInteger(Number(value))))return;
   setInventory(prev=>{const next=new Map(prev);if(value==='')next.delete(id);else next.set(id,Number(value));return next});
  }
- function owned(row){return <input type="number" min="0" step="1" aria-label={'Owned '+row.name} value={inventory.get(row.id)??''} placeholder="0" onChange={e=>setOwned(row.id,e.target.value)}/>;}
+ function owned(row){return <input type="number" min="0" step="1" aria-label={'Owned '+row.name} value={effective.get(row.id)??''} placeholder="0" onChange={e=>setOwned(row.id,e.target.value)}/>;}
  function choose(id,value){setChoices(prev=>new Map(prev).set(id,value===DIRECT?DIRECT:Number(value)));}
  return <section className="material-calculator">
   <div className="material-heading"><h3>Total materials calculator</h3><button type="button" disabled={!target} onClick={()=>setActive(v=>!v)}>{active?'Hide calculator':'Calculate total materials'}</button></div>
@@ -38,7 +43,7 @@ export default function MaterialCalculator({data,target}){
    {state.error&&<p role="alert">Unable to calculate materials. <button type="button" onClick={()=>setRetry(n=>n+1)}>Retry</button></p>}
    {!target&&<p role="status">Enter a valid target quantity above.</p>}
    {plan&&<>
-    <MaterialPlanResults graph={state.graph} plan={plan} targetLabel={num(target)+' × '+data.item.name} owned={owned} choose={choose} refresh={()=>setRetry(n=>n+1)} clearInventory={()=>setInventory(new Map())} storageNote="Owned quantities and route choices are temporary."/>
+    <ProfileInventoryControl enabled={profileEnabled} onChange={setProfileEnabled}/><MaterialPlanResults graph={state.graph} plan={plan} targetLabel={num(target)+' × '+data.item.name} owned={owned} choose={choose} refresh={()=>setRetry(n=>n+1)} clearInventory={()=>{setInventory(new Map());setProfileEnabled(false)}} storageNote="Owned quantities and route choices are temporary."/>
    </>}
   </>}
  </section>;

@@ -130,9 +130,9 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
-| P7-01 | Read-only profile lookup | Planned | Review current official API access/policies first; opt-in profile selection and clear missing/disabled API fields. Keep secrets server-side and avoid excessive polling. No server-side tracker persistence is authorized by this task. |
-| P7-02 | Personal progression recommendations | Planned | Compare available skill, gear and account unlock data against verified P5 milestones. Explain why each suggestion appears and what remains unknown. Manual fallback for unavailable data. |
-| P7-03 | Ironman-aware tracking | Planned | Show profile-specific progress and material goals based on available data or manual inputs; no automatic inventory completeness claim. Browser-local tracker preferences. |
+| P7-01 | Read-only profile lookup | Implemented; live verification pending | Review current official API access/policies first; opt-in profile selection and clear missing/disabled API fields. Keep secrets server-side and avoid excessive polling. No server-side tracker persistence is authorized by this task. |
+| P7-02 | Personal progression recommendations | Initial checkpoints implemented; advanced milestones pending P5 | Compare available skill, gear and account unlock data against verified P5 milestones. Explain why each suggestion appears and what remains unknown. Manual fallback for unavailable data. |
+| P7-03 | Ironman-aware tracking | Initial mode-aware guides and optional observed inventory implemented; live verification pending | Show profile-specific progress and material goals based on available data or manual inputs; no automatic inventory completeness claim. Browser-local tracker preferences. |
 
 ### P8 — Calculators and market tools
 

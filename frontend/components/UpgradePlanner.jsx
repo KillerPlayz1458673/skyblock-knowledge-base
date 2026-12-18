@@ -2,6 +2,8 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {loadTargetGraph,calculateTargetMaterials,DIRECT} from './materialMath.mjs';
 import {MaterialPlanResults,MaterialItem} from './MaterialCalculator.jsx';
+import {useProfile,ProfileInventoryControl} from './ProfileDashboard';
+import {observedInventory} from './profileState.mjs';
 import {STORAGE_KEY,MAX_TARGETS,MAX_QUANTITY,emptyPlanner,readPlanner,addTarget,setTargetQuantity,setOwnedQuantity} from './plannerState.mjs';
 
 const num=n=>n.toLocaleString();
@@ -50,10 +52,13 @@ export default function UpgradePlanner(){
   return()=>c.abort();
  },[ready,targetKey,choiceKey,retry]);
  const graph=state.targetKey===targetKey&&state.choiceKey===choiceKey&&state.retry===retry?state.graph:null;
- const inventory=useMemo(()=>new Map(model.inventory),[model.inventory]);
+ const {profile}=useProfile();
+ const [profileEnabled,setProfileEnabled]=useState(false),[zeroOverrides,setZeroOverrides]=useState(()=>new Set());
+ const inventory=useMemo(()=>{const manual=new Map(model.inventory);if(!profileEnabled)return manual;for(const id of zeroOverrides)manual.set(id,0);return observedInventory(profile,manual)},[model.inventory,profileEnabled,profile,zeroOverrides]);
  const plan=useMemo(()=>graph&&model.targets.length?calculateTargetMaterials(graph,new Map(model.targets.map(t=>[t.id,t.quantity])),inventory):null,[graph,model.targets,inventory]);
  function setOwned(id,value){
   if(value!==''&&!/^\d+$/.test(value))return;
+  setZeroOverrides(prev=>{const next=new Set(prev);if(value!==''&&Number(value)===0)next.add(id);else next.delete(id);return next});
   setModel(prev=>setOwnedQuantity(prev,id,Number(value)));
  }
  function owned(row){return <input type="number" min="0" step="1" aria-label={'Owned '+row.name} value={inventory.get(row.id)??''} placeholder="0" onChange={e=>setOwned(row.id,e.target.value)}/>;}
@@ -67,7 +72,7 @@ export default function UpgradePlanner(){
   <p>Plan several upgrades together. Shared ingredients and owned materials are counted once across all targets.</p>
   {!ready?<p role="status">Loading saved planner…</p>:<>
    {storageError&&<p role="alert" className="notice">Browser storage is unavailable. Changes may be lost when you leave this page.</p>}
-   <section className="wiki-panel"><h2>Target items</h2><div className="panel-body">
+   <ProfileInventoryControl enabled={profileEnabled} onChange={setProfileEnabled}/><section className="wiki-panel"><h2>Target items</h2><div className="panel-body">
     <form className="search-form" onSubmit={e=>{e.preventDefault();if(query.trim()){setSubmitted(query.trim());setSearchAttempt(n=>n+1)}else{setSubmitted('');setSearch({})}}}>
      <input aria-label="Search for target items" maxLength={100} placeholder="Search items (e.g. Titanium Drill)" value={query} onChange={e=>setQuery(e.target.value)}/><button disabled={!query.trim()}>Search</button>
     </form>
@@ -81,7 +86,7 @@ export default function UpgradePlanner(){
     <div className="material-heading"><h3>Combined upgrade requirements</h3>{plan&&<span>{plan.materials.length-remainingTypes} / {plan.materials.length} material types collected</span>}</div>
     {state.error?<p role="alert">Could not calculate the plan. <button type="button" onClick={()=>setRetry(n=>n+1)}>Retry</button></p>:!plan?<p role="status">Loading shared ingredient recipes…</p>:<>
      {model.choices.length>0&&<p><button type="button" onClick={()=>setModel(prev=>({...prev,choices:[]}))}>Reset recipe choices</button></p>}
-     <MaterialPlanResults graph={graph} plan={plan} targetLabel={num(targetCount)+' items across '+model.targets.length+' targets'} owned={owned} choose={choose} refresh={()=>setRetry(n=>n+1)} clearInventory={()=>setModel(prev=>({...prev,inventory:[]}))} markOwned={row=>setModel(prev=>setOwnedQuantity(prev,row.id,Math.max(new Map(prev.inventory).get(row.id)||0,row.needed)))} allowDirectTargets storageNote="Target items, owned quantities and recipe choices are saved in this browser. Update owned quantities after crafting or consuming materials; the planner does not change your inventory automatically."/>
+     <MaterialPlanResults graph={graph} plan={plan} targetLabel={num(targetCount)+' items across '+model.targets.length+' targets'} owned={owned} choose={choose} refresh={()=>setRetry(n=>n+1)} clearInventory={()=>{setModel(prev=>({...prev,inventory:[]}));setProfileEnabled(false);setZeroOverrides(new Set())}} markOwned={row=>setOwned(row.id,String(Math.max(inventory.get(row.id)||0,row.needed)))} allowDirectTargets storageNote="Target items, owned quantities and recipe choices are saved in this browser. Update owned quantities after crafting or consuming materials; the planner does not change your inventory automatically."/>
     </>}
    </section>}
   </>}

@@ -19,6 +19,7 @@ services:
     build: ./backend
     restart: unless-stopped
     environment:
+      HYPIXEL_API_KEY: ${HYPIXEL_API_KEY:-}
       CONTENT_DIR: /content
       DATABASE_URL: postgresql://skyblock:${POSTGRES_PASSWORD}@db:5432/skyblock
     volumes:
