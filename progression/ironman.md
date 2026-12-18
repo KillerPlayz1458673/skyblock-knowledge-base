@@ -52,6 +52,26 @@ Ordinary Bazaar purchases/sales, Auction House equipment purchases and trading o
 
 Follow the linked skill guides for the precise applicable gate. This matrix is a dependency check, not a fully validated master route.
 
+## Dependency checkpoints before expensive upgrades
+
+| Target | Prerequisite to complete first | Acquisition or profile constraint |
+|---|---|---|
+| First End setup | Combat 12 and Lone Adventurer quest | Void Sword, eight Ender pieces; do not assume End-specific strength elsewhere |
+| Healing before advanced Slayer | Zombie 1 → 3 → 6 → 7 | Wands upgrade in that order; earlier wand for first clears |
+| Mana Flux / Overflux | Wolf 4 / 6 | 0.28 gates; retain Wolf/Golden Teeth; do not use older level 6/7 guides |
+| Juju / Terminator | Enderman 5 / 7 | Final Destination at Enderman 4, not first T2; dungeonized use has additional Catacombs gates |
+| Blaze Slayer | Voidgloom T3 and Crimson Isle | Combat 22 for island; start with earlier daggers |
+| Vampire Slayer | Rift level-12 entry, Globulate and Sven III clear | Rift-local currencies, health and crafting |
+| Lava Fishing | Combat 22 island entry + actual rod/creature Fishing gate | Water first if lava equipment is unusable; separate trophy gates |
+| Worm Fishing | HOTM 4 Crystal Hollows access | Eligible fishing setup and location; verify current rod/creature |
+| Ironman Voidedge | Enderman 3 and Refined Mithril | Forge access HOTM 2; stage refined metal during Mining |
+| Ironman Mastiff/Pooch | Wolf 5/6 and Foraging resources | Fig Logs, Figstones and Slayer-drop Grizzly Salmon; see Wolf recipe ledger |
+| Passive collection setup | Redstone bag, Cobblestone IX for Super Compactor, Coal VII for Lava Bucket | Collection unlock and material stock are separate |
+| Experimentation | Enchanting 10 | Free refresh timer and paid reset differ; stock vanilla XP bottles |
+| Garden cap upgrades | Distinct contest gold crops and medals/tickets | Cap and Farming XP both needed; reserve materials for tools |
+
+These are dependency checkpoints, not a forced linear skill order. Open each linked skill guide for actual acquisition and equipment use gates; avoid queueing a late-game upgrade ahead of its required collection, prior boss clear or level. [Account-wide systems](/systems/), [Combat](/skills/combat/ironman/), [Mining](/skills/mining/ironman/).
+
 ## Parallel progression and spending rules
 
 1. Reserve coins for required fees, dungeon reward chests, Forge and planned crafts before discretionary spending.
@@ -84,7 +104,7 @@ Use the [account-wide systems index](../../systems/) for accessories, pets, equi
 - [Enchanting](../../skills/enchanting/ironman/index.md)
 - [Dungeon floors](../../skills/combat/dungeons/index.md)
 
-## Optimization methodology (future audit)
+## Optimization methodology
 
 Measure active minutes, net coins per hour, XP per hour, unlock dependencies and time-gated delays separately. Upgrade payback = incremental cost / incremental net coins per hour, when positive. For Ironman add missing materials, self-gather time and actual coin fees; never count unsellable market value as cash. Measure multiple sessions and record date, patch, gear, perks, buffs and downtime. Do not publish unsupported rate estimates.
 

@@ -3,7 +3,7 @@ title: Combat Progression — Ironman
 permalink: /skills/combat/ironman/
 guide_type: "Progression"
 profile_scope: "Ironman"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Combat Progression — Ironman
@@ -126,6 +126,33 @@ The August 25, 2026 balancing change recorded on the mob wiki pages raised regul
 |---:|---:|---:|
 | 600 regular Zealots | 65,400 | 98,100 |
 | 400 Bruisers | 68,800 | 103,200 |
+
+## Combat training and survivability checkpoints
+
+| From Combat | To Combat | Remaining XP at exact starting level |
+|---:|---:|---:|
+| 12 | 16 | 75,000 |
+| 16 | 18 | 125,000 |
+| 18 | 20 | 300,000 |
+| 20 | 22 | 700,000 |
+| 22 | 27 | 3,500,000 |
+| 27 | 32 | 6,000,000 |
+| 32 | 37 | 8,500,000 |
+| 37 | 42 | 11,000,000 |
+| 42 | 60 | 81,450,000 |
+
+For ordinary eligible mob XP, multiply base XP by (1 + Combat Wisdom/100); then multiply by actual successful kills per minute. Bestiary claims are separate milestone rewards; do not inflate repeatable rates with them. Private-island spawned mobs do not award Combat XP on kill. Unique Slayer tier wins give permanent Combat Wisdom; first clears are useful even if another route gives faster repeatable XP.
+
+Effective health against regular damage = Health × (1 + Defense/100); for true damage substitute True Defense. At 1,500 health and 400 defense, regular EHP is 7,500. Adding 100 defense yields 9,000 (+20%); adding 200 health yields 8,500 (+13.3%). Neither comparison predicts a true-damage encounter. Check healing/regen and mechanics in addition to EHP. At 100% Crit Chance, extra Crit Chance ordinarily has no benefit to critical-hit frequency; some item mechanics may use excess chance.
+
+| Healing milestone | Required Zombie Slayer | Base healing per second | Seven-second total |
+|---|---:|---:|---:|
+| Wand of Healing | 1 | 60 | 420 |
+| Wand of Mending | 3 | 90 | 630 |
+| Wand of Restoration | 6 | 120 | 840 |
+| Wand of Atonement | 7 | 170 | 1,190 |
+
+Use the currently available wand and upgrade after its gate, not before. Florid Zombie Sword can be purchased by Standard; Ironman needs Healing Tissue from Floor V+ for its recipe. Dungeonized Florid requires Catacombs 18 in dungeons; that is not an overworld use requirement. [Combat](https://hypixelskyblock.minecraft.wiki/w/Combat), [Combat Wisdom](https://hypixelskyblock.minecraft.wiki/w/Combat_Wisdom), [Effective Health](https://hypixelskyblock.minecraft.wiki/w/Effective_Health), [Healing](https://hypixelskyblock.minecraft.wiki/w/Healing), [Florid](https://hypixelskyblock.minecraft.wiki/w/Florid_Zombie_Sword).
 
 ## Sources and verification
 

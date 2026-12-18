@@ -3,7 +3,7 @@ title: Zombie Slayer — Revenant Horror — Normal
 permalink: /skills/combat/slayers/zombie/
 guide_type: "Slayer"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Zombie Slayer — Revenant Horror — Standard
@@ -54,7 +54,7 @@ AP ranges are editorial starting targets, not equip requirements or guarantees. 
 
 | Tier | Suggested loadout and readiness |
 |---|---|
-| 1 | Undead Sword (Smite, Sharpness); Lapis Armor (Fierce); any owned combat pet; 50–100 AP |
+| 1 | Undead Sword (Smite for undead); Lapis Armor (Fierce); any owned combat pet; 50–100 AP |
 | 2 | Undead Sword + Glacite/Hardened Diamond in Crypts; compare Void Sword with actual outside-End damage; Enderman; Wand of Healing after Zombie 1; 100–150 AP |
 | 3 | AOTD + Strong Dragon (Fierce); Lion; Wand of Mending at Zombie 3; 200–300 AP. Swap to Revenant Falchion at Zombie 3. |
 | 4 | Revenant Falchion + Strong Dragon or Shadow Assassin (F5); Lion; Mending/Restoration, Radiant or Mana Flux; 300–450 AP. Reaper Falchion at Zombie 6. |
@@ -80,9 +80,44 @@ Zombie 3–6: healing upgrades and useful recipes; 7: T5 and stronger healing; 8
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 1 | 5 | Wand of Healing |
+| 3 | 200 | Wand of Mending |
+| 6 | 20,000 | Wand of Restoration |
+| 7 | 100,000 | Wand of Atonement / T5 eligibility |
+| 8 | 400,000 | Completion perk |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (coins) |
+|---|---:|---:|---:|
+| 5 → 200 | 2 | 8 | 60,000 |
+| 200 → 20,000 | 3 | 198 | 3,960,000 |
+| 20,000 → 100,000 | 4 | 160 | 8,000,000 |
+| 100,000 → 400,000 | 5 | 200 | 20,000,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+Keep the previous wand until the next level is earned. At Zombie 6 Restoration provides 120 health/s before modifiers; Atonement at 7 provides 170. A T4 clear is also needed for T5. Do not require Atonement for the grind to Zombie 7.
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Zombie_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Revenant_Horror), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+
 ## Efficiency and troubleshooting
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (coins) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 400.00 | — |
+| 2 | 300.00 | 5.00× |
+| 3 | 200.00 | 4.00× |
+| 4 | 100.00 | 5.00× |
+| 5 | 66.67 | 3.00× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

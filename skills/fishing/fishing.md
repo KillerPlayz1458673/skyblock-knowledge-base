@@ -3,7 +3,7 @@ title: Fishing Progression
 permalink: /skills/fishing/normal/
 guide_type: "Progression"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Fishing Progression
@@ -500,6 +500,10 @@ Sources [1,40]. Check the effective stat in the current location, including temp
 For eligible sea-creature fishing, modeled creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). At 80 SCC and 10 Double Hook Chance this is 0.88; at 90 SCC and 10 it is 0.99 (+12.5%). At 100 SCC and 20 Double Hook Chance it is 1.20. Multiply by completed casts per elapsed hour rather than estimating casts from the outdated Fishing Speed equation. This model excludes special catches, private-island SCC penalties, eligibility and kill downtime. [SCC](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
 
 At a location's speed cap, extra speed cannot improve the capped stat; compare SCC, double hooks and survival instead. For Ironman choose the route supplying the needed rod materials even if XP is lower; for Standard compare net sales only after bait and other costs.
+
+## Cross-skill recipe reserve
+
+If progressing Blaze Slayer, retain nine Gold Magmafish for the two dagger upgrade stages beyond the starter pair; see [Blaze Slayer](../combat/slayers/blaze.md) for the full ledger. Do not sell these before budgeting rod upgrades. Gold Magmafish represents 6,400 base Magmafish each under the current 80×80 conversion.
 
 ## Sources and verification
 

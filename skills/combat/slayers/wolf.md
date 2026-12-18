@@ -3,7 +3,7 @@ title: Wolf Slayer — Sven Packmaster — Normal
 permalink: /skills/combat/slayers/wolf/
 guide_type: "Slayer"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Wolf Slayer — Sven Packmaster — Standard
@@ -70,7 +70,7 @@ Do not use outdated 2M-health T4 assumptions. Dodge Ferocious Charge; Bloodfrenz
 
 ## Current recipe dependencies
 
-The final 0.28 recipe adjustments supersede earlier bullets in the same patch notes: Armor of the Pack uses ordinary Wolf Teeth (512 for the set), not Gold Teeth. Armor of Growth is unlocked at Dark Wood Logs VI and needs 384 Enchanted Dark Oak Logs for the set. Reserve 256 Enchanted Fig Logs for the Mastiff set; the Pooch upgrade also requires two Grizzly Salmon and 32 Figstones. Mana Flux needs 16 Gold Teeth. Pooch is a Wolf VI target. Start these cross-skill materials while leveling Wolf rather than waiting until the unlock. See the official 0.28 release notes below; verify remaining recipe components at crafting time.
+The final 0.28 recipe adjustments supersede earlier bullets in the same patch notes: Armor of the Pack uses ordinary Wolf Teeth (512 for the set), not Gold Teeth. Armor of Growth is unlocked at Dark Wood Logs VI and needs 384 Enchanted Dark Oak Logs for the set. Reserve 256 Enchanted Fig Logs for the Mastiff set; the Pooch upgrade also requires two Grizzly Salmon and 32 Figstones. Mana Flux needs 16 Gold Teeth. Pooch is a Wolf VI target. Start these cross-skill materials while leveling Wolf rather than waiting until the unlock. See [Foraging progression](/skills/foraging/normal/) for the wood route; Grizzly Salmon is a Slayer drop, not a wood resource. See the official 0.28 release notes below; verify remaining recipe components at crafting time.
 
 ## When to move up
 
@@ -84,9 +84,49 @@ Radiant → Mana Flux → Overflux → Plasmaflux as eligible. Check the 0.28 re
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 2 | 30 | Edible Mace / Radiant |
+| 3 | 250 | Armor of the Pack |
+| 4 | 1,500 | Shaman / Mana Flux |
+| 5 | 5,000 | Mastiff |
+| 6 | 20,000 | Pooch / Overflux |
+| 7 | 100,000 | T5 eligibility |
+| 8 | 400,000 | Plasma Nucleus eligibility |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (coins) |
+|---|---:|---:|---:|
+| 30 → 250 | 2 | 9 | 67,500 |
+| 250 → 1,500 | 3 | 13 | 260,000 |
+| 1,500 → 5,000 | 3 | 35 | 700,000 |
+| 5,000 → 20,000 | 4 | 30 | 1,500,000 |
+| 20,000 → 100,000 | 4 | 160 | 8,000,000 |
+| 100,000 → 400,000 | 5 | 200 | 20,000,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+Patch 0.28 supersedes old wolf recipes and gates. For the first T4 clear use the best available lower-tier gear; Mastiff is a level 5 reward, not an entry requirement. For T5, require Combat 25, Wolf 7 and T4 clear; do not use older Sven HP or spawn budgets. Save Wolf Teeth for the 512-tooth Armor of the Pack set and 16 Golden Teeth for Mana Flux separately.
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Wolf_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Sven_Packmaster), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+[Released 0.28 changes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/).
+
 ## Efficiency and troubleshooting
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (coins) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 400.00 | — |
+| 2 | 300.00 | 5.00× |
+| 3 | 200.00 | 4.00× |
+| 4 | 100.00 | 5.00× |
+| 5 | 66.67 | 3.00× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

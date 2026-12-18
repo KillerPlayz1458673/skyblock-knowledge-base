@@ -3,7 +3,7 @@ title: Accessory Power
 permalink: /systems/accessories/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Accessory Power
@@ -48,6 +48,19 @@ A complete accessory-by-accessory price-ranked catalogue is not yet validated; t
 0.27.3 adds nine free bag slots, lowers Jacobus slot prices (later purchases capped at 10M coins each), and removes direct XP from buying slots. Enrichments grant one tuning point each. Prioritize free capacity before buying slots. Use the actual family tooltip for AP and compare incremental gains.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Accessory upgrade decision by incremental AP
+
+| Upgrade | Normal AP increase | Illustrative maximum spend at 100k coins/AP |
+|---|---:|---:|
+| New Common family | 3 | 300,000 |
+| Common → Uncommon | 2 | 200,000 |
+| Uncommon → Rare | 3 | 300,000 |
+| Rare → Epic | 4 | 400,000 |
+| Epic → Legendary | 4 | 400,000 |
+| Legendary → Mythic | 6 | 600,000 |
+
+These ceilings are examples, not current prices. For a normal power, its scalable stat multiplier follows 29.97 × ln(1 + 0.0019 × AP)^1.2. Compare the delta at your existing AP, not the increase from zero. At 250 AP the multiplier is about 9.64; at 500 about 18.46; at 750 about 25.91 (rounded). Unique power bonuses do not scale with AP. Nine identical stones unlock a power; check the power's Combat requirement before buying all nine. Each complete 10 AP supplies a tuning point; enrichments provide additional points according to the current patch. [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power), [Power Stones](https://hypixelskyblock.minecraft.wiki/w/Power_Stones). For Ironman replace the spend column with minutes per AP and separate time-gated events.
 
 ## Related guides
 

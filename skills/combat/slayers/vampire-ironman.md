@@ -3,7 +3,7 @@ title: Vampire Slayer — Riftstalker Bloodfiend — Ironman
 permalink: /skills/combat/slayers/vampire-ironman/
 guide_type: "Slayer"
 profile_scope: "Ironman"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Vampire Slayer — Riftstalker Bloodfiend — Ironman
@@ -76,9 +76,45 @@ Vampire levels unlock local combat upgrades and Rift Time; work toward level 5 a
 
 Use the current Rift Maddox reward interface for eligible drops; do not assume overworld RNG Meter rules apply. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 1 | 20 | Early rewards |
+| 2 | 75 | Local upgrades |
+| 3 | 240 | Mid-tier rewards |
+| 4 | 840 | Silver-Twist Karambit |
+| 5 | 2,400 | Dentist Relic eligibility |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (Motes) |
+|---|---:|---:|---:|
+| 0 → 20 | 1 | 2 | 4,000 |
+| 20 → 75 | 2 | 3 | 12,000 |
+| 75 → 240 | 2 | 7 | 28,000 |
+| 240 → 840 | 3 | 10 | 50,000 |
+| 840 → 2,400 | 4 | 13 | 91,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+The fee currency is Motes, not overworld coins; local Hearts, ice and healing are not interchangeable with overworld armor. Plan first T4 without Silver-Twist and first T5 without the Dentist Relic. Count remaining Rift Time, travel and spills/deaths before committing to another quest.
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Vampire_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Riftstalker_Bloodfiend), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+
 ## Efficiency and troubleshooting
 
-Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Keep earned materials distinct from realized NPC proceeds; a market quote is not Ironman cash. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (Motes) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 200.00 | — |
+| 2 | 160.00 | 2.50× |
+| 3 | 83.33 | 2.40× |
+| 4 | 58.33 | 2.00× |
+| 5 | 66.67 | 1.25× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

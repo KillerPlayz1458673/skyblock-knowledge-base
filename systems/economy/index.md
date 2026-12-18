@@ -3,7 +3,7 @@ title: Economy
 permalink: /systems/economy/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Economy
@@ -41,6 +41,12 @@ Reliable repeatable method, reserve for next objective, measured net rates, a re
 0.27.3 sharply reduced NPC crop prices and raised several gemstone prices. For example, wheat is 2.5 coins, melon slice 0.5, sugar cane 1.5, mushroom 3.5, and rough topaz 5 (raw units). Recalculate every Ironman income estimate rather than applying old farming benchmarks. 0.28 further changes resource sources. Measure actual sale revenue and consumables in the current patch; these examples are not hourly rates.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Net proceeds and reserve example
+
+Bazaar ordinary sale tax is 1.25%, lowered to 1% with the maximum Bazaar Flipper perk. On a hypothetical 10M sale, that is 125k or 100k respectively, before other charges. If the inputs cost 9.7M, the first case yields 175k, not 300k. A fee or event modifier can change this; check the claim preview, not an old profit screenshot. [Bazaar](https://hypixelskyblock.minecraft.wiki/w/Bazaar).
+
+For a gear purchase, leave a reserve for the next 10 paid quests or the next eligible dungeon reward chest plus consumables. For example 40 T4 base-fee Enderman quests cost 2M before death, discounts and loot; this is a budgeting example only. Ironman uses NPC proceeds and owned coins, never hypothetical Bazaar proceeds. Track passive minion revenue separately from repeatable active time.
 
 ## Related guides
 

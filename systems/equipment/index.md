@@ -3,7 +3,7 @@ title: Equipment
 permalink: /systems/equipment/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Equipment
@@ -43,6 +43,17 @@ All four slots filled for main activities, requirements met, reforges matched to
 Peony is the current name of Lotus equipment (May 6, 2026). Rift Necklace no longer grants base Magic Find and reaches base Mythic at eight secured charms in 0.27.3. Do not buy it or recommend it on the basis of obsolete Magic Find stats. Compare dungeon scaling only on compatible pieces.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Equipment dependency and replacement test
+
+| Slot | Accessible bridge | Later option and gate |
+|---|---|---|
+| Necklace | Ender Necklace | Rift Necklace after early Rift quest; Bone Necklace from F4 |
+| Cloak | Ender Cloak | David's Cloak via Hunting; Shadow Assassin Cloak from F5 |
+| Belt | Ender Belt | Adaptive Belt from F2; Implosion Belt at Sulphur IX for compatible damage |
+| Gloves / bracelet | Ender Gauntlet | Soulweaver Gloves from F6; Gauntlet of Contagion at Combat 22 and Mycelium X recipe |
+
+Dungeon chest acquisition and actual use requirement are distinct. Check the use and dungeonization tooltip, particularly for first clears and Ironman. Compare the full affected build including reforge and set effect; Ender equipment has a conditional island bonus, while Rift Necklace scales with Timecharms. Do not replace a piece simply because its rarity is higher. [Combat progression](/skills/combat/normal/), [Rift Necklace](https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace), [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment).
 
 ## Related guides
 

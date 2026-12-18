@@ -3,7 +3,7 @@ title: Bestiary
 permalink: /systems/bestiary/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Bestiary
@@ -39,6 +39,10 @@ All accessible low-effort tiers checked; next milestone estimated by measured ki
 Account for the August 4, 2026 Bestiary rebalance and 0.28 families including Redstone Piglin, Park Spirits, Poochtergeist and Restless Spirit. Do not carry over old kill thresholds. Use current family counters and distinguish family rewards from overall milestones.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Milestone claim decision
+
+Ten additional family tiers give one overall milestone; each milestone grants one Health. Every fifth milestone grants Combat XP and every tenth grants 10 SkyBlock XP. The XP claims can accumulate. If you are at 47 milestones plus four family tiers toward the next, reaching milestone 50 needs 26 more family tiers. Compare nearby fast-to-complete families rather than killing a rare mob just for one tier. Keep milestone claim XP separate from repeatable mob XP; the documented milestone XP is not scaled by Combat Wisdom (pet XP effects are described separately and require verification). [Bestiary](https://hypixelskyblock.minecraft.wiki/w/Bestiary).
 
 ## Related guides
 

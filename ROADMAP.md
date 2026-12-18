@@ -6,7 +6,7 @@ This file is the project backlog and decision log. The goal is a progression-fir
 
 ## How to use this roadmap
 
-- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-08 have received a second source/math pass; collect remaining live evidence in parallel with the next editorial priority, **P2-09: Combat and Slayer validation**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
+- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-11 have received a second source/math pass; collect remaining Phase 2 live evidence in parallel with the next data priority, **P3-01: Location/island reference**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
 - Keep stable IDs. Add new tasks here before starting them; record scope changes and deferred work instead of dropping them.
 - Statuses: **Done** = implementation delivered; **Partial** = implemented or written but scope/validation incomplete; **Planned** = not started or not established; **Deferred** = intentionally postponed. **Done** does not imply every game fact or deployment was independently verified.
 - Treat a written guide, imported item record, working calculator and verified game mechanic as separate milestones.
@@ -56,7 +56,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
 
-**2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
+**2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-09–11 follow-up](audits/phase-2-combat-systems-2026-12-18.md) records the Combat, system and cross-skill checks. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
@@ -68,9 +68,9 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | P2-06 | Hunting: Standard and Ironman | Source/math pass shipped; live verification open | Audit shard/attribute progression, traps, critter safari, charm/forest/water/combat hunting, shard fusion, fortune and XP guides. |
 | P2-07 | Enchanting | Source/math pass shipped; live verification open | Validate experiments, progression, XP sources, gates and accessible gear/enchant guidance, with profile distinctions where material. |
 | P2-08 | Alchemy | Source/math pass shipped; live verification open | Verify brewing routes, ingredient costs, XP calculations, and Ironman alternatives. |
-| P2-09 | Combat and Slayer guides | Partial | Validate practical gear/loadouts, boss tier readiness, slayer progression, actual requirements versus suggested thresholds, cost/rates, Standard/Ironman alternatives and item links. |
-| P2-10 | Account-wide systems | Partial | Revisit accessories/Magical Power, pets, equipment, minions, economy, SkyBlock Levels, collections, Bestiary, Museum, Rift, mayors/events and recurring activities. Add milestone targets, requirements, tradeoffs and cross-skill effects. |
-| P2-11 | Cross-skill and progression consistency pass | Partial | Ensure later guides do not assume gear or levels unavailable on the recommended earlier path. Audit duplicated/contradictory advice and terminology. |
+| P2-09 | Combat and Slayer guides | Source/math pass shipped; live verification open | Validate practical gear/loadouts, boss tier readiness, slayer progression, actual requirements versus suggested thresholds, cost/rates, Standard/Ironman alternatives and item links. |
+| P2-10 | Account-wide systems | Source/math pass shipped; live verification open | Revisit accessories/Magical Power, pets, equipment, minions, economy, SkyBlock Levels, collections, Bestiary, Museum, Rift, mayors/events and recurring activities. Add milestone targets, requirements, tradeoffs and cross-skill effects. |
+| P2-11 | Cross-skill and progression consistency pass | Source/math pass shipped; live verification open | Ensure later guides do not assume gear or levels unavailable on the recommended earlier path. Audit duplicated/contradictory advice and terminology. |
 
 **Definition of a completed guide (all six gates):**
 
@@ -178,11 +178,12 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | 2026-12-16 | Self-hosted wiki and data integration developed, including NEU supplement, item audit, artwork, expandable recipes and acquisition links. |
 | 2026-12-17 | Owner requested homepage daily tracker and then skipped server-side tracker storage in favor of calculations. v0.5.1 materials calculator and v0.5.2 browser-local upgrade planner shipped. |
 | 2026-12-17 | Owner flagged roadmap drift. Establish this living roadmap and resume the original progression/data objectives before further dashboard expansion. |
+| 2026-12-18 | Completed the additional P2-09–11 source/math and dependency pass; Phase 2 development pass proceeds to P3 while empirical and exhaustive validation remains open. |
 | 2026-12-17 | Owner approved the full Phase 2 revision. All 100 in-scope pages structurally revised, two master drafts reconciled, selected patch/mechanics checked and corpus tests added. Empirical and exhaustive fact verification remains open; no dashboard expansion. |
 
 ### Immediate next tasks
 
-- P2-01–08: finish live appearance and item-reference tests after deploying. Obtain targeted gameplay samples and reconcile any conflicting tool, perk or recipe records listed in the mechanics follow-up audit. These tasks are not fully closed against the six-gate definition.
-- P2-09: the next source/editorial workstream is Combat and Slayer validation, then P2-10 and P2-11. No new dashboard work is implied.
+- P2-01–11: finish live appearance and item-reference tests after deploying. Obtain targeted gameplay samples and reconcile conflicting tool, perk or recipe records listed in both mechanics follow-up audits. These tasks are not fully closed against the six-gate definition.
+- P3-01: the next source/data workstream is the location/island reference, beginning with Mining and linked NPCs, activities and drops. No unrelated dashboard work is implied.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.

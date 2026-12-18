@@ -3,7 +3,7 @@ title: Spider Slayer — Tarantula Broodfather — Normal
 permalink: /skills/combat/slayers/spider/
 guide_type: "Slayer"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Spider Slayer — Tarantula Broodfather — Standard
@@ -78,9 +78,47 @@ Prioritize spider accessories and bow, then level 7 for T5. Digested Mosquito, V
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 3 | 200 | Early specialist gear |
+| 5 | 5,000 | Tarantula Minion I |
+| 6 | 20,000 | Higher reward eligibility |
+| 7 | 100,000 | Survivor Cube / T5 eligibility |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (coins) |
+|---|---:|---:|---:|
+| 200 → 5,000 | 3 | 48 | 960,000 |
+| 5,000 → 20,000 | 4 | 30 | 1,500,000 |
+| 20,000 → 100,000 | 4 | 160 | 8,000,000 |
+| 100,000 → 400,000 | 5 | 200 | 20,000,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+For T5, the 10M-health first boss is followed by the 20M-health Conjoined Brood. The first phase alone does not award the 1,500 XP. Enter with enough healing for both phases; T5 additionally requires Combat 25, Spider 7 and T4 completion.
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Spider_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Tarantula_Broodfather), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+
+### Recipe reserve
+
+At Spider 6, the Scorpion Foil upgrade consumes Tarantula Fang, 8 Tarantula Catalysts and 32 Tarantula Silk (4,096 Tarantula Web and 163,840 Flint raw equivalents). Ironman reserve those alongside armor materials; Standard compare complete weapon versus incremental materials. [Scorpion Foil recipe](https://hypixelskyblock.minecraft.wiki/w/Scorpion_Foil).
+
 ## Efficiency and troubleshooting
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (coins) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 400.00 | — |
+| 2 | 300.00 | 5.00× |
+| 3 | 200.00 | 4.00× |
+| 4 | 100.00 | 5.00× |
+| 5 | 66.67 | 3.00× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

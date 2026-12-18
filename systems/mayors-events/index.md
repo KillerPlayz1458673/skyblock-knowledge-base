@@ -3,7 +3,7 @@ title: Mayors and Events
 permalink: /systems/mayors-events/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Mayors and Events
@@ -44,6 +44,10 @@ Confirm live perk and start/end in Calendar, define target reward and quantity, 
 0.27.2 is the official Minister update. Diana's Frenzied Growth is +25 Pet Growth in 0.28 when active; check the elected perk, not just the candidate. Fishing Festival and Mining Fiesta routes must use current skill activity guides rather than pre-0.28 gear.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Event preparation and scheduling
+
+One SkyBlock year spans 124 real hours, so the election window does not recur at the same local weekday/time. Use the live calendar and the actually elected mayor/minister perk. Prepare before the window: Diana pet/appropriate combat setup; Cole mining speed and fuel; Marina fishing speed and creature gear; Aatrox Slayer fee reserve; Derpy brewing supplies and inventory space. Do not assume a perk is active merely because the mayor is elected. Use measured eligible output improvement versus displaced activities; if the event lasts one hour and preparation takes a half hour, include both in the efficiency comparison. [Mayor Election](https://hypixelskyblock.minecraft.wiki/w/Mayor_Election).
 
 ## Related guides
 

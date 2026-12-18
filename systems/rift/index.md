@@ -3,7 +3,7 @@ title: The Rift
 permalink: /systems/rift/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # The Rift
@@ -33,6 +33,12 @@ Secure all eight charms, verify Necklace outside-Rift stats, then pursue remaini
 Entry at SkyBlock 12 is verified. The eight charms in order are Supreme, Chicken N Egg, mirrored Mirrorverse Timecharm, SkyBlock Citizen, Living, Globulate, Vampiric and Celestial. Supreme unlocks West Village, Dreadfarm, Mirrorverse and Cake House; Chicken N Egg and Mirrorverse unlock Village Plaza; Citizen unlocks Living Cave; Living unlocks Colosseum; Globulate unlocks Barrier Street and Stillgore Château; Vampiric unlocks Mountaintop; Celestial unlocks Wizardman Bureau. Total XP from the eight is 800. Consult individual charm recipes for exact materials.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Infusion and Timecharm milestones
+
+Free Dimensional Infusion regenerates every four hours and stores at most three. If the stored count is two, four more hours can fill the third; further waiting at cap does not add a fourth. Paid entry alternatives include 32 Grand Experience Bottles or 200 Bits; compare actual available resources and use free stock first. Entry is consumed when leaving the Rift Wizard Tower, not merely portaling in. The Rift Prism and eligible Tal Ker offer are alternate access routes.
+
+At SkyBlock level 12, prioritize Supreme Timecharm and claim Rift Necklace; progress the eight charms in order. Secure Globulate for Stillgore Château access and check the Sven III completion requirement before local Slayer. Eight charms award 800 SkyBlock XP (eight levels worth), not eight skill levels. Overworld healing and AP do not substitute for local gear. [Rift Dimension](https://hypixelskyblock.minecraft.wiki/w/Rift_Dimension), [Riftstalker Bloodfiend](https://hypixelskyblock.minecraft.wiki/w/Riftstalker_Bloodfiend).
 
 ## Related guides
 

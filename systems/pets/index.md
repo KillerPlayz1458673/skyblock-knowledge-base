@@ -3,7 +3,7 @@ title: Pets
 permalink: /systems/pets/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Pets
@@ -44,6 +44,12 @@ One leveled activity pet → correct rarity for key ability → specialized pet 
 0.28: buy Common Rock at the Rock Petting Zoo; mining milestones no longer award it. Catch a Common Sea Walker for Angler Marvin to obtain Common Dolphin; progress Hub Fishing Challenges to the Massive Dolphin Charm from Mythic Water Hydra. Old Sea Creature milestones are removed. Diana's Frenzied Growth grants +25 Pet Growth when active. Golden Dragon and Ender Dragon no longer provide their former Magic Find bonuses after 0.27.3.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Pet XP and rarity budget
+
+Train with a matching skill when practical. Documented cross-skill Pet XP is divided by 3; nonmatching Alchemy/Enchanting adds a /4 factor (combined /12). For example, 120,000 earned Alchemy XP would contribute 10,000 base XP to an unrelated pet before other multipliers. Fishing XP has an additional 1.5 multiplier; do not apply that to another skill. Pet Growth adds pet XP, not drop rarity. Compare total time to level the actual pet (including Kat wait), not skill XP/hour alone. Wisp uses Gabagool rather than ordinary skill XP.
+
+For each planned pet write down current rarity and level, the desired perk, the actual Kat materials and coin fee, and whether the pet will be unavailable for another objective. Keep a usable alternate pet. Standard can price finished pets versus the upgrade path; Ironman stages collection drops before queuing Kat. [Pet leveling](https://hypixelskyblock.minecraft.wiki/w/Pets), [0.28 release](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/).
 
 ## Related guides
 

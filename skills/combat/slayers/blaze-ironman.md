@@ -3,7 +3,7 @@ title: Blaze Slayer — Inferno Demonlord — Ironman
 permalink: /skills/combat/slayers/blaze-ironman/
 guide_type: "Slayer"
 profile_scope: "Ironman"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Blaze Slayer — Inferno Demonlord — Ironman
@@ -74,9 +74,56 @@ Prioritize dagger pair upgrades and Wisp progression. Higher levels unlock valua
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 2 | 30 | Firedust / Twilight |
+| 3 | 250 | Early specialist progression |
+| 4 | 1,500 | Mid-tier upgrades |
+| 5 | 5,000 | Advanced drops |
+| 6 | 20,000 | Pyrochaos / Deathripper |
+| 7 | 100,000 | Advanced rare drops |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (coins) |
+|---|---:|---:|---:|
+| 0 → 30 | 1 | 6 | 60,000 |
+| 30 → 250 | 2 | 9 | 225,000 |
+| 250 → 1,500 | 3 | 13 | 780,000 |
+| 1,500 → 5,000 | 3 | 35 | 2,100,000 |
+| 5,000 → 20,000 | 3 | 150 | 9,000,000 |
+| 20,000 → 100,000 | 4 | 160 | 24,000,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+Blaze quest fees are materially higher than other overworld Slayers. Budget both dagger branches, not just the stronger one; a correct attunement and survival can matter more than displayed damage. Use the highest eligible pair available, with the first T4 clear on the earlier pair if necessary.
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Blaze_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Inferno_Demonlord), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+
+### Recipe reserve
+
+| Pair milestone | Incremental materials beyond previous pair |
+|---|---|
+| Blaze 4: Kindlebane + Mawdredge | 1 Gold Magmafish, 1 Enchanted Sulphur Cube, 16 Molten Powder |
+| Blaze 6: Pyrochaos + Deathripper | 8 Gold Magmafish, 16 Enchanted Sulphur Cubes, 32 Inferno Vertices, 128 Molten Powder |
+| Combined beyond starter pair | 9 Gold Magmafish, 17 Enchanted Sulphur Cubes, 32 Inferno Vertices, 144 Molten Powder |
+
+On Ironman, build the [Magmafish branch in Fishing](/skills/fishing/ironman/) and source Inferno Vertices from eligible Inferno Minion production before the late upgrade. Use the starter pair until Blaze 4, not the upgrades to earn their own unlock. [Kindlebane](https://hypixelskyblock.minecraft.wiki/w/Kindlebane_Dagger), [Mawdredge](https://hypixelskyblock.minecraft.wiki/w/Mawdredge_Dagger).
+
 ## Efficiency and troubleshooting
 
-Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Keep earned materials distinct from realized NPC proceeds; a market quote is not Ironman cash. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (coins) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 2,000.00 | — |
+| 2 | 1,000.00 | 5.00× |
+| 3 | 600.00 | 4.00× |
+| 4 | 300.00 | 5.00× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

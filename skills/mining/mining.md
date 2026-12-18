@@ -3,7 +3,7 @@ title: Mining Progression
 permalink: /skills/mining/normal/
 guide_type: "Progression"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Mining Progression
@@ -522,6 +522,10 @@ The X655's [complete Forge tree](https://hypixelskyblock.minecraft.wiki/w/Titani
 | X655 | 93 | 133 | 67 | 32 |
 
 The last stage also needs 16 Gemstone Mixtures, 30 Corleonite and one Flawless Ruby Gemstone; the final Forge job is 30 seconds, not the total crafting delay. From scratch, 93 Refined Titanium = 238,080 Titanium; 133 Refined Mithril = 3,404,800 Mithril; 67 Refined Diamond = 3,430,400 Diamond. Start the long refinements while doing commissions. On Standard price the remaining tree or buy the finished drill; on Ironman collect only deficits and continue using your current drill until the new one is usable. Final upgrade to Divan's Drill requires HOTM 7, Divan's Alloy and 50 million coins.
+
+## Combat recipe reserve
+
+Keep one Refined Mithril reserved for Voidedge Katana if Enderman Slayer 3 is an upcoming priority. This is separate from drill and armor recipe stock. See the linked Enderman Slayer guide before selling or consuming the Forge output. [Related Enderman Slayer guide](../combat/slayers/enderman.md).
 
 ## Sources and verification
 

@@ -3,7 +3,7 @@ title: Enderman Slayer — Voidgloom Seraph — Normal
 permalink: /skills/combat/slayers/enderman/
 guide_type: "Slayer"
 profile_scope: "Standard"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Enderman Slayer — Voidgloom Seraph — Standard
@@ -76,9 +76,44 @@ Enderman 4: Final Destination; 5: Juju and Vorpal; 6: Atomsplit; 7: Terminator a
 
 If the RNG Meter is available for this Slayer, set it only to an eligible desired drop; meter progress does not make an otherwise ineligible drop available. Claim level rewards and track remaining guaranteed materials before starting a long grind.
 
+## Milestone and quest budget
+
+| Slayer level | Cumulative Slayer XP | Target |
+|---:|---:|---|
+| 3 | 250 | Voidedge Katana |
+| 4 | 1,500 | Final Destination |
+| 5 | 5,000 | Juju / Vorpal |
+| 6 | 20,000 | Atomsplit |
+| 7 | 100,000 | Terminator |
+
+| Starting XP → target XP | Repeat tier | Successful quests | Base fees (coins) |
+|---|---:|---:|---:|
+| 30 → 250 | 1 | 44 | 88,000 |
+| 250 → 1,500 | 2 | 50 | 375,000 |
+| 1,500 → 5,000 | 2 | 140 | 1,050,000 |
+| 5,000 → 20,000 | 3 | 150 | 3,000,000 |
+| 20,000 → 100,000 | 4 | 160 | 8,000,000 |
+
+These are independent planning intervals assuming the tier is already unlocked, successful clears, no discount, no bonus XP, and exact starting XP; previous-tier first clears and XP overflow can change the total. For actual current XP X, use ceiling((target − X)/tier XP). At a measured success rate p, reserve approximately fee × successful quests / p; this is an expectation, not a guaranteed maximum. Lower tiers remain valid if the suggested tier is not yet reliably clearable.
+
+Voidedge requires the preceding Voidwalker Katana, one Null Ovoid and one Refined Mithril. Ironman pre-stage the [Forge component](/skills/mining/ironman/); Standard can buy the sword, but cannot bypass Enderman 3. Final Destination is Enderman 4, not first-T2 equipment. Keep lower-tier armor, healing and summons until the unlock. [Voidedge recipe](https://hypixelskyblock.minecraft.wiki/w/Voidedge_Katana).
+
+[Slayer levels and XP](https://hypixelskyblock.minecraft.wiki/w/Enderman_Slayer), [boss table](https://hypixelskyblock.minecraft.wiki/w/Voidgloom_Seraph), [Slayer system](https://hypixelskyblock.minecraft.wiki/w/Slayer).
+
 ## Efficiency and troubleshooting
 
 Record complete quest cycle time, including spawning, fighting and restarting. Slayer XP/hour = successful clears × XP per clear ÷ measured hours. Effective fee per XP = total fees including failed attempts ÷ earned Slayer XP. Compare a stable lower tier with a higher tier across at least ten attempts each; for rare-drop farming only compare eligible tiers. If dying, first identify failed mechanics, then healing and survivability, then damage. No fixed hourly rates or profit estimates are asserted.
+
+## Tier efficiency decision
+
+| Tier | Base fee per Slayer XP (coins) | XP multiple relative to previous tier |
+|---:|---:|---:|
+| 1 | 400.00 | — |
+| 2 | 300.00 | 5.00× |
+| 3 | 200.00 | 4.00× |
+| 4 | 100.00 | 5.00× |
+
+For two tiers, compare XP × successful fraction / full attempt duration. A higher tier with 5× XP can take up to 5× the elapsed time at the same success fraction and still tie; account for actual fees, loot eligibility, and failed attempts. Test five consecutive solo clears before treating a tier as a stable route. No measured clear rates are assumed.
 
 ## Sources and verification
 

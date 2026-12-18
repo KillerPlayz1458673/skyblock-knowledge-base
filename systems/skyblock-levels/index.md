@@ -3,7 +3,7 @@ title: SkyBlock Levels
 permalink: /systems/skyblock-levels/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # SkyBlock Levels
@@ -41,6 +41,17 @@ Every feasible low-effort task reviewed; remaining high-cost and time-gated task
 100 XP equals one level; the eight Rift charms total 800 XP. Jacobus purchases no longer directly grant XP after 0.27.3. Use live task totals rather than copying pre-update maximum levels. Track skill XP separately from SkyBlock XP.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Milestone math and cross-system priorities
+
+| Objective | SkyBlock XP accounting |
+|---|---|
+| One ordinary additional Accessory Power | +1 XP |
+| One secured Rift Timecharm | +100 XP |
+| Ten Bestiary overall milestones | 10 XP at the qualifying milestone |
+| Slayer level 7 (per eligible track) | +125 XP from the level reward |
+
+At level 48 with 35/100 XP, reaching 50 needs 165 XP. Compare available claimable objectives before committing to long RNG grinds; 20 AP plus one new charm and a 50-XP task would provide 170 XP in this illustrative example. Do not count the same task twice: family tiers, overall Bestiary milestones, Slayer first clears and Slayer level rewards are separate counters. [SkyBlock Levels](https://hypixelskyblock.minecraft.wiki/w/SkyBlock_Levels), [Accessory Power](https://hypixelskyblock.minecraft.wiki/w/Accessory_Power).
 
 ## Related guides
 

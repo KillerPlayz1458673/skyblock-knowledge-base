@@ -3,7 +3,7 @@ title: Ironman Foraging Progression
 permalink: /skills/foraging/ironman/
 guide_type: "Progression"
 profile_scope: "Ironman"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Ironman Foraging Progression
@@ -201,6 +201,10 @@ Track XP/hour and whispers/hour separately. Normal profiles can compare net coin
 | Helix | 640 | 740 | 100 | 12 |
 
 Use effective Sweep including relevant sharpening for log count but displayed Sweep for cutting time. Do not assume every additional point changes yield, and do not interpret these selected thresholds as the entirety of the lookup. Compare whole-tree logs/minute with actual respawn/travel, then Fortune on the target wood. [Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep); see the [Sweep guide](/skills/foraging/sweep/) for more thresholds. On Ironman take cheap claimable perks and boosters before hunting expensive shards.
+
+## Combat recipe reserve
+
+If Wolf Slayer is a goal, retain the wood and Galatea materials needed by the 0.28 specialist gear: Armor of Growth requires 384 Enchanted Dark Oak Logs for the set, Mastiff 256 Enchanted Fig Logs, and Pooch requires 32 Figstones plus two Grizzly Salmon (a Slayer drop). See the linked Wolf Slayer recipe ledger for other components and actual Wolf level gates. [Related Wolf Slayer guide](../combat/slayers/wolf-ironman.md).
 
 ## Sources and verification
 - [Official 0.27 release](https://hypixel.net/threads/hypixel-skyblock-0-27-torrhus-canyon-critter-safari.6132090/)

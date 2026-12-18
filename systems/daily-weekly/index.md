@@ -3,7 +3,7 @@ title: Daily and Weekly Activities
 permalink: /systems/daily-weekly/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Daily and Weekly Activities
@@ -43,6 +43,19 @@ No important cooldown missed, no production overflow, one clear next goal, and u
 Experimentation Table unlocks at Enchanting X. Separate actual daily resets from production timers and optional review. Reserve daily commission time while HOTM bonuses remain useful; use the live timer and current skill guide. Do not mistake a weekly review for an in-game weekly reset.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Reset and allowance reference
+
+| Activity | Counter or timer | Planning decision |
+|---|---|---|
+| Mining commissions | First four daily across regions | Choose the region with greatest remaining HOTM/powder deficit; confirm server reset |
+| Experiments | One charge per 24h, stores up to three | Separate free charge from paid refresh cap |
+| Paid experiment refresh | Midnight UTC (7 PM EST / 8 PM EDT) | Use available free charges first; avoid double-counting |
+| Rift access | One free Infusion per four hours, stores up to three | Enter with a specific local goal |
+| Minions and Huntraps | Production/capture timers | Collect before storage fills or capture waits unused |
+| Forge / Kat / Fann | Individual job timers | Queue job on collection where useful |
+
+The homepage checklist is a local-browser planning aid; its midnight is not proof of a server-side reset. [Commissions](https://hypixelskyblock.minecraft.wiki/w/Commissions), [Experimentation Table](https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table), [Rift](https://hypixelskyblock.minecraft.wiki/w/Rift_Dimension).
 
 ## Related guides
 

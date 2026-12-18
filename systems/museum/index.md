@@ -3,7 +3,7 @@ title: Museum
 permalink: /systems/museum/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Museum
@@ -40,6 +40,17 @@ Low-cost missing entries reviewed, valuable active gear protected, next reward d
 One milestone is awarded per 100 Museum-earned XP. Do not confuse total profile XP with Museum XP. Review the current eligible entries, including 0.28 additions, and the next reward before donating.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Donation milestone and liquidity
+
+| Museum XP milestone | Permanent cumulative Bits multiplier bonus | Cumulative Bank interest bonus | Extra reward |
+|---:|---:|---:|---|
+| 100 | +1% | +2% | — |
+| 300 | +3% | +6% | Deluxe Bank upgrade / appraisal |
+| 500 | +5% | +10% | Museum travel scroll |
+| 600 | +6% | +12% | Super Deluxe Bank upgrade |
+
+At 275 Museum XP the next milestone needs 25 more. Compare donation previews and linked item families; use incremental XP, not item count. Donated gear is soulbound; check whether needed for continued use or sale before committing. Standard rank spare items by incremental coins/XP and retain liquidity; Ironman plan surplus or retired gear against current recipe needs. [Museum milestones](https://hypixelskyblock.minecraft.wiki/w/Museum).
 
 ## Related guides
 

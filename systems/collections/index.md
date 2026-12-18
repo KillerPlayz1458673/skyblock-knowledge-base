@@ -3,7 +3,7 @@ title: Collections
 permalink: /systems/collections/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-17"
+editorial_review: "2026-12-18"
 ---
 
 # Collections
@@ -47,6 +47,10 @@ Filter incomplete collections in the menu, group by location, use a compatible f
 0.28 changed Redstone II to Personal Mining Compactor, V to Enchanted Redstone Block, VI to Redstone Repulsor, VIII to Magnetic Talisman. Emerald III gives Ore Laser and enchanted emerald, IV Slimerald, V Emerald Talisman, VI Trade Token, VII Emerald Ring and Personal Bank access. Personal Bank upgrades now use emeralds. Review the released patch before relying on older collection tables.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
+
+## Collection deficit versus inventory deficit
+
+Purchased materials do not advance collections; manually gathered or eligible minion outputs do. Track two balances: remaining collection unlock and remaining recipe stock. If a recipe unlock needs 10,000 collection and you have 7,500, the deficit is 2,500. If the craft also needs 6,400 items and you already have 1,600 in stock, the material deficit is 4,800. Gather toward both; Standard can buy only the remaining stock after unlock, Ironman must acquire both through allowed sources. Higher-tier eligible collection items can count their base equivalents when collected, but crafting or buying them is not another new harvest. [Collections](https://hypixelskyblock.minecraft.wiki/w/Collection).
 
 ## Related guides
 
