@@ -30,6 +30,10 @@ Reach Hunting 15, Foraging 12 and HOTF 4; complete the entry quest in Torrhus Ca
 
 Main and Ironman share the same mechanics. Ironman should retain rare shards for attributes and fusion; main may sell surpluses. Ticket limits matter even when hourly rates look high.
 
+## Ticket route checkpoint
+
+20 distinct critters contribute 100,000 base unique-catch XP in that instance; all 37 contribute 185,000. A 20-unique route in 20 minutes and a 37-unique route in 37 minutes tie on this component per minute, but the second consumes fewer tickets per XP. Compare actual additional shard XP, floor drops, tickets and failed attempts as separate columns. This is a modeled comparison; do not carry unique-catch progress across instances when estimating the next run. [Hunting](https://hypixelskyblock.minecraft.wiki/w/Hunting), [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari).
+
 ## Sources and verification
 - [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)
 - [Safari Belt](https://hypixelskyblock.minecraft.wiki/w/Safari_Belt)

@@ -29,6 +29,10 @@ Place up to five traps in eligible zones. Inspect the local shard pool in the in
 | Astral | IX | 50% |
 Base capture windows in hours are 8–12 common, 10–15 uncommon, 12–18 rare, 14–21 epic and 16–24 legendary. Astral halves the base window. Desert Temple and trap attributes may reduce it further. Upgrade based on actual collection cadence; once-daily players often gain less from fast traps. Ironman: establish five small traps first. Main: compare cost against additional collected shards, not theoretical maximum throughput.
 
+## Capture-window planning
+
+Astral alone halves capture time. With the Desert Temple reduction, water-shard multiplier becomes 0.5 × 0.75 = 0.375. With a max applicable Forest or Combat Trap attribute, multiplier is 0.5 × (1 − 0.25 − 0.10) = 0.325. Legendary windows therefore become 6–9 hours for water and 5.2–7.8 hours for forest/combat. These are possible capture windows, not guaranteed shard rarity or realized output; a once-per-day collection schedule limits the benefit. [Huntraps](https://hypixelskyblock.minecraft.wiki/w/Huntraps).
+
 ## Sources and verification
 - [Huntraps](https://hypixelskyblock.minecraft.wiki/w/Huntraps)
 - [Attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes)

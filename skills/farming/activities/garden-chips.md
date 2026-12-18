@@ -45,6 +45,19 @@ Early example: Cropshot, Sowledge, Quickdraw level 5 for 3m. Established crop ex
 ## How to earn and spend
 Run Greenhouse consistently, diversify mutations and collect Sowdust and chip drops through eligible activities. Check each chip's listed drop source. Reallocate if goals change; inspect the reset screen before confirming. Measure the benefit on your actual activity rather than maxing every chip indiscriminately.
 Both profiles use the same permanent upgrade system; Ironman should favor self-obtained duplicates and avoid sacrificing essential mutation stock.
+## Sowdust production thresholds
+
+| Total matching Fortune | Normal Sowdust/block | Cane or cactus/block |
+|---:|---:|---:|
+| 500 | 5 | 2.5 |
+| 501 | 6 | 3 |
+| 600 | 6 | 3 |
+| 601 | 7 | 3.5 |
+| 1000 | 10 | 5 |
+| 1001 | 11 | 5.5 |
+
+Source: [Sowdust](https://hypixelskyblock.minecraft.wiki/w/Sowdust). Use a specialized tool on ordinary Garden plots. Multiply by measured eligible breaks/second × 3,600; fractional amounts may display rounded. Example at 601 Fortune and 18 eligible breaks/s: 453,600/h for ordinary crops, not a measured rate; a 1m level-five chip budget takes about 2.20 active hours at that output. Chip rarity still needs duplicate copies.
+
 ## Sources and verification
 - [Garden Chips](https://hypixelskyblock.minecraft.wiki/w/Garden_Chips)
 - [Greenhouse](https://hypixelskyblock.minecraft.wiki/w/Greenhouse)

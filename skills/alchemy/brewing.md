@@ -64,6 +64,10 @@ Net batch cost = ingredient + wart (if needed) + three bottles + modifier − to
 
 Time 10–20 stands including filling, waiting, collection and sale. XP/hour = earned XP × 60 / minutes. For Ironman add gathering and processing time; on Main include order fulfillment when relevant. Keep raw inputs and measured rates for future calculators. No universal hourly XP or coin figure is asserted.
 
+## Modifier break-even thresholds
+
+Based on the listed three-bottle NPC sell previews, tier VI minus tier V proceeds are 16,998 coins for Speed, 24,501 for Absorption and 37,200 for Weakness. Buy/use the modifier for sale only when its actual incremental cost or opportunity value is below that difference, and verify the preview before mass brewing. At 545 full stands the modeled ingredient budget is 545 ingredients, 1,635 bottles and 545 wart for awkward recipes. Glowstone raises resale but does not add skill XP; compare net cost per measured million XP, not nominal sale value.
+
 ## Sources and verification
 
 - [Alchemy skill and XP table](https://hypixelskyblock.minecraft.wiki/w/Alchemy)

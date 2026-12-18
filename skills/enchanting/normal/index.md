@@ -62,6 +62,10 @@ Sell unneeded books or pets only after checking Bazaar/Auction House fees and pr
 - [ ] Enchanting 60
 - [ ] Post-60 RNG target selected
 
+## Daily experiment budget
+
+At level 50, maximum documented base add-on XP is 230,000 plus 400,000 main completion, or 630,000 per complete charge before matched XP and Wisdom. If all three extra purchases are available, they cost 950 Bits total plus 350 vanilla levels in separate reset charges, and every Superpairs entry costs another 350 levels with add-ons charged separately. Four complete top-tier runs model 2,520,000 base XP before matched pairs and Wisdom; this assumes full add-on scores. Never purchase on that estimate alone: first check actual bottle inventory, pet and useful reward target. [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments).
+
 ## Sources and verification
 - [Enchanting](https://hypixelskyblock.minecraft.wiki/w/Enchanting)
 - [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments)

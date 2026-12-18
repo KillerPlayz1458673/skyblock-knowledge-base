@@ -71,6 +71,17 @@ Follow the [shared brewing guide]({{ site.baseurl }}/skills/alchemy/brewing/) fo
 - [ ] Confirm active Wisdom and event XP on a test batch.
 - [ ] Recalculate after each stockpile and finish Alchemy 50.
 
+## Partial-target brewing budget
+
+| Remaining skill XP | 45,000 XP/stand | 67,500 XP/stand | 101,250 XP/stand |
+|---:|---:|---:|---:|
+| 1,000,000 | 23 | 15 | 10 |
+| 5,000,000 | 112 | 75 | 50 |
+| 10,000,000 | 223 | 149 | 99 |
+| 55,172,425 | 1,227 | 818 | 545 |
+
+Each complete stand takes one high-XP ingredient, three bottles and one Nether Wart if using an awkward recipe. Weakness from Enchanted Fermented Spider Eye needs water instead. At the unbuffed 0→50 baseline this means 3,681 bottles and 1,227 wart (cane/gold), or no wart (eye). Use observed batch XP after equipment and events; reserve materials then brew in stages. [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy).
+
 ## Sources and verification
 
 - [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy)

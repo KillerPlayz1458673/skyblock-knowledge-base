@@ -58,6 +58,10 @@ Agree on entry, loot and vein allocation before mining someone else's shaft. Lea
 
 Evaluate gemstone or metal demand, block strength, cold budget and route density. A low-value or slow-breaking shaft can still be worthwhile for corpses, crystals or commissions. For powder-only routes see [Powder Mining](../powder-mining.md); for scraps see [Fossil Excavation](fossil-excavation.md).
 
+## Fuel and route budget
+
+For an unmodified X655 the 3,000 base fuel supports 3,000 one-fuel breaks, 1,500 two-fuel breaks or 1,000 three-fuel breaks. Aquamarine/Citrine/Onyx/Peridot cost two; Glacite/Umber/Tungsten cost three; most other resources cost one. Budget fuel as ordinary breaks + 2 × two-fuel breaks + 3 × three-fuel breaks, then account for the installed fuel-saving effects using observed consumption. This is a capacity model, not a block/hour claim. Bring reserve fuel to avoid interrupting a shaft or route. [X655 usage](https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655).
+
 ## Sources and verification
 
 - [Glacite Mineshafts](https://hypixelskyblock.minecraft.wiki/w/Glacite_Mineshafts)

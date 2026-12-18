@@ -73,6 +73,10 @@ Target location-specific rares first; generic catches accumulate during other hu
 No trophies: confirm Crimson Isle lava, species requirements, correct rod and bait. Too many creatures: equip earned Hunter armor; do not assume low SCC alone eliminates creatures. Slow catches: inspect speed in the actual location, then compare Trophy Chance per minute rather than stat totals. Ironman: use earned armor and affordable bait before expensive stars; keep Magmafish for the next rod.
 
 
+## Pity completion budget
+
+For a missing Diamond with no prior Diamond catch, the documented guarantee is the next eligible catch of that specific fish after 600; for Gold it is after 100. If the applicable counter shows 420, plan up to 181 additional catches of that species for Diamond absent an earlier successful roll. Do not count all trophy casts, catches of other fish, or frog catches toward this number. Divide by measured target-species catches per hour, not total casts. [Trophy Fish pity](https://hypixelskyblock.minecraft.wiki/w/Trophy_Fish).
+
 ## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)

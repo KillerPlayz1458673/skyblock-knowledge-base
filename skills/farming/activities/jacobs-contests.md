@@ -40,6 +40,18 @@ Bronze allows Turbo IV, silver Turbo V for that crop. Ten distinct eligible gold
 Normal: buy affordable gear upgrades, not medals as a substitute for achievements. Ironman: reserve tickets for tool recipes and cap upgrades; choose gold attempts on your strongest crops first.
 ## Troubleshooting
 If gold is out of reach, measure blocks per second, crop Fortune, downtime and the actual cutoff. Improve the weakest input, then retest. Track each of the 13 crops separately; verify live eligibility for cap progress.
+## Remaining cap currency ledger
+
+| Current cap | Gold medals still needed for 60 | Tickets still needed |
+|---:|---:|---:|
+| 50 | 16 | 1,550 |
+| 52 | 14 | 1,500 |
+| 55 | 11 | 1,250 |
+| 58 | 5 | 750 |
+| 59 | 3 | 500 |
+
+The separate requirement is ten unique gold crop achievements; subtract recorded distinct golds, not the number of medals in inventory. Keep the Turbo IV Bronze / Turbo V Silver requirement crop-specific. [Farming cap table](https://hypixelskyblock.minecraft.wiki/w/Farming), [Turbo-Crop](https://hypixelskyblock.minecraft.wiki/w/Turbo-Crop_Enchantment).
+
 ## Sources and verification
 - [Contest mechanics](https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Contest)
 - [Anita](https://hypixelskyblock.minecraft.wiki/w/Anita)

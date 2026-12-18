@@ -538,6 +538,12 @@ Prioritize the next self-obtainable rod and keep the earlier functional gear. Re
 - [ ] Compare two timed sessions under similar event and hotspot conditions.
 - [ ] Recheck the live tooltip whenever a patch and a wiki disagree.
 
+## Sea creature throughput comparison
+
+For eligible sea-creature fishing, modeled creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). At 80 SCC and 10 Double Hook Chance this is 0.88; at 90 SCC and 10 it is 0.99 (+12.5%). At 100 SCC and 20 Double Hook Chance it is 1.20. Multiply by completed casts per elapsed hour rather than estimating casts from the outdated Fishing Speed equation. This model excludes special catches, private-island SCC penalties, eligibility and kill downtime. [SCC](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
+
+At a location's speed cap, extra speed cannot improve the capped stat; compare SCC, double hooks and survival instead. For Ironman choose the route supplying the needed rod materials even if XP is lower; for Standard compare net sales only after bait and other costs.
+
 ## Sources and verification
 
 1. [Hypixel 0.28 live patch, December 8](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/) — overrides older guides.

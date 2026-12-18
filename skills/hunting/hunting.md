@@ -137,6 +137,18 @@ Compare finished-tool Auction House prices against incremental crafting costs. B
 - [Hunting Fortune]({{ site.baseurl }}/skills/hunting/activities/hunting-fortune/)
 - [Hunting XP]({{ site.baseurl }}/skills/hunting/activities/hunting-xp/)
 
+## XP by target and fortune
+
+| Eligible one-base-shard target | Base XP per shard | XP per successful hunt at 150 applicable Fortune, before Wisdom |
+|---|---:|---:|
+| Common | 75 | 187.5 |
+| Uncommon | 150 | 375 |
+| Rare | 300 | 750 |
+| Epic | 500 | 1,250 |
+| Legendary | 1,000 | 2,500 |
+
+150 Fortune guarantees one extra shard and gives 50% chance for another on eligible captures; mean 2.5 shards. Apply the documented 50% Ghost/Glacite Walker penalty and actual Wisdom when relevant. Multiply by successful captures per elapsed hour, not attempts; charm and fusion use distinct XP rules. A lower rarity can outperform a rare target if the capture cycle is sufficiently fast. [Hunting XP](https://hypixelskyblock.minecraft.wiki/w/Hunting), [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune).
+
 ## Sources and verification
 
 - [Hunting mechanics and XP](https://hypixelskyblock.minecraft.wiki/w/Hunting)

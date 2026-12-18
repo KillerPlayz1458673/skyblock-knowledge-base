@@ -47,6 +47,10 @@ At zero Bonus Pest Chance the penalty begins at four active pests. Higher Bonus 
 Normal: compare net value of each target and spray. Ironman: target missing collections, flower seeds, vacuum materials and Bestiary rather than sale price.
 ## Benchmark
 Record pests spawned, caught, trap catches, crop harvest, total elapsed time, bait/spray costs and unsold loot. Compare net coins/hour and pests/hour across three equivalent sessions. For Feast, distinguish rare crop drops from Seasoning, which requires harvesting rather than pest kills.
+## Pest penalty breakpoints
+
+At 0–99 Bonus Pest Chance, four active pests reduce Fortune by 5%, five by 15%, six by 30%, seven by 50%, eight by 75%. Each full 100 Bonus Pest Chance delays onset by one pest. At 200 Bonus Pest Chance, the first 5% penalty begins with six pests. At 250 Bonus Pest Chance a normal eligible spawn averages 3.5 pests before other effects, if enough capacity remains. Clear before your penalty threshold when crop yield matters. [Bonus Pest Chance](https://hypixelskyblock.minecraft.wiki/w/Bonus_Pest_Chance).
+
 ## Sources and verification
 - [Pests and drop tables](https://hypixelskyblock.minecraft.wiki/w/Pests)
 - [Bonus Pest Chance](https://hypixelskyblock.minecraft.wiki/w/Bonus_Pest_Chance)

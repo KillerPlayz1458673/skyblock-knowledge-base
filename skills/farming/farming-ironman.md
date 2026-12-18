@@ -620,6 +620,12 @@ A single strong Helianthus set is the sensible default before crafting duplicate
 | Old fixed crop profit rankings | Compare current price and full-session yield |
 | Old passive mutation income estimates | August 2026 balance changes invalidate historical rates |
 
+## Sowdust thresholds and cap reserve
+
+Regular Garden plots with a specialized tool award Sowdust per block = ceiling((Farming Fortune + matching Crop Fortune)/100), halved for Sugar Cane and Cactus. At 600 total Fortune the ordinary value is 6, at 601 it is 7; a single point across that threshold improves Sowdust per eligible block by 16.7%. At equal 600 Fortune and 18 actual blocks/second, ordinary crops model 388,800 Sowdust/hour, cane/cactus 194,400; choose on effective breaks and Fortune, not crop name. The Greenhouse uses separate mechanics. [Sowdust](https://hypixelskyblock.minecraft.wiki/w/Sowdust).
+
+Reserve contest medals/tickets for skill cap first if Farming 60 is the goal. From cap 55, the remaining cap purchases cost 11 gold and 1,250 tickets, and five more distinct gold-crop achievements if exactly five are recorded. Farming 50→60 needs 56,500,000 additional skill XP; do not confuse cap purchases, tool XP and skill XP. [Farming cap](https://hypixelskyblock.minecraft.wiki/w/Farming).
+
 ## Sources and verification
 
 Research accessed December 15, 2026. Official release notes take precedence for changes; wiki pages establish mechanics; creator material informs practical priorities. No video transcript was inspected; the creator's published written version was used.

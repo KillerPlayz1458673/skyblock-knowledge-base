@@ -58,6 +58,10 @@ Hunting also scores; Canyon shard points scale with rarity (9/25/50/100/200). A 
 
 Normal and Ironman use the same scoring. Ironman should retain Safari Tickets and prize materials. Fishing as an alternative is supported by community reports, not a guaranteed ranking.
 
+## Bracket feasibility from remaining time
+
+For a full 20-minute contest, the listed Legendary thresholds imply 150 points/min in Marsh or 250 in Canyon; Special implies 600 or 1,000. At 2,000 Marsh points with five minutes left, the Legendary threshold requires 200 more points/min; Mythic requires 600. Use remaining-point requirement divided by remaining minutes, rather than projecting the first five minutes if a route has already depleted gifts or hives. [Contest tables](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests).
+
 ## Sources and verification
 
 [contest tables](https://hypixelskyblock.minecraft.wiki/w/Starlyn_Contests), [Agatha](https://hypixelskyblock.minecraft.wiki/w/Agatha), [Miria](https://hypixelskyblock.minecraft.wiki/w/Miria).

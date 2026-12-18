@@ -37,6 +37,10 @@ Use Jerry's Workshop when accessible; check calendar and island rules. Fish at J
 Prepare bait, healing and empty sacks; verify winter catch conditions. Choose creature or treasure objective before equipping a hook. For winter creature targets, prioritize SCC and local weighting; for gifts/treasure, compare Reindeer and treasure stats. Do not use outdated Auger Rod progression as the default. Kill eligible creatures and handle Reindrake according to its encounter mechanics; check reward credit rather than assuming all participants receive identical drops. Ironman: retain gifts and winter crafting materials for unique progression, and plan future sessions around island access.
 
 
+## Catch throughput checkpoint
+
+For eligible ordinary creature catches, expected creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). Compare two setups by this factor × actual completed casts/hour including combat. Example: 90 SCC and 20 Double Hook gives 1.08 expected creatures/cast, versus 1.0 at 100 SCC and zero Double Hook. This does not predict the probability of a specific creature or special event target. [Sea Creature Chance](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
+
 ## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)

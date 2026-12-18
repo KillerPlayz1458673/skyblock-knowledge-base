@@ -29,6 +29,18 @@ Ordinary base XP per shard by rarity: 75/150/300/500/1000. Ghosts and Glacite Wa
 ## Benchmark worksheet
 Record starting and ending XP, total elapsed minutes, shards, consumable cost, tickets and deaths. XP/hour = 60 × XP gained / minutes. For Safari also record XP/ticket; for Ironman fusion count gathering time; for main fusion count net costs. Repeat three samples per method and compare median rates. No measured in-game rates are claimed here.
 
+## Route comparison by rarity and method
+
+| Rarity | Ordinary | Charm | Fusion |
+|---|---:|---:|---:|
+| Common | 75 | 750 | 18.75 |
+| Uncommon | 150 | 1,500 | 37.5 |
+| Rare | 300 | 3,000 | 75 |
+| Epic | 500 | 5,000 | 125 |
+| Legendary | 1,000 | 10,000 | 250 |
+
+Base XP per eligible shard or fusion output; apply Wisdom separately. 40 single-base Rare hunts at 150 applicable Fortune model 30,000 XP before Wisdom. Ten Rare charms with one shard each model the same XP; compare full duration and supplies. Fusion uses the output rarity, not the rarity of ingredients. [Hunting](https://hypixelskyblock.minecraft.wiki/w/Hunting).
+
 ## Sources and verification
 - [Hunting](https://hypixelskyblock.minecraft.wiki/w/Hunting)
 - [Critter Safari](https://hypixelskyblock.minecraft.wiki/w/Critter_Safari)

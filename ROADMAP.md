@@ -6,7 +6,7 @@ This file is the project backlog and decision log. The goal is a progression-fir
 
 ## How to use this roadmap
 
-- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. The next task is **P2-01: Mining progression validation — remaining mechanics and benchmark evidence**, then P2-02 and the other P2 validation tasks. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
+- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-08 have received a second source/math pass; collect remaining live evidence in parallel with the next editorial priority, **P2-09: Combat and Slayer validation**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
 - Keep stable IDs. Add new tasks here before starting them; record scope changes and deferred work instead of dropping them.
 - Statuses: **Done** = implementation delivered; **Partial** = implemented or written but scope/validation incomplete; **Planned** = not started or not established; **Deferred** = intentionally postponed. **Done** does not imply every game fact or deployment was independently verified.
 - Treat a written guide, imported item record, working calculator and verified game mechanic as separate milestones.
@@ -56,18 +56,18 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
 
-**2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced.
+**2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
-| P2-01 | Mining: Standard and Ironman | Partial — editorial pass done; NEXT verification | Audit gear milestones, HotM requirements, tools/drills, powder paths, activity routes and relevant perk trees. Validate early/mid/late game choices, unlock gates, upgrades, stat breakpoints, realistic XP/profit assumptions and Ironman acquisition. Link exact items and activity guides. |
-| P2-02 | Mining activity guides | Partial | Validate powder methods, commission paths, gemstone/ore activities, relevant mineshaft and other supported methods; indicate prerequisites and alternatives. Separate measured rates from estimates. |
-| P2-03 | Farming: Standard and Ironman | Partial | Verify Garden progression, equipment milestones, crops, contests, visitors, pests, fortune, costs and activity-specific paths; quantify rates with assumptions. |
-| P2-04 | Fishing: Standard and Ironman | Partial | Validate fishing equipment, water/lava routes, trophies, contests, sea creatures, requirements and rates by progression bracket. |
-| P2-05 | Foraging: Standard and Ironman | Partial | Verify current progression, sweep, contests, forests/activities, gear, unlock gates, XP and alternate routes. |
-| P2-06 | Hunting: Standard and Ironman | Partial | Audit shard/attribute progression, traps, critter safari, charm/forest/water/combat hunting, shard fusion, fortune and XP guides. |
-| P2-07 | Enchanting | Partial | Validate experiments, progression, XP sources, gates and accessible gear/enchant guidance, with profile distinctions where material. |
-| P2-08 | Alchemy | Partial | Verify brewing routes, ingredient costs, XP calculations, and Ironman alternatives. |
+| P2-01 | Mining: Standard and Ironman | Source/math pass shipped; live verification open | Audit gear milestones, HotM requirements, tools/drills, powder paths, activity routes and relevant perk trees. Validate early/mid/late game choices, unlock gates, upgrades, stat breakpoints, realistic XP/profit assumptions and Ironman acquisition. Link exact items and activity guides. |
+| P2-02 | Mining activity guides | Source/math pass shipped; live verification open | Validate powder methods, commission paths, gemstone/ore activities, relevant mineshaft and other supported methods; indicate prerequisites and alternatives. Separate measured rates from estimates. |
+| P2-03 | Farming: Standard and Ironman | Source/math pass shipped; live verification open | Verify Garden progression, equipment milestones, crops, contests, visitors, pests, fortune, costs and activity-specific paths; quantify rates with assumptions. |
+| P2-04 | Fishing: Standard and Ironman | Source/math pass shipped; live verification open | Validate fishing equipment, water/lava routes, trophies, contests, sea creatures, requirements and rates by progression bracket. |
+| P2-05 | Foraging: Standard and Ironman | Source/math pass shipped; live verification open | Verify current progression, sweep, contests, forests/activities, gear, unlock gates, XP and alternate routes. |
+| P2-06 | Hunting: Standard and Ironman | Source/math pass shipped; live verification open | Audit shard/attribute progression, traps, critter safari, charm/forest/water/combat hunting, shard fusion, fortune and XP guides. |
+| P2-07 | Enchanting | Source/math pass shipped; live verification open | Validate experiments, progression, XP sources, gates and accessible gear/enchant guidance, with profile distinctions where material. |
+| P2-08 | Alchemy | Source/math pass shipped; live verification open | Verify brewing routes, ingredient costs, XP calculations, and Ironman alternatives. |
 | P2-09 | Combat and Slayer guides | Partial | Validate practical gear/loadouts, boss tier readiness, slayer progression, actual requirements versus suggested thresholds, cost/rates, Standard/Ironman alternatives and item links. |
 | P2-10 | Account-wide systems | Partial | Revisit accessories/Magical Power, pets, equipment, minions, economy, SkyBlock Levels, collections, Bestiary, Museum, Rift, mayors/events and recurring activities. Add milestone targets, requirements, tradeoffs and cross-skill effects. |
 | P2-11 | Cross-skill and progression consistency pass | Partial | Ensure later guides do not assume gear or levels unavailable on the recommended earlier path. Audit duplicated/contradictory advice and terminology. |
@@ -180,12 +180,9 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | 2026-12-17 | Owner flagged roadmap drift. Establish this living roadmap and resume the original progression/data objectives before further dashboard expansion. |
 | 2026-12-17 | Owner approved the full Phase 2 revision. All 100 in-scope pages structurally revised, two master drafts reconciled, selected patch/mechanics checked and corpus tests added. Empirical and exhaustive fact verification remains open; no dashboard expansion. |
 
-### Immediate next task: P2-01 remaining verification
+### Immediate next tasks
 
-1. Use the Phase 2 revision audit's per-guide status and common format; the structural revision already covers both profiles and Mining activities.
-2. Verify remaining actual mining tool/armor unlocks, thresholds, full token-valid HOTM builds, exact costs and applicable powder sources, resolving conflicting records.
-3. Obtain comparable live-session measurements or source-backed reproducible benchmark evidence for sustainable commission, powder and ore/gemstone routes. No invented rates.
-4. Validate the item links and artwork in the deployed instance and compare Ironman self-acquisition with Standard routes.
-5. Record source evidence, tests and open gaps before closing P2-01; move to P2-02 only when the six applicable gates are evidenced.
+- P2-01–08: finish live appearance and item-reference tests after deploying. Obtain targeted gameplay samples and reconcile any conflicting tool, perk or recipe records listed in the mechanics follow-up audit. These tasks are not fully closed against the six-gate definition.
+- P2-09: the next source/editorial workstream is Combat and Slayer validation, then P2-10 and P2-11. No new dashboard work is implied.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.

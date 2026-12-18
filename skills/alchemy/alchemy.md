@@ -70,6 +70,17 @@ Pet prices, rarity-upgrade costs and resale demand vary. Do not promise profitab
 - [ ] Track remaining XP rather than blindly buying a fixed number of stacks.
 - [ ] Claim level 50 and stop unnecessary skill spending.
 
+## Partial-target brewing budget
+
+| Remaining skill XP | 45,000 XP/stand | 67,500 XP/stand | 101,250 XP/stand |
+|---:|---:|---:|---:|
+| 1,000,000 | 23 | 15 | 10 |
+| 5,000,000 | 112 | 75 | 50 |
+| 10,000,000 | 223 | 149 | 99 |
+| 55,172,425 | 1,227 | 818 | 545 |
+
+Each complete stand takes one high-XP ingredient, three bottles and one Nether Wart if using an awkward recipe. Weakness from Enchanted Fermented Spider Eye needs water instead. At the unbuffed 0→50 baseline this means 3,681 bottles and 1,227 wart (cane/gold), or no wart (eye). Use observed batch XP after equipment and events; reserve materials then brew in stages. [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy).
+
 ## Sources and verification
 
 - [Alchemy](https://hypixelskyblock.minecraft.wiki/w/Alchemy)

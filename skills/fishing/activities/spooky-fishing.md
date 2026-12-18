@@ -38,6 +38,10 @@ Spooky Bait grants +25 speed and improves spooky weighting. Prepare it before th
 Check event window, choose water location, equip spooky hook and bait, confirm a spooky catch, then maintain a consistent catch/kill rhythm. Save Deep Sea Orbs and other unique drops for recipes, check Bestiary credit, and compare remaining event time before relocating. Ironman: stock pumpkin and other bait ingredients ahead of time; prioritize seasonal drops that cannot be reliably replaced outside the event.
 
 
+## Catch throughput checkpoint
+
+For eligible ordinary creature catches, expected creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). Compare two setups by this factor × actual completed casts/hour including combat. Example: 90 SCC and 20 Double Hook gives 1.08 expected creatures/cast, versus 1.0 at 100 SCC and zero Double Hook. This does not predict the probability of a specific creature or special event target. [Sea Creature Chance](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
+
 ## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)

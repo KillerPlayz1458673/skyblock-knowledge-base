@@ -84,6 +84,10 @@ The [Pristine reference](https://hypixelskyblock.minecraft.wiki/w/Pristine) mode
 At 1,000 Fortune, Pristine 10 and 6 ticks with 0.10 s overhead, a true one-tick improvement beats either listed stat increase in isolation. If extra speed fails to cross a breakpoint, its direct break-time gain is zero. Choose cheaper upgrades by incremental output, then include actual costs and uptime in the later market model. Use the same yield equation for Ironman recipe deficits rather than market revenue. These are calculated scenarios, not live benchmarks.
 
 
+## Fuel and route budget
+
+For an unmodified X655 the 3,000 base fuel supports 3,000 one-fuel breaks, 1,500 two-fuel breaks or 1,000 three-fuel breaks. Aquamarine/Citrine/Onyx/Peridot cost two; Glacite/Umber/Tungsten cost three; most other resources cost one. Budget fuel as ordinary breaks + 2 × two-fuel breaks + 3 × three-fuel breaks, then account for the installed fuel-saving effects using observed consumption. This is a capacity model, not a block/hour claim. Bring reserve fuel to avoid interrupting a shaft or route. [X655 usage](https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655).
+
 ## Sources and verification
 
 - [Gemstones and block requirements](https://hypixelskyblock.minecraft.wiki/w/Gemstone)

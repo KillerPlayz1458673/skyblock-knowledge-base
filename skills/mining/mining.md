@@ -498,6 +498,31 @@ Drill upgrade chains preserve existing upgrades per the drill reference [15]. Di
 - NPC price changes: iron ingot 3 coins, emerald 6 coins, lapis 0.5 coins. These are explicit 0.28 changes, not a complete NPC price list. [1]
 - Before a major purchase or craft, check Breaking Power, HOTM/collection requirements, available fuel, slots, and the exact recipe in-game. Never require a rare pet, Alloy or all twenty chambers just to begin commissions.
 
+## Commission and drill budget checkpoints
+
+| Tier interval | XP remaining from exact previous tier | Repeatable base XP | Commissions without daily bonus or other bonuses |
+|---|---:|---:|---:|
+| 3 → 4 | 25,000 | 400 | 63 |
+| 4 → 5 | 60,000 | 400 | 150 |
+| 5 → 6 | 100,000 | 400 | 250 |
+| 6 → 7 | 150,000 | 400 | 375 |
+| 7 → 8 | 210,000 | 750 | 280 |
+| 8 → 9 | 290,000 | 750 | 387 |
+| 9 → 10 | 400,000 | 750 | 534 |
+
+These are rounded-up, independent tier budgets from exact thresholds; overflow XP and daily bonuses reduce actual completions. Use 400 XP until Tunnels are accessible. At HOTM 10 the [commission table](https://hypixelskyblock.minecraft.wiki/w/Commissions) switches the objective to powder; do not continue planning HOTM XP.
+
+The X655's [complete Forge tree](https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655) gives the following from-scratch intermediate milestones. Refined Diamond includes the diamond inside Golden Plates; do not add those plates a second time.
+
+| Cumulative target | Refined Titanium | Refined Mithril | Refined Diamond | Golden Plates consumed |
+|---|---:|---:|---:|---:|
+| X355 | 8 | 8 | 7 | 7 |
+| X455 | 25 | 33 | 22 | 12 |
+| X555 | 51 | 83 | 52 | 22 |
+| X655 | 93 | 133 | 67 | 32 |
+
+The last stage also needs 16 Gemstone Mixtures, 30 Corleonite and one Flawless Ruby Gemstone; the final Forge job is 30 seconds, not the total crafting delay. From scratch, 93 Refined Titanium = 238,080 Titanium; 133 Refined Mithril = 3,404,800 Mithril; 67 Refined Diamond = 3,430,400 Diamond. Start the long refinements while doing commissions. On Standard price the remaining tree or buy the finished drill; on Ironman collect only deficits and continue using your current drill until the new one is usable. Final upgrade to Divan's Drill requires HOTM 7, Divan's Alloy and 50 million coins.
+
 ## Sources and verification
 
 1. [Hypixel 0.28 release notes (Dec 8, 2026)](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/) — authoritative for changed early unlocks.

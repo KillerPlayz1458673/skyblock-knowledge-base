@@ -53,6 +53,10 @@ Pure ore yields and balance have changed; compare the actual current block drops
 
 Reserve enchanted gold blocks, refined Mithril/Titanium, Glacite Jewels and Umber/Tungsten components for drill and Forge recipes. Use remaining NPC-sellable stock as income only after reserving needs. Normal profiles should compare the value of spread armor versus Divan by measured net profit and gear cost.
 
+## Fuel and route budget
+
+For an unmodified X655 the 3,000 base fuel supports 3,000 one-fuel breaks, 1,500 two-fuel breaks or 1,000 three-fuel breaks. Aquamarine/Citrine/Onyx/Peridot cost two; Glacite/Umber/Tungsten cost three; most other resources cost one. Budget fuel as ordinary breaks + 2 × two-fuel breaks + 3 × three-fuel breaks, then account for the installed fuel-saving effects using observed consumption. This is a capacity model, not a block/hour claim. Bring reserve fuel to avoid interrupting a shaft or route. [X655 usage](https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X655).
+
 ## Sources and verification
 
 - [Ores and Pure Ores](https://hypixelskyblock.minecraft.wiki/w/Ores)

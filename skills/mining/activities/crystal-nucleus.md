@@ -61,6 +61,10 @@ Track Divan Fragments, Gemstone Mixtures, fossils, rare alloy opportunities and 
 
 Normal: net run value = realized loot value minus supplies and fees; compare per-hour value over many runs, not a lucky alloy. Ironman: measure total acquisition plus run time and use progress toward specific recipes.
 
+## Repeat-run supply checklist
+
+For N completed runs with no recovered or substitute components, pre-stage N of each of the six distinct robot parts, N Goblin Eggs and N Jungle Keys; the four Keeper tools and Topaz objective are collected within the run. For 10 runs this means 60 robot components (10 of each), ten eggs and ten keys. Count actual consumption rather than multiplying rare loot value by an assumed drop rate. [Crystal Nucleus](https://hypixelskyblock.minecraft.wiki/w/Crystal_Nucleus).
+
 ## Sources and verification
 
 - [Crystal Nucleus](https://hypixelskyblock.minecraft.wiki/w/Crystal_Nucleus)

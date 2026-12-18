@@ -287,6 +287,10 @@ For an upgrade that permanently consumes C powder (e.g. a Core upgrade), remaini
 Illustrative rate inputs, not universal rates for any powder type. A [Nov 5, 2026 player report](https://www.reddit.com/r/HypixelSkyblock/comments/1xoi1g0/) described 400–500k Gemstone Powder in 15 minutes during 2x Powder at HOTM 6 (1.6–2.0M/h extrapolated). It predates 0.28, is a single short self-report, and is not a validated sustained benchmark. Keep event and non-event sessions separate. If event time is fraction f and all eligible rewards double, blended rate = ordinary rate × (1+f), assuming identical throughput; idle waiting must count as zero output. For Ironman, count self-gathering time for keys and scraps, and separately credit materials required for later progression.
 
 
+## Daily reward allocation at HOTM 10
+
+Four bonus completions in a single area yield 10,400 Mithril, 20,800 Gemstone or 28,000 Glacite powder before perk/event multipliers and separate Daily Grind triggers. Allocate the four shared bonuses to the powder with the greatest remaining grind time; still claim useful first-area Daily Grind rewards separately if unlocked. A 280,000 Glacite deficit takes ten four-commission days at the unbuffed 28,000 baseline, before any additional sources. [Commission payout table](https://hypixelskyblock.minecraft.wiki/w/Commissions), [HOTM perks](https://hypixelskyblock.minecraft.wiki/w/HotM).
+
 ## Sources and verification
 
 Game mechanics and source interactions are based primarily on wiki reference tables; practical recommendations synthesize community advice. Several references predate 0.28; verify tooltips and live rewards after patches.

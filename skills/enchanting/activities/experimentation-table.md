@@ -44,6 +44,17 @@ RNG Meter accrues one point per 1,000 Superpairs skill XP. Example targets inclu
 ## Optimization and benchmark
 At maximum add-on scores, top-tier add-ons provide 90,000 + 140,000 base XP, and main completion adds 400,000: 630,000 base before matched pairs and Wisdom. This is a conditional calculation, not a measured average. Log five to ten runs at each tier; compare average XP, bottle yield, loot value and elapsed time. For main profiles calculate net return after bottles, fees and the opportunity cost of Bits; for Ironman track useful upgrades and resource gathering time. Free charges remain valuable after 60. Paid runs should be justified by a specific target or measured return.
 
+## Charge purchase ledger
+
+| Extra charges bought today | Cumulative Bits | Cumulative reset levels | Total Superpairs entry levels at level 50 including one free charge |
+|---:|---:|---:|---:|
+| 0 | 0 | 0 | 350 |
+| 1 | 150 | 50 | 700 |
+| 2 | 450 | 150 | 1,050 |
+| 3 | 950 | 350 | 1,400 |
+
+Vanilla levels are not linear XP and add-on costs are separate. At max scores four runs give 2,520,000 base skill XP before pairs and Wisdom. At 50 displayed Wisdom this models 3,780,000; verify actual XP and use actual Superpairs-only XP for RNG Meter planning. Paid reset day starts at midnight UTC (7 PM Eastern standard / 8 PM daylight), independent of the 24-hour free-charge mechanic. [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments), [Experimentation Table](https://hypixelskyblock.minecraft.wiki/w/Experimentation_Table).
+
 ## Sources and verification
 - [Enchanting](https://hypixelskyblock.minecraft.wiki/w/Enchanting)
 - [Experiments](https://hypixelskyblock.minecraft.wiki/w/Experiments)

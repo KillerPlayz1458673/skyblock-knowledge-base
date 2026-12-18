@@ -56,6 +56,10 @@ Ironman: reserve Refined Minerals for Mineral Armor, Titanium Equipment and acce
 
 For Raffle, prioritize depositing collected tickets in time; don't chase distant tickets near the end. For Goblin Raid, use a reliable combat loadout and follow the event prompt. During 2x Powder, use the matching pet and perk build from [Powder Mining](../powder-mining.md). Avoid standing idle between events; continue a normal resource or commission loop.
 
+## Event uplift decision
+
+If a 2x Powder window lasts E minutes and waiting costs W minutes with no productive alternative, the event route beats ordinary grinding over that interval only when W < E (assuming equal eligible base throughput). If you can work on another objective while waiting, count that separately. At HOTM 10, use the four bonus commissions for the powder you need; test whether the particular claim is doubled before budgeting. [Commissions](https://hypixelskyblock.minecraft.wiki/w/Commissions).
+
 ## Sources and verification
 
 - [Mining Fiesta](https://hypixelskyblock.minecraft.wiki/w/Mining_Fiesta)

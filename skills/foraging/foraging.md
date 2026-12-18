@@ -177,6 +177,17 @@ The seven additional levels come from Fig IX, Mangrove IX, Helix IX (+1 each), A
 Track XP/hour and whispers/hour separately. Normal profiles can compare net coin value after taxes, consumables and pet costs; Ironman should compare retained material deficits and NPC-liquid coins. Avoid fixed profit promises. Reinvest only after preserving the resources for the next gear gate.
 
 
+## Sweep purchase checkpoints
+
+| Tree | Current effective Sweep | Next listed target | More Sweep needed | Logs in lookup |
+|---|---:|---:|---:|---:|
+| Fig | 60 | 62 | 2 | 10 |
+| Mangrove | 220 | 230 | 10 | 10 |
+| Helix | 600 | 640 | 40 | 11 |
+| Helix | 640 | 740 | 100 | 12 |
+
+Use effective Sweep including relevant sharpening for log count but displayed Sweep for cutting time. Do not assume every additional point changes yield, and do not interpret these selected thresholds as the entirety of the lookup. Compare whole-tree logs/minute with actual respawn/travel, then Fortune on the target wood. [Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep); see the [Sweep guide](/skills/foraging/sweep/) for more thresholds. On Ironman take cheap claimable perks and boosters before hunting expensive shards.
+
 ## Sources and verification
 - [Official 0.27 release](https://hypixel.net/threads/hypixel-skyblock-0-27-torrhus-canyon-critter-safari.6132090/)
 - [August 24 balance patch](https://hypixel.net/threads/august-24-skyblock-patch-notes.6142558/)

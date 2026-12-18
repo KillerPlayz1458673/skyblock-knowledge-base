@@ -59,6 +59,10 @@ Displayed Sweep controls break time separately: at four ticks Fig trunk needs 36
 ## Build audit
 Check every armor and equipment booster, axe stars/counter, cloak milestones, both shop powers, three personal bests, HOTF perks, relevant sharpening and echo attributes, pet item and day/night conditions. Mochibear movement-dependent bonuses and temporary first-hit effects are not guaranteed steady stats. Compare Sloth with Jade Dragon using actual session results. Jade Dragon depends on maxed attributes and collection progression; it is not an early purchase. Winding Ivy competes with other pet items.
 
+## Marginal threshold comparison
+
+From 10 to 11 listed logs per eligible cut is +10% logs at equal cut time; 11 to 12 is +9.09%. For Helix the corresponding effective Sweep thresholds are 540, 640 and 740. A move from 640 to 700 has not met the listed 12-log threshold; evaluate displayed Sweep and cutting time before spending. If formerly taking 2.0 seconds per equivalent action, the 11-log setup may take up to 2.2 seconds to match 10 logs/2.0 seconds. These are lookup-based comparisons, not measured full-tree yields. [Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep).
+
 ## Sources and verification
 
 [Sweep](https://hypixelskyblock.minecraft.wiki/w/Sweep), [stat breakdown](https://www.foragingstats.com/guides/sweep), [attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes).

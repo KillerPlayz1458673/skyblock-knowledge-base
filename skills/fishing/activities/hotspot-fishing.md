@@ -40,6 +40,10 @@ Water pool includes Frog Man, Inkling, Snapping Turtle, Manta Ray, Blue Ringed O
 Unlock Roddy and inspect part sources. Pick the desired creature, find a ring in the eligible region, check the bonus and effective stats, cast inside, and monitor ring expiration. Move promptly when inactive; do not assume all rings share the same creature pool. Compare unique kills per minute with ordinary fishing. Ironman: retain hotspot drops for part upgrades and accessories; avoid spending rare materials before the required fishing level.
 
 
+## Catch throughput checkpoint
+
+For eligible ordinary creature catches, expected creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). Compare two setups by this factor × actual completed casts/hour including combat. Example: 90 SCC and 20 Double Hook gives 1.08 expected creatures/cast, versus 1.0 at 100 SCC and zero Double Hook. This does not predict the probability of a specific creature or special event target. [Sea Creature Chance](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
+
 ## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)

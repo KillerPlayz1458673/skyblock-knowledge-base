@@ -33,6 +33,10 @@ Expected ordinary shards per successful single-base-shard hunt = 1 + fortune/100
 
 Ironman: invest Forest Whispers into Hunter's Luck and build cloak through attribute stacks. Main: buy only the next efficient attribute tier.
 
+## Integer and fractional reward checkpoints
+
+At 99 applicable Fortune an eligible base-one catch is one shard plus a 99% chance of a second; at 100 it guarantees two; at 199 two plus a 99% chance of a third; at 200 three. Compare the expected gain across the full range, not just guaranteed drops. Use Safari-specific sources in Safari. [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune).
+
 ## Sources and verification
 - [Hunting Fortune](https://hypixelskyblock.minecraft.wiki/w/Hunting_Fortune)
 - [David%27s Cloak](https://hypixelskyblock.minecraft.wiki/w/David%27s_Cloak)

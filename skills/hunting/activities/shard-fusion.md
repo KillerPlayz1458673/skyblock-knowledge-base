@@ -22,6 +22,10 @@ Use the in-game fusion interface to confirm inputs and output before consuming s
 
 Main: record input quantities and executable prices, output quantity and after-tax sales. Net cost per XP = (input cost − net sale proceeds)/XP. Test a small batch and check volume before scaling. Ironman: divide XP or useful outputs by total hunting plus fusion time; prefer recipes that use surplus material and reserve enough shards for permanent attributes. Fusion XP is a quarter of the ordinary base per output under the current documented rules. Avoid old price and XP claims.
 
+## Output and XP ledger
+
+A verified recipe preview of 4 Rare outputs earns 4 × 75 = 300 base Hunting XP; producing the same four shards by ordinary hunting gives 1,200 base XP. Fusion may still be optimal for a fusion-only attribute or when inputs are surplus. Record actual preview output, not ingredient count. [Hunting XP](https://hypixelskyblock.minecraft.wiki/w/Hunting).
+
 ## Sources and verification
 - [Attribute Fusion](https://hypixelskyblock.minecraft.wiki/w/Attribute_Fusion)
 - [Attributes](https://hypixelskyblock.minecraft.wiki/w/Attributes)

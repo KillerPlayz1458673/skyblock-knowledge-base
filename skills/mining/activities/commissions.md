@@ -71,6 +71,16 @@ Calculated scenarios, not observed rates. Include travel, claim, rerouting and b
 For a fixed remaining XP target R within one reward band, n commissions completed per day give daily XP = n × base + 900 × min(n,4). Calendar days ≈ ceiling(R/daily XP); split the calculation if base reward changes. Use the same model for Ironman, but favor parallel recipe materials when the slower route saves more downstream gathering time than it adds now.
 
 
+## HOTM 10 daily powder budget
+
+| Region | Repeatable powder | First-four bonus each | Four completions in this region |
+|---|---:|---:|---:|
+| Dwarven | 1,000 Mithril | 1,600 | 10,400 Mithril |
+| Hollows | 2,000 Gemstone | 3,200 | 20,800 Gemstone |
+| Tunnels | 3,000 Glacite | 4,000 | 28,000 Glacite |
+
+These base totals exclude Daily Grind, Powder Buff and events. The four bonus completions share a counter across regions. Choose the powder with the largest time-to-goal deficit, not simply the largest raw number. At 500 commissions the Royal Pigeon milestone reduces claim travel; track the before/after cycle rather than assuming a fixed rate. [Commission rewards](https://hypixelskyblock.minecraft.wiki/w/Commissions).
+
 ## Sources and verification
 
 - [Commissions: reward and milestone tables](https://hypixelskyblock.minecraft.wiki/w/Commissions)

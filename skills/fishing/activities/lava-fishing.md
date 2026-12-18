@@ -63,6 +63,10 @@ Ordinary Crimson Isle sea creatures and magmafish; trophy fishing uses a differe
 Magma Rod: 10 Silver Magmafish; Inferno: previous rod +16 Gold; Hellfire: previous rod +80 Gold. Reserve fragments for full armor and necklace (29 Thunder or Magma Lord fragments each) before stars. Ironman: keep both armor sets, collect Heavy Pearls in parallel, reserve Lava Shells for equipment, and do not sacrifice functional gear to chase an expensive marginal stat.
 
 
+## Catch throughput checkpoint
+
+For eligible ordinary creature catches, expected creatures per cast = min(SCC,100)/100 × (1 + min(Double Hook Chance,100)/100). Compare two setups by this factor × actual completed casts/hour including combat. Example: 90 SCC and 20 Double Hook gives 1.08 expected creatures/cast, versus 1.0 at 100 SCC and zero Double Hook. This does not predict the probability of a specific creature or special event target. [Sea Creature Chance](https://hypixelskyblock.minecraft.wiki/w/Sea_Creature_Chance), [Double Hook](https://hypixelskyblock.minecraft.wiki/w/Double_Hook_Chance).
+
 ## Sources and verification
 
 - [December 8 live patch](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
