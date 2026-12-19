@@ -5,6 +5,12 @@ import {recipePlan,expansionReason,formatForgeDuration} from './recipeMath.mjs';
 
 const number=n=>typeof n==='number'?n.toLocaleString():'—';
 const itemUrl=id=>'/items/'+encodeURIComponent(id)+'/';
+// Reviewed Dec 19: verify these gates in the Forge rather than treating either
+// community source as authoritative until live evidence is available.
+const gateReview={
+ GOLDEN_PLATE:{wiki:3,url:'https://hypixelskyblock.minecraft.wiki/w/Golden_Plate'},
+ DRILL_ENGINE:{wiki:2,url:'https://hypixelskyblock.minecraft.wiki/w/Drill_Motor'},
+};
 
 function IngredientDetails({ingredient,ancestors,cache}){
  const id=ingredient.id;
@@ -48,6 +54,7 @@ function IngredientTable({ingredients,ancestors,cache}){
 }
 
 function RecipeList({recipes,required,ancestors,cache,crafttext}){
+ const gate=gateReview[ancestors.at(-1)];
  return <div className="recipe-list">{recipes.length>1&&<p className="muted">Alternative recorded recipes — choose one route, rather than adding them together.</p>}{recipes.map((r,j)=>{
   const plan=recipePlan(r,required),duration=formatForgeDuration(r.duration_seconds);
   return <section className="recipe-variant" key={j}>
@@ -56,8 +63,9 @@ function RecipeList({recipes,required,ancestors,cache,crafttext}){
     <span>{r.output_quantity!=null?'Output: '+number(r.output_quantity)+' per batch':'Output quantity not recorded'}{r.output_quantity_basis?' ('+r.output_quantity_basis+')':''}</span>
     {plan.batches!==null?<span>{number(plan.batches)} {plan.batches===1?'batch':'batches'} · produces {number(plan.produced)}</span>:<span>Ingredient quantities per recorded batch (not scaled)</span>}
     {duration&&<span>Forge time: {duration} per batch</span>}
-    {crafttext&&<span>{crafttext}</span>}
+    {crafttext&&<span>Recorded: {crafttext}</span>}
    </div>
+   {gate&&r.type==='forge'&&<p className="muted">Unlock gate needs in-game confirmation: <a href={gate.url}>wiki</a> lists HOTM {gate.wiki}; compare with the recorded community requirement above.</p>}
    <IngredientTable ingredients={plan.ingredients} ancestors={ancestors} cache={cache}/>
   </section>
  })}</div>;

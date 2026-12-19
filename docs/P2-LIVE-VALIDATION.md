@@ -17,7 +17,18 @@ To review remaining ambiguous/unmatched labels, use `python3 scripts/audit-wiki.
 
 **Status (2026-12-19):** passed on deployed revision `8033b2b51382d0985a15a0633f651920accfdd8b`: 116/116 pages, 503 referenced items, 2,722 mentions, 12 detail samples, zero candidates and zero errors. Re-run following substantive changes.
 
-## 2. Visual evidence
+## 2. Visual and recipe evidence
+
+Run the bounded recipe/artwork metadata check after deploying:
+
+```bash
+python3 scripts/validate-p2-media.py --base http://192.168.50.16
+```
+
+It checks four selected Forge recipes against reviewed quantities, output and time, and requests artwork metadata for eight real items and one nonexistent ID. The artwork endpoint may request public wiki metadata for uncached names; no player data or database writes are involved. A `review` result with empty errors is expected: two source-conflicted HOTM gates require an in-game check, and actual image display is not tested by metadata alone.
+
+Open [Titanium Drill X355](http://192.168.50.16/items/TITANIUM_DRILL_1/) and expand the motor and its plate, then the six direct plates. At quantity one, the consolidated requirement is seven plates (not six), seven Refined Diamonds, 14 Enchanted Gold Blocks and 35 Glacite Jewels; these are intermediate targets, not extra raw materials to add to the total. At quantity two those figures double. Check the displayed Forge duration per batch rather than interpreting it as total elapsed time. Compare the motor and plate unlock levels in the actual Forge if accessible; community sources disagree.
+
 
 On desktop and narrow/mobile viewport, inspect the homepage, all eight skill hubs, both profile variants of a representative progression guide for each skill, a Slayer page and a system page. Check headings, navigation, long tables, readable images, dark/light styling and item hover tooltips. Open a drill recipe, expand Drill Motor and Golden Plate, verify counts and the item detail links; open armor set previews and confirm the depicted set matches the label. Capture a screenshot or URL and a short pass/fail note for each defect. Check dashboard unknown values using a real profile only when the owner explicitly chooses to do so; do not collect private profile details for the audit.
 

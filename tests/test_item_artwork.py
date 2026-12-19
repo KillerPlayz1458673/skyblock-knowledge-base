@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"backend"))
 import item_artwork as a
@@ -48,3 +48,17 @@ class ArtworkTests(unittest.TestCase):
         html,counts,_=annotate("<p>Glacite Armor</p>",Matcher([]))
         self.assertNotIn("data-artwork-id",html)
         self.assertEqual(counts,{})
+
+    def test_variant_titles_and_missing_partition(self):
+        inside = a.WIKI + "/images/Rift_Necklace.png"
+        outside = a.WIKI + "/images/Rift_Necklace_(Outside).png"
+        ids = ["RIFT_NECKLACE_INSIDE","RIFT_NECKLACE_OUTSIDE","MISSING","ABSENT"]
+        with patch.object(a,"connect") as conn, patch.object(a,"resolve",return_value={
+            "Rift Necklace":inside,"Rift Necklace (Outside)":outside,"Missing":None,
+        }) as resolve:
+            conn.return_value.__enter__.return_value.execute.return_value.fetchall.return_value = [
+                {"id":i,"name":name} for i,name in zip(ids,["Rift Necklace","Rift Necklace","Missing"])]
+            result=a.artwork(ids)
+            self.assertEqual(result["images"],dict(zip(ids[:2],[inside,outside])))
+            self.assertEqual(result["unavailable"],ids[2:])
+            self.assertIn("Rift Necklace (Outside)",resolve.call_args.args[0])

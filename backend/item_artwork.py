@@ -24,6 +24,12 @@ SEEDS = {
     "Terminator": WIKI+"/images/thumb/Terminator.png/32px-Terminator.png?4a916=",
     "Hyperion": WIKI+"/images/thumb/Hyperion.png/32px-Hyperion.png?c009d=",
 }
+# Same-name item variants can have distinct wiki file titles. Never infer
+# an alternate look from the display name of the other variant.
+VARIANT_TITLES = {
+    "RIFT_NECKLACE_INSIDE": "Rift Necklace",
+    "RIFT_NECKLACE_OUTSIDE": "Rift Necklace (Outside)",
+}
 CACHE = OrderedDict()
 LOCK = Lock()
 RETRY_AFTER = 0.0
@@ -117,7 +123,8 @@ def artwork(ids: list[str]=Query(...,min_length=1,max_length=MAX_BATCH)):
         raise HTTPException(400,"Invalid item ID")
     with connect() as conn:
         rows=conn.execute("SELECT id,name FROM "+ITEM_CATALOG+" WHERE id=ANY(%s)",(ids,)).fetchall()
-    names={r["id"]:canonical(r["name"]) for r in rows}
+    names={r["id"]:canonical(VARIANT_TITLES.get(r["id"],r["name"])) for r in rows}
     found=resolve([name for name in names.values() if name])
-    return {"source":WIKI,"images":{i:found[name] for i,name in names.items() if name in found},
-            "unavailable":[i for i in ids if i not in names or names[i] not in found]}
+    images={i:found[name] for i,name in names.items() if safe_url(found.get(name))}
+    return {"source":WIKI,"images":images,
+            "unavailable":[i for i in ids if i not in images]}

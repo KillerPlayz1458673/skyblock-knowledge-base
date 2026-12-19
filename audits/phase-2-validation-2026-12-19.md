@@ -33,6 +33,13 @@ Review date: December 19, 2026. Owner priority: finish P2 validation before P3 d
 - Empirical gameplay is unmeasured. The repository's live validation protocol (docs/P2-LIVE-VALIDATION.md) specifies evidence and controlled observations for all eleven P2 workstreams.
 - No gameplay, player data, paid actions or live VM access was used for this checkpoint.
 
+## Visual and recipe follow-up
+
+- [Titanium Drill X355](https://hypixelskyblock.minecraft.wiki/w/Titanium_Drill_DR-X355), [Golden Plate](https://hypixelskyblock.minecraft.wiki/w/Golden_Plate), [Drill Motor](https://hypixelskyblock.minecraft.wiki/w/Drill_Motor), [Fuel Canister](https://hypixelskyblock.minecraft.wiki/w/Fuel_Canister): direct inputs, output one, and durations (4h, 6h, 30h and 10h respectively) agree between wiki and the corresponding NEU raw item records. The root has six direct plates and the motor needs one, so seven plates total. NEU identifies the motor as `DRILL_ENGINE` and canister as `FUEL_TANK`.
+- Source conflict: the wiki lists Golden Plate at HOTM 3 and Drill Motor at HOTM 2, while NEU craft text lists 2 and 3 respectively. Do not overwrite either with a guess. The recipe explorer surfaces this conflict and links the source; confirm the actual unlocks in-game. See the [NEU item records](https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO/tree/master/items).
+- Corrected artwork response partition: null/invalid missing images now appear only in unavailable. Explicit item-ID-specific wiki file titles are used for both [necklace variants](https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace). A missing image remains text-only, rather than showing incorrect art.
+- Added a bounded deployed recipe and artwork metadata validator. Three validator tests and four artwork tests passed (artwork tests used a mock DB module because psycopg is unavailable locally); all 36 frontend calculation/state tests passed. No live image rendering or full frontend build was performed here. Owner visual verification and the source-conflicted unlocks remain open.
+
 ## Decision
 
 Retain all P2 workstreams as partial. Finish the live checks and outstanding source conflicts before moving on to P3. Do not substitute hypothetical rates for observed data.
