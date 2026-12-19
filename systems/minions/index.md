@@ -3,7 +3,7 @@ title: Minions
 permalink: /systems/minions/
 guide_type: "Account system"
 profile_scope: "Shared"
-editorial_review: "2026-12-18"
+editorial_review: "2026-12-19"
 ---
 
 # Minions
@@ -46,7 +46,7 @@ All slots operating, no capacity loss, free slot upgrades queued where available
 
 ## December 15 mechanics audit
 
-Start with five slots; the documented maximum is 32 including Elizabeth upgrades. Compactor unlocks at Cobblestone V; Super Compactor 3000 at IX after 0.28; verify the revised collection XP threshold in the live menu. Automated shipping activates only after internal and attached storage fill. Check current collection thresholds after 0.28.
+Start with five slots; the documented permanent slot total from unique crafts and Elizabeth upgrades is 32. Compactor unlocks at Cobblestone V; Super Compactor 3000 at IX after 0.28; verify the revised collection XP threshold in the live menu. Automated shipping activates only after internal and attached storage fill. Check current collection thresholds after 0.28.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
 
@@ -61,13 +61,24 @@ Start with five slots; the documented maximum is 32 including Elizabeth upgrades
 | 50 | 9 |
 | 75 | 10 |
 | 100 | 11 |
+| 125 | 12 |
 | 150 | 13 |
+| 175 | 14 |
 | 200 | 15 |
+| 225 | 16 |
+| 250 | 17 |
+| 275 | 18 |
 | 300 | 19 |
+| 350 | 20 |
+| 400 | 21 |
+| 450 | 22 |
 | 500 | 23 |
+| 550 | 24 |
+| 600 | 25 |
+| 650 | 26 |
 | 700 | 27 |
 
-Elizabeth adds up to five more, for 32 total. Each distinct tier counts once across the co-op, not each duplicate minion. A basic two-action harvest cycle with 20 seconds/action produces 2,160 cycles per 24 hours before downtime, modifiers, special minion mechanics and storage. If it yields one item per cycle, 8 such minions model 17,280 items/day; verify actual storage and production after a known interval. Reserve required collection items before selling; for Ironman divide the outstanding material deficit by observed total output/day. [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions).
+Elizabeth adds up to five more, for 32 permanent slots from these two sources; temporary event or perk bonuses are separate. Each distinct tier counts once across the co-op, not each duplicate minion. A basic two-action harvest cycle with 20 seconds/action produces 2,160 cycles per 24 hours before downtime, modifiers, special minion mechanics and storage. If it yields one item per cycle, 8 such minions model 17,280 items/day; verify actual storage and production after a known interval. Reserve required collection items before selling; for Ironman divide the outstanding material deficit by observed total output/day. [Minions](https://hypixelskyblock.minecraft.wiki/w/Minions); [Profile upgrades](https://hypixelskyblock.minecraft.wiki/w/Account_%26_Profile_Upgrades).
 
 ## Related guides
 

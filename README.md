@@ -186,3 +186,14 @@ After updating, open /profile/ and look up the selected profile again. The dashb
 ## Atlas visual refresh (v0.7.1)
 
 The interface has an original dark/light palette, responsive navigation, self-hosted floating-island hero artwork, visual skill XP cards, profile statistics, and equipment/inventory grids. Artwork is served locally from the frontend container; game item artwork retains the existing attributed lookup. No profile data, tracker storage keys, recipe calculations, API access or guide URLs changed. Test the homepage and profile, both themes, item tooltips and mobile navigation after deployment.
+
+## P2 validation checkpoint
+
+Phase 2 validation is the active priority before P3. Farming stage tables clarify Garden 5 pest access, and the account minion checkpoint uses every crafted-slot threshold. After the usual deployment, run from the source checkout:
+
+```bash
+cd ~/skyblock-source
+python3 scripts/validate-p2.py --base http://192.168.50.16
+```
+
+This read-only check fetches every deployed guide and checks source coverage, headings, anchors, item links/index consistency and a sample of cached item details. See [live validation protocol](docs/P2-LIVE-VALIDATION.md) for visual and gameplay evidence. No profile requests, server writes or in-game actions are performed. Passing is not proof that source facts or item matches are exhaustive.

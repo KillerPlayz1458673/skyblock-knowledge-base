@@ -54,6 +54,11 @@ class CombatAndAccountTests(unittest.TestCase):
         self.assertEqual(24*3600//(20*2)*8,17280)
         self.assertEqual(10000-7500,2500)
         self.assertEqual(6400-1600,4800)
+    def test_complete_minion_slot_table(self):
+        doc=(ROOT/"systems/minions/index.md").read_text()
+        actual=[tuple(map(int,r)) for r in rows(section(doc,"Slot milestones and production planning","Related guides")) if all(c.isdigit() for c in r)]
+        thresholds=[0,5,15,30,50,75,100,125,150,175,200,225,250,275,300,350,400,450,500,550,600,650,700]
+        self.assertEqual(actual,list(zip(thresholds,range(5,28))))
     def test_cross_skill_reserves(self):
         self.assertEqual((1+8,1+16,16+128),(9,17,144))
         self.assertEqual(9*80*80,57600)

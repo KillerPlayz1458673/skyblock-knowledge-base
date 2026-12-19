@@ -152,7 +152,9 @@ export function gearProgress(profile,catalog=[]){
   return {...path,tiers,highest,next:tiers[highest+1]||null};
  });
 }
+export const MINION_SLOT_CRAFTS = [5,15,30,50,75,100,125,150,175,200,225,250,275,300,350,400,450,500,550,600,650,700];
 export function checkpoints(profile,skills,collections){
+ const crafts=Number.isInteger(profile.unique_minion_tiers)&&profile.unique_minion_tiers>=0?profile.unique_minion_tiers:null;
  const level=(key)=>skills?.[key]??null;
  const hotm=hotmLevel(profile.mining?.hotm_xp);
  const collection=(id)=>collections.flatMap(g=>g.rows).find(r=>r.id===id)?.level??null;
@@ -170,7 +172,7 @@ export function checkpoints(profile,skills,collections){
   ['mining','Full HOTM tier access',hotm,10,'Continue Glacite progression and commissions.'],
   ['collections','Super Compactor 3000 recipe',collection('COBBLESTONE'),9,'Reserve recipe materials rather than assuming collection count is stock.'],
   ['collections','Enchanted Lava Bucket recipe',collection('COAL'),7,'Collection unlock is not the same as available materials.'],
-  ['minions','Next early slot threshold',profile.unique_minion_tiers, [5,15,30,50,75,100,150,200,300,500,700].find(n=>n>(profile.unique_minion_tiers??-1))??700,'Recorded member tiers; co-op and Elizabeth slots may differ.'],
+  ['minions',crafts!==null&&crafts>=700?'Final crafted-slot threshold':'Next crafted-slot threshold',crafts, MINION_SLOT_CRAFTS.find(n=>n>(crafts??-1))??700,'Recorded member tiers only; check the co-op crafted-minion menu for actual slots. Elizabeth adds separate slots.'],
  ];
  return list.map(([section,name,current,target,why])=>({section,name,current,target,why,status:current===null?'unknown':current>=target?'met':'remaining'}));
 }

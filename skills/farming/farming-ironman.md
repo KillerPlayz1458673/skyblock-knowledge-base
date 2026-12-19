@@ -37,7 +37,7 @@ See the [Farming activity index](../activities/) for dedicated how-to guides cov
 |---|---|---|---|
 | 0 | Fresh profile | Hub wheat, collections, SkyBlock XP | SkyBlock 5 |
 | 1 | Garden 1 | Sam tutorial, plots, crop milestones | Garden 4 |
-| 2 | Garden 4 | Jeff, visitors, equipment, first pests | Garden 7 |
+| 2 | Garden 4 | Jeff, visitors, equipment; pests from Garden 5 | Garden 7 |
 | 3 | Garden 7 | Greenhouse, Beth, farms, crop unlocks | Garden 9; Greenhouse operating |
 | 4 | Farming 20–39 | XP farming, armor and tool upgrades | Farming 40; Fermento |
 | 5 | Garden 5+ / Farming 40 recommended for specialization | Pest routine and dedicated gear | Reliable pest spawning and clearing |

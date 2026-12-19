@@ -6,7 +6,7 @@ This file is the project backlog and decision log. The goal is a progression-fir
 
 ## How to use this roadmap
 
-- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-11 have received a second source/math pass; collect remaining Phase 2 live evidence in parallel with the next data priority, **P3-01: Location/island reference**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
+- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-11 have received a second source/math pass; the owner directed Phase 2 validation to take precedence on December 19. Complete P2 acceptance evidence before resuming **P3-01: Location/island reference**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
 - Keep stable IDs. Add new tasks here before starting them; record scope changes and deferred work instead of dropping them.
 - Statuses: **Done** = implementation delivered; **Partial** = implemented or written but scope/validation incomplete; **Planned** = not started or not established; **Deferred** = intentionally postponed. **Done** does not imply every game fact or deployment was independently verified.
 - Treat a written guide, imported item record, working calculator and verified game mechanic as separate milestones.
@@ -55,6 +55,8 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 ### P2 — Phase 2 progression-guide optimization (current priority)
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
+
+**2026-12-19 validation checkpoint:** [Targeted source checks and corrections](audits/phase-2-validation-2026-12-19.md) and the [live validation protocol](docs/P2-LIVE-VALIDATION.md) are available. P2 remains open: run the deployed corpus validator and collect visual and game evidence before P3.
 
 **2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-09–11 follow-up](audits/phase-2-combat-systems-2026-12-18.md) records the Combat, system and cross-skill checks. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
 
@@ -182,12 +184,13 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | 2026-12-16 | Self-hosted wiki and data integration developed, including NEU supplement, item audit, artwork, expandable recipes and acquisition links. |
 | 2026-12-17 | Owner requested homepage daily tracker and then skipped server-side tracker storage in favor of calculations. v0.5.1 materials calculator and v0.5.2 browser-local upgrade planner shipped. |
 | 2026-12-17 | Owner flagged roadmap drift. Establish this living roadmap and resume the original progression/data objectives before further dashboard expansion. |
+| 2026-12-19 | Owner directed P2 validation first; corrected minion thresholds and Farming unlock wording, added deployed per-page checks and gameplay evidence protocol. |
 | 2026-12-18 | Completed the additional P2-09–11 source/math and dependency pass; Phase 2 development pass proceeds to P3 while empirical and exhaustive validation remains open. |
 | 2026-12-17 | Owner approved the full Phase 2 revision. All 100 in-scope pages structurally revised, two master drafts reconciled, selected patch/mechanics checked and corpus tests added. Empirical and exhaustive fact verification remains open; no dashboard expansion. |
 
 ### Immediate next tasks
 
 - P2-01–11: finish live appearance and item-reference tests after deploying. Obtain targeted gameplay samples and reconcile conflicting tool, perk or recipe records listed in both mechanics follow-up audits. These tasks are not fully closed against the six-gate definition.
-- P3-01: the next source/data workstream is the location/island reference, beginning with Mining and linked NPCs, activities and drops. No unrelated dashboard work is implied.
+- P3-01 (after P2 validation): the next source/data workstream is the location/island reference, beginning with Mining and linked NPCs, activities and drops. No unrelated dashboard work is implied.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.
