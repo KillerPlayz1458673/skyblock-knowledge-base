@@ -56,7 +56,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
 
-**2026-12-19 validation checkpoint:** [Targeted source checks and corrections](audits/phase-2-validation-2026-12-19.md) and the [live validation protocol](docs/P2-LIVE-VALIDATION.md) are available. P2 remains open: run the deployed corpus validator and collect visual and game evidence before P3.
+**2026-12-19 validation checkpoint:** [Targeted source checks and corrections](audits/phase-2-validation-2026-12-19.md) and the [live validation protocol](docs/P2-LIVE-VALIDATION.md) are available. P2 remains open: owner confirmed the deployed corpus validator passed all 116 routes on revision `eab5197`; review item candidates, then collect visual and game evidence before P3.
 
 **2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-09–11 follow-up](audits/phase-2-combat-systems-2026-12-18.md) records the Combat, system and cross-skill checks. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
 
@@ -190,7 +190,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 ### Immediate next tasks
 
-- P2-01–11: finish live appearance and item-reference tests after deploying. Obtain targeted gameplay samples and reconcile conflicting tool, perk or recipe records listed in both mechanics follow-up audits. These tasks are not fully closed against the six-gate definition.
+- P2-01–11: finish live appearance and item-identity tests; the 116-route deployed API validator passed on December 19. Obtain targeted gameplay samples and reconcile conflicting tool, perk or recipe records listed in both mechanics follow-up audits. These tasks are not fully closed against the six-gate definition.
 - P3-01 (after P2 validation): the next source/data workstream is the location/island reference, beginning with Mining and linked NPCs, activities and drops. No unrelated dashboard work is implied.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.

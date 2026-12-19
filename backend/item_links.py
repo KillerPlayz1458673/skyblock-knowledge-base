@@ -71,6 +71,18 @@ SET_ARTWORK = {
     "Aurora Armor": "AURORA_CHESTPLATE",
     "Terror Armor": "TERROR_CHESTPLATE",
 }
+# Reviewed structural labels, not names of game items. Match the complete
+# label (including its punctuation), never suppress potential item names by
+# substring or remove real ambiguous/unknown-ID findings.
+EDITORIAL_LABELS = frozenset(label.casefold() for label in (
+    "Compare upgrades:", "Standard acquisition:", "Ironman acquisition:",
+    "Scope:", "Exit milestone:", "Verification limits:", "Normal:", "Ironman:",
+    "Berserk:", "Archer:", "Mage:", "Tank:", "Healer:",
+    "Common failure and recovery:", "December 15 hotfix:", "Recommended:",
+    "Hotbar:", "Required:", "Optional:", "Provisional:", "Equipment priority:",
+    "Rift-specific hotbar:", "Patch 0.28:", "Weapon order:", "Farm building rule:",
+    "Reforges:", "Method:", "Goal:", "Execution:",
+))
 COLOR = re.compile(r"§[0-9a-fk-or]", re.I)
 WORDS = re.compile(r"[\w]+(?:['’][\w]+)*", re.UNICODE)
 VALID_ID = re.compile(r"^[A-Za-z0-9_:\-;.]+$")
@@ -250,7 +262,7 @@ class GuideParser(HTMLParser):
         # that an item is absent. Many labels describe activities or statistics.
         if cursor==0 and self.stack and self.stack[-1]=="strong":
             candidate=text.strip()
-            if 3<=len(candidate)<=100 and 1<=len(WORDS.findall(candidate))<=8 and candidate[0].isupper():
+            if 3<=len(candidate)<=100 and 1<=len(WORDS.findall(candidate))<=8 and candidate[0].isupper() and normalized(candidate) not in EDITORIAL_LABELS:
                 self.unresolved[(candidate,(),"unmatched label")] += 1
 
 def annotate(html,matcher):

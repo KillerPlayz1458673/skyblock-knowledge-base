@@ -52,3 +52,16 @@ class ReferenceTests(unittest.TestCase):
         html,counts,_=annotate('<p>Example Pet <a href="/items/PET%3B4/">Legendary pet</a></p>',m)
         self.assertEqual(counts,{"PET;4":1})
         self.assertEqual(html.count("data-item-id"),1)
+
+    def test_reviewed_editorial_labels_are_not_item_candidates(self):
+        html,counts,issues=annotate("<p><strong>Compare upgrades:</strong> use Ender Pearl.</p>"
+                                    "<p><strong>Ironman acquisition:</strong></p>"
+                                    "<p><strong>Unrecognized Artifact:</strong></p>",self.matcher)
+        self.assertEqual(counts,{"ENDER_PEARL":1})
+        self.assertEqual([issue["name"] for issue in issues],["Unrecognized Artifact:"])
+        self.assertIn("Compare upgrades:",html)
+
+    def test_editorial_filter_does_not_hide_known_ambiguity(self):
+        _,counts,issues=annotate("<p><strong>Normal:</strong> Example Pet</p>",self.matcher)
+        self.assertEqual(counts,{})
+        self.assertEqual([issue["reason"] for issue in issues],["ambiguous"])
