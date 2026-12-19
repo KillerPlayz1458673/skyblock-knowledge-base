@@ -11,6 +11,7 @@ import WorldData,{WorldInspector,WorldSearch} from './WorldData';
 import {ItemSearchResults} from './GameData';
 
 const skills=['Mining','Farming','Fishing','Foraging','Hunting','Combat','Enchanting','Alchemy'];
+const skillArt={Mining:'MITHRIL_DRILL_1',Farming:'WHEAT',Fishing:'CHALLENGE_ROD',Foraging:'LOG',Hunting:'HUNTING_NET',Combat:'HYPER_CLEAVER',Enchanting:'EXPERIMENTATION_TABLE',Alchemy:'BREWING_STAND'};
 const nice=(s='')=>s.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
 const descriptions={
  Mining:'Commissions, Heart of the Mountain, powder, gemstones and mineshafts.',
@@ -34,9 +35,10 @@ async function getJSON(url,signal){
 }
 const guideLink=(all,source,fallback)=>all.find(g=>g.source===source)?.path||fallback;
 function Navigation({path,open,setOpen,all}){
- const link=(url,label)=><li key={url}><a aria-current={path===url?'page':undefined} href={url}>{label}</a></li>;
+ const marks={'/':'⌂','/skills/':'◇','/systems/':'◈','/search/':'⌕','/items/':'▦','/profile/':'◎','/planner/':'⊞','/game-data/':'▤','/world/':'✧'};
+ const link=(url,label)=><li key={url}><a aria-current={path===url?'page':undefined} href={url}>{marks[url]&&<span className="nav-mark" aria-hidden="true">{marks[url]}</span>}{label}</a></li>;
  return <><button className={'scrim '+(open?'visible':'')} onClick={()=>setOpen(false)} aria-label="Close navigation"/><aside className={'sidebar '+(open?'open':'')}>
- <a href="/" className="wordmark"><strong>SkyBlock Atlas</strong></a>
+ <a href="/" className="wordmark"><span className="atlas-mark" aria-hidden="true">A</span><strong>SkyBlock <span>Atlas</span></strong></a>
  <nav aria-label="Main navigation">
  <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}{link('/items/','Items')}{link('/profile/','My profile')}{link('/planner/','Upgrade planner')}{link('/game-data/','Game data')}{link('/world/','World reference')}</ul></section>
  <section><h2>Progression guides</h2><ul>{link(guideLink(all,'progression/standard.md','/progression/standard/'),'Standard')}{link(guideLink(all,'progression/ironman.md','/progression/ironman/'),'Ironman')}</ul></section>
@@ -50,7 +52,7 @@ function ThemeControl(){
  const [theme,setTheme]=useState('dark');
  useEffect(()=>{try{const t=localStorage.getItem('atlas-theme')==='light'?'light':'dark';setTheme(t);document.documentElement.dataset.theme=t}catch{}},[]);
  function toggle(){const t=theme==='dark'?'light':'dark';setTheme(t);document.documentElement.dataset.theme=t;try{localStorage.setItem('atlas-theme',t)}catch{}}
- return <button className="theme" onClick={toggle}>{theme==='dark'?'Light mode':'Dark mode'}</button>;
+ return <button className="theme" onClick={toggle} aria-label={theme==='dark'?'Switch to light mode':'Switch to dark mode'}>{theme==='dark'?'Light mode':'Dark mode'}</button>;
 }
 function GuideList({guides,empty='No matching articles.'}){
  if(!guides.length)return <p className="muted">{empty}</p>;
@@ -60,14 +62,15 @@ function Panel({title,children}){return <section className="wiki-panel"><h2>{tit
 function Home({catalog}){
  const all=catalog.guides;
  return <>
- <h1>Main page</h1>
- <div className="welcome"><h2>SkyBlock Atlas</h2><p>Hypixel SkyBlock guides for Standard and Ironman profiles.</p><p className="muted">{catalog.guide_count} articles · 8 skill categories</p></div>
- <DailyTracker/>
+ <section className="atlas-hero">
+  <div className="atlas-hero-content"><h1>SkyBlock Atlas</h1><p>Your progression guide, account dashboard and crafting companion.</p><div className="hero-actions"><a className="primary-action" href="/profile/">My profile <span aria-hidden="true">→</span></a><a className="secondary-action" href="/planner/">Upgrade planner <span aria-hidden="true">→</span></a></div></div>
+ </section>
  <ProfileSummary/>
- <Panel title="Planning tools"><ul><li><a href="/planner/">Upgrade planner</a> — combine equipment goals, materials and Forge requirements.</li></ul></Panel>
+ <DailyTracker/>
+ <section className="skill-directory"><div className="section-heading"><h2>Explore the skills</h2><a href="/skills/">All skill guides →</a></div>
+ <div className="skill-cards">{skills.map(s=><a key={s} className={'skill-card skill-'+s.toLowerCase()} href={'/skills/'+s.toLowerCase()+'/'}><span className="skill-icon" data-artwork-id={skillArt[s]} aria-hidden="true"><span>{s.slice(0,1)}</span></span><span className="skill-card-copy"><strong>{s}</strong><small>{descriptions[s]}</small></span><span className="skill-arrow" aria-hidden="true">↗</span></a>)}</div></section>
  <div className="home-columns"><div>
  <Panel title="Progression guides"><ul><li><a href={guideLink(all,'progression/standard.md','/progression/standard/')}>Standard progression guide</a></li><li><a href={guideLink(all,'progression/ironman.md','/progression/ironman/')}>Ironman progression guide</a></li></ul></Panel>
- <Panel title="Skills"><table className="skill-index"><tbody>{skills.map(s=><tr key={s}><th><a href={'/skills/'+s.toLowerCase()+'/'}>{s}</a></th><td>{descriptions[s]}</td></tr>)}</tbody></table></Panel>
  <Panel title="Combat"><ul><li><a href="/skills/combat/slayers/">Slayers</a> — individual boss progression for Standard and Ironman.</li><li><a href="/skills/combat/dungeons/">Catacombs</a> — Entrance through Floor VII, with class loadouts.</li></ul></Panel>
  </div><div>
  <Panel title="Account progression"><ul className="system-list">{systems.map(([id,label])=><li key={id}><a href={guideLink(all,'systems/'+id+'/index.md','/systems/'+id+'/')}>{label}</a></li>)}</ul></Panel>
@@ -117,12 +120,13 @@ function GuideView({guide,all}){
 export default function GuideApp({path,initialQuery=''}){
  const [catalog,setCatalog]=useState(null),[guide,setGuide]=useState(null),[error,setError]=useState(null),[loading,setLoading]=useState(true),[menu,setMenu]=useState(false);
  useEffect(()=>{const c=new AbortController();setLoading(true);setError(null);setGuide(null);(async()=>{try{const data=await getJSON('/api/catalog',c.signal);setCatalog(data);if(path!=='/'&&path!=='/search/'){const direct=data.guides.find(g=>g.path===path||'/'+g.source+'/'===path);if(direct)setGuide(await getJSON('/api/guide?path='+encodeURIComponent(direct.path),c.signal))}setLoading(false)}catch(e){if(e.name!=='AbortError'){setError(e.message);setLoading(false)}}})();return()=>c.abort()},[path]);
+ useEffect(()=>{if(!menu)return;const close=e=>{if(e.key==='Escape')setMenu(false)};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close)},[menu]);
  const all=catalog?.guides||[],parts=path.split('/').filter(Boolean);
  const grouped=all.filter(g=>g.path.startsWith(path)||('/'+g.source).startsWith(path));
  const title=path==='/systems/'?'Account progression':path==='/audits/'?'Project audit':path==='/progression/'?'Profile progression':nice(parts.at(-1)||'Articles');
- return <div className="shell"><ItemArtwork/><ItemInspector/><WorldInspector/><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation">☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><ThemeControl/></header>
+ return <div className="shell"><ItemArtwork/><ItemInspector/><WorldInspector/><Navigation path={path} open={menu} setOpen={setMenu} all={all}/><div className="workspace"><header className="topbar"><button className="menu-button" onClick={()=>setMenu(true)} aria-label="Open navigation" aria-expanded={menu}>☰</button><a className="header-title" href="/">SkyBlock Atlas</a><form className="top-search" action="/search/" method="get"><label className="sr-only" htmlFor="nav-search">Search wiki</label><input id="nav-search" name="q" placeholder="Search the wiki" maxLength={200}/><button>Search</button></form><a href="/profile/" className="header-profile">My profile <span aria-hidden="true">↗</span></a><ThemeControl/></header>
  <main className="main"><div className="breadcrumbs"><a href="/">Main page</a>{parts.map((p,i)=><span key={i}> / <a href={'/'+parts.slice(0,i+1).join('/')+'/'}>{nice(p)}</a></span>)}</div>
- <div className="page">{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:path==='/profile/'?<ProfileDashboard all={all}/>:path==='/planner/'?<UpgradePlanner/>:path.startsWith('/world/')?<WorldData path={path}/>:path.startsWith('/items/')||path.startsWith('/game-data/')?<GameData path={path}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
+ <div className={'page'+(path==='/'?' home-page':path==='/profile/'?' profile-page':'')}>{loading?<p>Loading articles…</p>:error?<div className="notice"><h1>Unable to load the wiki</h1><p>{error}</p><button onClick={()=>location.reload()}>Retry</button></div>:path==='/'?<Home catalog={catalog}/>:path==='/search/'?<SearchResults query={initialQuery}/>:path==='/profile/'?<ProfileDashboard all={all}/>:path==='/planner/'?<UpgradePlanner/>:path.startsWith('/world/')?<WorldData path={path}/>:path.startsWith('/items/')||path.startsWith('/game-data/')?<GameData path={path}/>:guide?<GuideView guide={guide} all={all}/>:grouped.length?<Collection key={path} title={title} guides={grouped}/>:<><h1>Article not found</h1><p><a href="/search/">Search the wiki</a>.</p></>}</div>
  <footer><span>Unofficial Hypixel SkyBlock wiki. · Item images: <a href="https://hypixelskyblock.minecraft.wiki/">Hypixel SkyBlock Wiki</a></span>{catalog&&<span title={catalog.revision}>{catalog.guide_count} articles · Revision {catalog.revision?.slice(0,8)}</span>}</footer></main></div></div>;
 }
 

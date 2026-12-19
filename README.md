@@ -182,3 +182,7 @@ After updating, open /profile/ and look up the selected profile again. The dashb
 - Guide-derived HOTM thresholds and account milestones use the repository's audited December 18 guides; tier/XP requirements are not proof of quest completion. Heart of the Mountain can remain unknown if upstream omits the XP or uses an unrecognized field; inspect returned skill-tree XP keys. Gear paths are examples, not an optimized global gear ranking.
 - Field names were cross-checked with the [Hypixel API reference](https://api.hypixel.net/) and [SkyCrypt Types](https://github.com/SkyCryptWebsite/SkyCrypt-Types). The API policy prohibits automated tracking of player histories; see [Hypixel API policies](https://developer.hypixel.net/policies/).
 - Validate /api/health, /api/game/progression-catalog, /api/profile/lookup, /api/profile/garden and /api/profile/museum on the deployed VM. Garden, Museum and current HOTM field mapping require live verification after this release.
+
+## Atlas visual refresh (v0.7.1)
+
+The interface has an original dark/light palette, responsive navigation, self-hosted floating-island hero artwork, visual skill XP cards, profile statistics, and equipment/inventory grids. Artwork is served locally from the frontend container; game item artwork retains the existing attributed lookup. No profile data, tracker storage keys, recipe calculations, API access or guide URLs changed. Test the homepage and profile, both themes, item tooltips and mobile navigation after deployment.

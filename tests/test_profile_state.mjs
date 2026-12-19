@@ -7,3 +7,9 @@ assert.deepEqual([...observedInventory(p,new Map([['IRON',0],['DIAMOND',2]]))],[
 assert.equal(skillLevel(null,{levels:[]}),null);
 assert.equal(skillLevel(100,{levels:[{level:1,totalExpRequired:50},{level:2,totalExpRequired:200}]}),1);
 console.log('profile state tests passed');
+import {skillProgress} from '../frontend/components/profileState.mjs';
+const levels={levels:[{level:1,totalExpRequired:50},{level:2,totalExpRequired:200}]};
+assert.equal(skillProgress(100,levels).level,1);assert.ok(Math.abs(skillProgress(100,levels).percent-100/3)<1e-9);assert.equal(skillProgress(100,levels).remaining,100);
+assert.deepEqual(skillProgress(200,levels),{level:2,percent:100,remaining:null,next:null});
+assert.equal(skillProgress(undefined,levels),null);
+assert.equal(skillProgress(50,{levels:[]}),null);

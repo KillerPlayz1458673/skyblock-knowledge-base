@@ -49,7 +49,7 @@ async def lifespan(app: FastAPI):
             sync[1].join(timeout=2)
 
 
-app = FastAPI(title="SkyBlock Atlas API", version="0.7.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="SkyBlock Atlas API", version="0.7.1", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 app.include_router(profile_router)
 
 
@@ -60,12 +60,12 @@ def health(request: Request):
     except Exception:
         raise HTTPException(status_code=503, detail="Database unavailable")
     meta = request.app.state.catalog.metadata()
-    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.7.0"}
+    return {"status": "ok", "database": database, "guide_count": meta["guide_count"], "audit_count": meta["audit_count"], "revision": request.app.state.revision, "version": "0.7.1"}
 
 
 @app.get("/api/catalog")
 def catalog(request: Request):
-    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.7.0"}
+    return {**request.app.state.catalog.metadata(), "revision": request.app.state.revision, "version": "0.7.1"}
 
 
 @app.get("/api/guide")
