@@ -27,6 +27,8 @@ python3 scripts/validate-p2-media.py --base http://192.168.50.16
 
 It checks four selected Forge recipes against reviewed quantities, output and time, and requests artwork metadata for eight real items and one nonexistent ID. The artwork endpoint may request public wiki metadata for uncached names; no player data or database writes are involved. A `review` result with empty errors is expected: two source-conflicted HOTM gates require an in-game check, and actual image display is not tested by metadata alone.
 
+**Status (2026-12-19):** owner confirmed four recipe records and all eight image URLs, one intentionally nonexistent ID unavailable, distinct necklace art URLs, and no errors. Two source-conflicted gates remain; the owner confirmed the seven-plate total, not all visual checks.
+
 Open [Titanium Drill X355](http://192.168.50.16/items/TITANIUM_DRILL_1/) and expand the motor and its plate, then the six direct plates. At quantity one, the consolidated requirement is seven plates (not six), seven Refined Diamonds, 14 Enchanted Gold Blocks and 35 Glacite Jewels; these are intermediate targets, not extra raw materials to add to the total. At quantity two those figures double. Check the displayed Forge duration per batch rather than interpreting it as total elapsed time. Compare the motor and plate unlock levels in the actual Forge if accessible; community sources disagree.
 
 
