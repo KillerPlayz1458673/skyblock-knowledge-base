@@ -202,7 +202,10 @@ def item(item_id: str):
         sources=conn.execute("SELECT data FROM world_records WHERE data->'item_sources' @> %s",
             (Jsonb([{"item_id":item_id}]),)).fetchall()
         acquisition=acquisition_for([r["data"] for r in sources],item_id)
-    return {"item":data,"source":source,"acquisition":acquisition,"bazaar":market if market and market["quote"] else None,
+        collection_snapshot=conn.execute("SELECT payload->'collections' AS collections FROM game_snapshots WHERE resource='collections'").fetchone()
+        from collection_data import collection_key_for_item
+        collection_id=collection_key_for_item(collection_snapshot["collections"],item_id) if collection_snapshot else None
+    return {"item":data,"source":source,"collection_id":collection_id,"acquisition":acquisition,"bazaar":market if market and market["quote"] else None,
             "supplement":supplement,"recipes":[r["data"] for r in candidates]}
 
 @router.get("/skills")
@@ -212,6 +215,20 @@ def skills():
 @router.get("/collections")
 def collections():
     return resource_summary("collections")
+
+@router.get("/collection-browser")
+def collection_browser():
+    """One public cache read per source; no player queries or live API calls."""
+    from collection_data import build_browser, API_SOURCE
+    from world_data import load_records
+    with connect() as conn:
+        row=conn.execute("SELECT fetched_at,source_updated,payload FROM game_snapshots WHERE resource='collections'").fetchone()
+        if not row:
+            raise HTTPException(503,"Collection data has not been synchronized yet")
+        items=conn.execute("SELECT id,name,source FROM "+ITEM_CATALOG).fetchall()
+    return {"fetched_at":row["fetched_at"],"source_updated":row["source_updated"],
+            "source":API_SOURCE,"groups":build_browser(row["payload"].get("collections"),items,load_records())}
+
 
 def resource_summary(name):
     with connect() as conn:

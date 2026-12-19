@@ -16,7 +16,7 @@ editorial_review: "2026-12-18"
 |---|---|
 | Choose next needed recipe, bag or account unlock; allocate minions to slow self-gather deficits. | Track actual collection progress, not purchased stock; confirm live unlock and quantity. |
 
-[All system guides](../index.md)
+[All system guides](../index.md) · [Browse collection milestones](/game-data/collections/)
 
 ## Priority map
 Collection progress unlocks recipes and systems; purchasing materials normally does not itself grant collection credit. Use self-gathered or eligible minion outputs. Check collection menus for exact live thresholds.
@@ -40,7 +40,7 @@ Unlock cheap recipes when they gate personal crafting or progression. Buy materi
 ## Ironman route
 Keep a recipe ledger: target item, collection gate, raw amount, enchanted conversion, stored amount, deficit and source. Assign minions to the slowest passive deficit; gather fast materials actively. Preserve rare drops until all likely upgrades are reviewed.
 ## Completion workflow
-Filter incomplete collections in the menu, group by location, use a compatible fortune setup and claim rewards. Stop each resource at the next useful gate unless completing XP goals. Revisit new collections after updates. A full exact tier-by-tier catalogue is delegated to the linked live collection table.
+Filter incomplete collections in the menu, group by location, use a compatible fortune setup and claim rewards. Stop each resource at the next useful gate unless completing XP goals. Revisit new collections after updates. Use the [collection browser](/game-data/collections/) for cached API tier thresholds and reward labels, and the selected profile’s reported collection counts.
 
 ## December 15 mechanics audit
 

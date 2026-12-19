@@ -3,7 +3,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt && groupadd --system skyblock && useradd --system --gid skyblock --no-create-home skyblock
-COPY --chown=skyblock:skyblock --chmod=644 catalog.py main.py profile_data.py game_data.py item_links.py item_artwork.py world_data.py world_records.json neu_data.py NEU-LICENSE.txt ./
+COPY --chown=skyblock:skyblock --chmod=644 catalog.py main.py profile_data.py game_data.py collection_data.py item_links.py item_artwork.py world_data.py world_records.json neu_data.py NEU-LICENSE.txt ./
 RUN chmod 755 /app
 USER skyblock
 # Fail the image build if the runtime user cannot import the application.

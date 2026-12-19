@@ -200,3 +200,16 @@ button:disabled{opacity:.48}button:focus-visible,input:focus-visible,select:focu
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 .atlas-skill.skill-mining{--skill:#aeb5cf}.atlas-skill.skill-farming{--skill:#83d58f}.atlas-skill.skill-fishing{--skill:#7fc6f1}.atlas-skill.skill-foraging{--skill:#ceaa75}.atlas-skill.skill-hunting{--skill:#78d4bc}.atlas-skill.skill-combat{--skill:#f49a99}.atlas-skill.skill-enchanting{--skill:#c6a6fa}.atlas-skill.skill-alchemy{--skill:#efbce1}
 :root[data-theme="light"] .atlas-skill strong{color:var(--link)}
+
+/* Collection browser uses the same wiki tables, palette and responsive controls. */
+.collection-toolbar{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0;align-items:end}
+.collection-toolbar label{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:12px}
+.collection-toolbar label:first-child{flex:1 1 240px}
+.collection-toolbar input,.collection-toolbar select{min-height:36px;width:100%;color:var(--text);background:var(--panel);border:1px solid var(--line);padding:6px 9px}
+.collection-table .collection-next{outline:1px solid var(--link);outline-offset:-1px}
+.collection-progress{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.collection-progress progress{accent-color:#69a771;min-width:75px;max-width:160px}
+.collection-minions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px;margin:10px 0}
+.collection-minions>div{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px}
+.collection-unlock{margin:2px 0}
+@media(max-width:780px){.collection-toolbar label:not(:first-child){flex:1 1 130px}}

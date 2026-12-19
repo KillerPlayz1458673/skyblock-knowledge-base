@@ -40,7 +40,7 @@ function Navigation({path,open,setOpen,all}){
  return <><button className={'scrim '+(open?'visible':'')} onClick={()=>setOpen(false)} aria-label="Close navigation"/><aside className={'sidebar '+(open?'open':'')}>
  <a href="/" className="wordmark"><span className="atlas-mark" aria-hidden="true">A</span><strong>SkyBlock <span>Atlas</span></strong></a>
  <nav aria-label="Main navigation">
- <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}{link('/items/','Items')}{link('/profile/','My profile')}{link('/planner/','Upgrade planner')}{link('/game-data/','Game data')}{link('/world/','World reference')}</ul></section>
+ <section><h2>Navigation</h2><ul>{link('/','Main page')}{link('/skills/','Skills')}{link('/systems/','Account progression')}{link('/search/','Search')}{link('/items/','Items')}{link('/game-data/collections/','Collection browser')}{link('/profile/','My profile')}{link('/planner/','Upgrade planner')}{link('/game-data/','Game data')}{link('/world/','World reference')}</ul></section>
  <section><h2>Progression guides</h2><ul>{link(guideLink(all,'progression/standard.md','/progression/standard/'),'Standard')}{link(guideLink(all,'progression/ironman.md','/progression/ironman/'),'Ironman')}</ul></section>
  <section><h2>Skills</h2><ul>{skills.map(s=>link('/skills/'+s.toLowerCase()+'/',s))}</ul></section>
  <section><h2>Combat</h2><ul>{link('/skills/combat/slayers/','Slayers')}{link('/skills/combat/dungeons/','Catacombs')}</ul></section>

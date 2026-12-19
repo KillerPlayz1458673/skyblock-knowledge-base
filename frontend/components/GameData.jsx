@@ -3,6 +3,8 @@ import {useEffect,useState} from 'react';
 import {LoreLine} from './ItemInspector';
 import {RelatedGuides} from './WorldData';
 import RecipeExplorer from './RecipeExplorer';
+import CollectionsBrowser from './CollectionsBrowser';
+import {collectionPath} from './collectionState.mjs';
 import {useProfile} from './ProfileDashboard';
 const label=s=>String(s??'').replaceAll('_',' ').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
 const date=s=>s?new Date(s).toLocaleString():'Not synchronized';
@@ -37,7 +39,7 @@ function Acquisition({data}){
 }
 function Item({id}){
  const state=useData('items/'+encodeURIComponent(id));
- return <State state={state}>{d=>{const i=d.item,b=d.bazaar;return <><h1 data-artwork-id={i.id} className="artwork-title">{i.name}</h1><p><a className="planner-add-link" href={'/planner/?add='+encodeURIComponent(i.id)+'&name='+encodeURIComponent(i.name)}>+ Add to upgrade planner</a></p>{d.source==='neu'&&<p className="notice">Community-only record. May represent a variant, template or historical item; availability and requirements are not confirmed by the Hypixel API.</p>}<p><a href="/items/">Items</a> / {i.id}</p><table className="wikitable"><tbody>{[['Rarity',label(i.tier)],['Category',label(i.category)],['Material',label(i.material)],['NPC sell price',num(i.npc_sell_price)]].map(([k,v])=><tr key={k}><th>{k}</th><td>{v||'—'}</td></tr>)}</tbody></table>{i.stats&&Object.keys(i.stats).length>0&&<><h2>Base stats</h2><table className="wikitable"><tbody>{Object.entries(i.stats).map(([k,v])=><tr key={k}><th>{label(k)}</th><td>{num(v)}</td></tr>)}</tbody></table></>}{Array.isArray(i.requirements)&&i.requirements.length>0&&<><h2>API requirements</h2><pre className="data-pre">{JSON.stringify(i.requirements,null,2)}</pre></>}{b&&<><h2>Bazaar</h2><table className="wikitable"><tbody><tr><th>Buy-side price (API buyPrice)</th><td>{num(b.quote.buyPrice)}</td></tr><tr><th>Sell-side price (API sellPrice)</th><td>{num(b.quote.sellPrice)}</td></tr></tbody></table><p className="muted">Snapshot: {date(b.fetched_at)}. These summary values are not guaranteed execution prices.</p></>}<Acquisition data={d}/><RelatedGuides kind="item" id={i.id}/><p>API records may omit recipes, abilities and usage restrictions.</p></>}}</State>;
+ return <State state={state}>{d=>{const i=d.item,b=d.bazaar;return <><h1 data-artwork-id={i.id} className="artwork-title">{i.name}</h1><p><a className="planner-add-link" href={'/planner/?add='+encodeURIComponent(i.id)+'&name='+encodeURIComponent(i.name)}>+ Add to upgrade planner</a></p>{d.source==='neu'&&<p className="notice">Community-only record. May represent a variant, template or historical item; availability and requirements are not confirmed by the Hypixel API.</p>}<p><a href="/items/">Items</a> / {i.id}</p><table className="wikitable"><tbody>{[['Rarity',label(i.tier)],['Category',label(i.category)],['Material',label(i.material)],['NPC sell price',num(i.npc_sell_price)]].map(([k,v])=><tr key={k}><th>{k}</th><td>{v||'—'}</td></tr>)}</tbody></table>{i.stats&&Object.keys(i.stats).length>0&&<><h2>Base stats</h2><table className="wikitable"><tbody>{Object.entries(i.stats).map(([k,v])=><tr key={k}><th>{label(k)}</th><td>{num(v)}</td></tr>)}</tbody></table></>}{Array.isArray(i.requirements)&&i.requirements.length>0&&<><h2>API requirements</h2><pre className="data-pre">{JSON.stringify(i.requirements,null,2)}</pre></>}{b&&<><h2>Bazaar</h2><table className="wikitable"><tbody><tr><th>Buy-side price (API buyPrice)</th><td>{num(b.quote.buyPrice)}</td></tr><tr><th>Sell-side price (API sellPrice)</th><td>{num(b.quote.sellPrice)}</td></tr></tbody></table><p className="muted">Snapshot: {date(b.fetched_at)}. These summary values are not guaranteed execution prices.</p></>}{d.collection_id&&<p><a href={collectionPath(d.collection_id)}>View collection milestones and progress</a></p>}<Acquisition data={d}/><RelatedGuides kind="item" id={i.id}/><p>API records may omit recipes, abilities and usage restrictions.</p></>}}</State>;
 }
 function XPTable({skill,skillKey}){
  const {profile}=useProfile();
@@ -66,7 +68,12 @@ export default function GameData({path}){
  if(path==='/items/')return <Items/>;
  if(path.startsWith('/items/'))return <Item id={path.split('/').filter(Boolean)[1]}/>;
  if(path==='/game-data/skills/')return <Resource name="skills"/>;
- if(path==='/game-data/collections/')return <Resource name="collections"/>;
+ if(path==='/game-data/collections/')return <CollectionsBrowser/>;
+ if(path.startsWith('/game-data/collections/')){
+  const part=path.split('/').filter(Boolean)[2];
+  let id=part;try{id=decodeURIComponent(part)}catch{}
+  return <CollectionsBrowser key={id} id={id}/>;
+ }
  return <Status/>;
 }
 

@@ -133,7 +133,7 @@ class Catalog:
         if parsed.scheme or parsed.netloc:
             return href
         p = parsed.path
-        if p.startswith(("/items/", "/world/")):
+        if p.startswith(("/items/", "/world/", "/game-data/collections/")):
             return href
         if not p:
             return href
