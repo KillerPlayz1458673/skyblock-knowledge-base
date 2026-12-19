@@ -40,6 +40,15 @@ ALIASES = {
     "Livid Dagger": "LIVID_DAGGER",
     "SC3000": "SUPER_COMPACTOR_3000",
 }
+# Exact reviewed identity groups from the live item snapshot. Never choose
+# between unreviewed names, especially different upgrades or world entities.
+# Ordinary crop labels refer to functional resources, not decorative blocks.
+PREFERRED_VARIANTS = {
+    "god potion": ("GOD_POTION_2", "GOD_POTION"),
+    "melon": ("MELON_BLOCK", "BUILDER_MELON"),
+    "cactus": ("CACTUS", "BUILDER_CACTUS"),
+    "brown mushroom": ("BROWN_MUSHROOM", "BUILDER_BROWN_MUSHROOM"),
+}
 # Set names are not individual items. Show a clearly labelled representative
 # chestplate icon only when the real item ID exists in the official catalog.
 SET_ARTWORK = {
@@ -119,7 +128,26 @@ class Matcher:
             if item_id in official_ids and key not in groups:
                 groups[key]=[{"id":"set:"+item_id,"name":name,"artwork_item":item_id,
                               "artwork_name":self.by_id[item_id]["name"]}]
-        # Keep ambiguous full names in the trie to suppress shorter false matches.
+        # Same-name base + STARRED_<base> pairs represent distinct catalog IDs
+        # for the same equipment path. Use the base for ordinary references;
+        # a qualified "starred ..." name or explicit ID can still select the
+        # upgraded record. Any additional ID/entity invalidates this rule.
+        starred_aliases = {}
+        for key, candidates in list(groups.items()):
+            if len(candidates) != 2 or any(r.get("world") or r["id"] not in official_ids for r in candidates):
+                continue
+            ids = {r["id"] for r in candidates}
+            preferred = PREFERRED_VARIANTS.get(key)
+            if preferred and ids == set(preferred):
+                groups[key] = [self.by_id[preferred[0]]]
+            else:
+                base = next((i for i in ids if "STARRED_" + i in ids), None)
+                if base:
+                    groups[key] = [self.by_id[base]]
+                    starred_aliases["starred " + key] = [self.by_id["STARRED_" + base]]
+        for key, rows in starred_aliases.items():
+            groups.setdefault(key, rows)
+        # Keep unresolved full names in the trie to suppress shorter false matches.
         self.trie = {}
         for name in groups:
             self.add(name, name)

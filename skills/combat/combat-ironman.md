@@ -84,7 +84,7 @@ Continue desired Slayer and dungeon unlocks, Crimson Isle materials and Bestiary
 - Unlock bag slots through Redstone collection (the bag starts with nine slots). Prioritize quest, NPC, collection and attainable drop accessories, then upgrades. Only the highest accessory in a family counts; don't farm duplicates for AP.
 - Maxwell: start with default powers, collect nine matching stones for desired unlocks and use tuning. Accessory Power was previously called Magical Power. Prioritize crit consistency and balanced damage stats for melee; mana/ability stats for magic.
 - Get Grandma Wolf and upgrade via Bestiary. Consider crafted Wolf for XP after meeting its acquisition requirements; compare its Wisdom benefit with a pet that increases kills/hour. Use accessible damage or survival pets first; expensive dragon pets are long-term optional targets.
-- Keep Ender equipment for End use; Rift Necklace is a separate quest progression option. Compare equipment bonuses outside The End before replacing pieces.
+- Keep Ender equipment for End use; [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) is a separate quest progression option. Compare equipment bonuses outside The End before replacing pieces.
 - Obtain standard enchants and reforges before rare upgrade materials. Reserve scarce essence and expensive enchants for long-lived gear. Check current Hunting attributes rather than outdated attribute-on-armor guides.
 - Develop healing wands through Slayer, mobility through collections and mana sustain before forcing harder content.
 
@@ -236,7 +236,7 @@ Keep the eight-piece Ender setup while using Void Sword in The End. Outside The 
 | Belt | Ender Belt | Adaptive Belt or Molten Belt; retain existing belt if gain is small | [Implosion Belt](https://hypixelskyblock.minecraft.wiki/w/Implosion_Belt) (Sulphur IX, 100,000 collection; explosion builds); [The Primordial](https://hypixelskyblock.minecraft.wiki/w/The_Primordial) for advanced combat |
 | Gloves | Ender Gauntlet | [Molten Bracelet](https://hypixelskyblock.minecraft.wiki/w/Molten_Bracelet) or [Soulweaver Gloves](https://hypixelskyblock.minecraft.wiki/w/Soulweaver_Gloves) (Floor VI) | Gauntlet of Contagion (Combat 22, Mycelium X recipe); [Manticore Claw](https://hypixelskyblock.minecraft.wiki/w/Manticore_Claw) for pet-stat synergy |
 
-Rift Necklace scales with secured Timecharms (eight in total); David's Cloak scales with Hunting progress. Neither is simply a purchase-and-forget upgrade. Molten pieces come from Kuudra chests. Implosion Belt's 25% explosion damage bonus is specific to compatible attacks, not all magic. Manticore Claw copies 10% of eligible active pet stats; compare with your actual pet. Dungeon pieces are listed as acquisition landmarks only, not a prescribed dungeon loadout.
+[Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) scales with secured Timecharms (eight in total); David's Cloak scales with Hunting progress. Neither is simply a purchase-and-forget upgrade. Molten pieces come from Kuudra chests. Implosion Belt's 25% explosion damage bonus is specific to compatible attacks, not all magic. Manticore Claw copies 10% of eligible active pet stats; compare with your actual pet. Dungeon pieces are listed as acquisition landmarks only, not a prescribed dungeon loadout.
 
 For equipment reforges compare available Strength/Crit Damage options for physical attacks, Intelligence options for magic, and defensive options when dying. Do not spend premium reforge stones on temporary gear unless the improvement unlocks a valuable activity.
 
@@ -270,7 +270,7 @@ For a concrete example, the published milestone rewards at 5/10/15/20 are 5k/10k
 Evaluate each purchase or grind using a repeatable baseline: same target, pet, buffs, power, area and test duration. Record damage, kills, deaths, XP and useful drops. One-hit thresholds are discrete: increasing damage without reducing hits per kill may be less useful than speed or sustain. Do not compare an End-specific build inside its favored island against an alternative outside it.
 
 ### Ironman equipment priorities
-Rift Necklace and David's Cloak are progression-based alternatives to RNG chest drops. Work on their quests alongside Combat. Keep Ender pieces until replacements arrive naturally; do not force Floor VI for gloves alone (Soulweaver chest cost is 5 million coins). For Contagion, build Mycelium collection to X (100,000) and review faction/minion access. For Implosion Belt, stage Sulphur IX only if your chosen weapon benefits from explosions. Preserve chest reserves and do not farm Manti-core or advanced Slayer materials solely to fill an equipment slot.
+[Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) and David's Cloak are progression-based alternatives to RNG chest drops. Work on their quests alongside Combat. Keep Ender pieces until replacements arrive naturally; do not force Floor VI for gloves alone (Soulweaver chest cost is 5 million coins). For Contagion, build Mycelium collection to X (100,000) and review faction/minion access. For Implosion Belt, stage Sulphur IX only if your chosen weapon benefits from explosions. Preserve chest reserves and do not farm Manti-core or advanced Slayer materials solely to fill an equipment slot.
 
 ## Additional progression alternatives
 

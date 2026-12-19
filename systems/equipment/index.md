@@ -25,14 +25,14 @@ Equipment is separate from armor: necklace, cloak, belt and glove/bracelet slot.
 | Starter mining | Speckled equipment | Diamond II recipe and Deep Caverns chapter |
 | Early End combat | Ender equipment | End drops and Lone Adventurer route; check Combat XII gate |
 | Garden | Peony set (formerly Lotus) | Garden-related acquisition; verify current recipe and visitor progression |
-| General combat | Rift Necklace plus appropriate cloak/belt/glove | Rift Timecharms and combat drops/crafts |
+| General combat | [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) plus appropriate cloak/belt/glove | Rift Timecharms and combat drops/crafts |
 | Mining specialization | Upgraded mining equipment | Follow mining gear and Forge progression |
 | Dungeons | Dungeon-compatible pieces | Floor drops or reward chests, check scaling and requirements |
 | Fishing/foraging | Skill-specific equipment | Follow corresponding activity unlocks |
 ## Standard
 Buy inexpensive functional pieces first, then compare actual stats gained per coin. Check requirements and whether reforges are already applied before purchasing. Do not invest in an early item if its replacement is imminent.
 ## Ironman
-Complete chapter and quest gear, retain all set pieces required for unlocks, reserve upgrade materials and obtain reforges from original sources. Prioritize Rift Necklace as a parallel progression route when accessible.
+Complete chapter and quest gear, retain all set pieces required for unlocks, reserve upgrade materials and obtain reforges from original sources. Prioritize [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) as a parallel progression route when accessible.
 ## Upgrading
 Compare base stat, rarity, reforge, enchant or other applicable modifier, and set effects. Test in the destination activity: Ender gear's doubled stats are island-specific. Copper V unlocks Oxidizing Substance in 0.28 as an early equipment reforge. Check tooltip for exact applicable slots and costs.
 ## Exit checklist
@@ -40,7 +40,7 @@ All four slots filled for main activities, requirements met, reforges matched to
 
 ## December 15 mechanics audit
 
-Peony is the current name of Lotus equipment (May 6, 2026). Rift Necklace no longer grants base Magic Find and reaches base Mythic at eight secured charms in 0.27.3. Do not buy it or recommend it on the basis of obsolete Magic Find stats. Compare dungeon scaling only on compatible pieces.
+Peony is the current name of Lotus equipment (May 6, 2026). [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) no longer grants base Magic Find and reaches base Mythic at eight secured charms in 0.27.3. Do not buy it or recommend it on the basis of obsolete Magic Find stats. Compare dungeon scaling only on compatible pieces.
 
 **Scope:** targeted source verification, not a complete item-by-item or measured optimization audit. Earlier stage recommendations remain provisional where not specifically verified.
 
@@ -48,12 +48,12 @@ Peony is the current name of Lotus equipment (May 6, 2026). Rift Necklace no lon
 
 | Slot | Accessible bridge | Later option and gate |
 |---|---|---|
-| Necklace | Ender Necklace | Rift Necklace after early Rift quest; Bone Necklace from F4 |
+| Necklace | Ender Necklace | [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) after early Rift quest; Bone Necklace from F4 |
 | Cloak | Ender Cloak | David's Cloak via Hunting; Shadow Assassin Cloak from F5 |
 | Belt | Ender Belt | Adaptive Belt from F2; Implosion Belt at Sulphur IX for compatible damage |
 | Gloves / bracelet | Ender Gauntlet | Soulweaver Gloves from F6; Gauntlet of Contagion at Combat 22 and Mycelium X recipe |
 
-Dungeon chest acquisition and actual use requirement are distinct. Check the use and dungeonization tooltip, particularly for first clears and Ironman. Compare the full affected build including reforge and set effect; Ender equipment has a conditional island bonus, while Rift Necklace scales with Timecharms. Do not replace a piece simply because its rarity is higher. [Combat progression](/skills/combat/normal/), [Rift Necklace](https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace), [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment).
+Dungeon chest acquisition and actual use requirement are distinct. Check the use and dungeonization tooltip, particularly for first clears and Ironman. Compare the full affected build including reforge and set effect; Ender equipment has a conditional island bonus, while [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) scales with Timecharms. Do not replace a piece simply because its rarity is higher. [Combat progression](/skills/combat/normal/), [Rift Necklace](https://hypixelskyblock.minecraft.wiki/w/Rift_Necklace), [Equipment](https://hypixelskyblock.minecraft.wiki/w/Equipment).
 
 ## Related guides
 

@@ -68,7 +68,7 @@ Reforge stones and enchants have separate requirements; use inexpensive eligible
 
 ### Equipment and hotbar
 
-Adaptive Belt after F2; use Rift Necklace/owned necklace, cloak and gloves until better dungeon pieces are available.
+Adaptive Belt after F2; use [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/)/owned necklace, cloak and gloves until better dungeon pieces are available.
 Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or better if unlocked, and Zombie/Ornate Zombie Sword (Florid requires Healing Tissue from F5+ for Ironman). Carry Superboom TNT, Spirit Leaps and arrows as applicable.  Do not buy expensive mobility tools before you need them.
 
 ## Clearing and score

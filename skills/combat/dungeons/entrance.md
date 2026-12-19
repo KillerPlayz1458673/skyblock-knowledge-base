@@ -68,7 +68,7 @@ Reforge stones and enchants have separate requirements; use inexpensive eligible
 
 ### Equipment and hotbar
 
-Use owned Ender equipment as stat fillers (no End island bonus here), Rift Necklace if earned, and other eligible equipment.
+Use owned Ender equipment as stat fillers (no End island bonus here), [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) if earned, and other eligible equipment.
 Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or better if unlocked, and Zombie/Ornate Zombie Sword (Florid requires Healing Tissue from F5+ for Ironman). Carry Superboom TNT, Spirit Leaps and arrows as applicable.  Do not buy expensive mobility tools before you need them.
 
 ## Clearing and score

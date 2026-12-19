@@ -41,7 +41,7 @@ Research baseline: December 15, 2026. Version 1.0. Optimize total gathering plus
 
 ## Farming route
 
-Unlock the Garden and sugar cane crop access; use the best owned farming armor (Farm Armor or later Melon → Cropie → Squash → Fermento as requirements permit), a Turing Sugar Cane Hoe where available, and a Rabbit for Farming XP or Elephant/Mooshroom Cow for yield as appropriate. Prioritize Farming Fortune, crop upgrades and a consistent layout. Do not sacrifice required hoe upgrades for early Alchemy. One Enchanted Sugar Cane represents 160 enchanted sugar, or 25,600 raw cane. Use observed enchanted cane/hour rather than a theoretical fortune calculation. See [Ironman farming]({{ site.baseurl }}/skills/farming/ironman/).
+Unlock the Garden and sugar cane crop access; use the best owned farming armor (Farmhand → Haymaker → Sprout → Tater → Cropie → Squash → Fermento as requirements permit), a Turing Sugar Cane Hoe where available, and a Rabbit for Farming XP or Elephant/Mooshroom Cow for yield as appropriate. Prioritize Farming Fortune, crop upgrades and a consistent layout. Do not sacrifice required hoe upgrades for early Alchemy. One Enchanted Sugar Cane represents 160 enchanted sugar, or 25,600 raw cane. Use observed enchanted cane/hour rather than a theoretical fortune calculation. See [Ironman farming]({{ site.baseurl }}/skills/farming/ironman/).
 
 ## Mining route
 

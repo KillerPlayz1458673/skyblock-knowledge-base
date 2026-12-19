@@ -68,7 +68,7 @@ Reforge stones and enchants have separate requirements; use inexpensive eligible
 
 ### Equipment and hotbar
 
-Adaptive Belt, Bone Necklace after F4 for defense (or Rift Necklace for damage), owned cloak/gloves; Shadow Assassin Cloak only after F5.
+Adaptive Belt, Bone Necklace after F4 for defense (or [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) for damage), owned cloak/gloves; Shadow Assassin Cloak only after F5.
 Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or better if unlocked, and Zombie/Ornate Zombie Sword (Florid requires Healing Tissue from F5+ for Ironman). Carry Superboom TNT, Spirit Leaps and arrows as applicable. Dungeonbreaker after F3 helps with legitimate secret routes. Do not buy expensive mobility tools before you need them.
 
 ## Clearing and score

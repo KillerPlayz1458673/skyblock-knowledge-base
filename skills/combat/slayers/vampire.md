@@ -51,7 +51,7 @@ Earn Rift-local upgrades through quests and Motes; ordinary Auction House gearin
 | Tier | Suggested loadout and readiness |
 |---|---|
 | 1 | Use quest-earned Rift armor and weapon, Healing Melon, Holy Ice when crafted; collect available Hearts before starting. |
-| 2 | Silver-Laced Karambit when eligible, Holy Ice, Healing Melon; Anti-Bite Scarf when eligible; practice Mania and Twinclaws. |
+| 2 | Silver-Laced Karambit when eligible, Holy Ice, Healing Melon; [Anti-Bite Scarf](/items/ANTI_BITE_SCARF/) when eligible; practice Mania and Twinclaws. |
 | 3 | Silver-Laced Karambit, upgraded healing melon, Holy Ice, Steak Stake; Leggings of the Coven if obtainable; learn Impel and spring. |
 | 4 | Silver-Twist Karambit at Vampire 4 (use Silver-Laced for first clear if needed), Juicy Healing Melon, Holy Ice, Steak Stake, Coven leggings and upgraded Rift helmet. |
 | 5 | Silver-Twist, best unlocked healing melon and ice, Steak Stake, Coven leggings, upgraded Anti-Bite/Wizardman headgear; maximize Hearts/Rift Time. Dentist Relic after Vampire 5, not a prerequisite. |

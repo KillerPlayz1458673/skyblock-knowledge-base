@@ -19,7 +19,7 @@ editorial_review: "2026-12-18"
 [All system guides](../index.md)
 
 ## Entry and strategy
-Unlock at SkyBlock level 12 and enter through Wizard Tower. Rift progression largely uses its own gear, currencies and time. Both profiles follow the same core quest route. Read each NPC quest and use the Gallery as the progression tracker. Each of eight secured Timecharms grants 100 SkyBlock XP and improves Rift Necklace progression.
+Unlock at SkyBlock level 12 and enter through Wizard Tower. Rift progression largely uses its own gear, currencies and time. Both profiles follow the same core quest route. Read each NPC quest and use the Gallery as the progression tracker. Each of eight secured Timecharms grants 100 SkyBlock XP and improves both the [Rift Necklace (inside)](/items/RIFT_NECKLACE_INSIDE/) and the [Rift Necklace (outside)](/items/RIFT_NECKLACE_OUTSIDE/).
 Follow the charm order in the audited checkpoints below; do not treat the zone list as a one-to-one mapping.
 ## Session checklist
 Enter with a target quest, restore/extend Rift Time where available, collect local ingredients along the route, upgrade armor when needed, return to Gallery to secure earned charms. Avoid wasting time on inaccessible objectives. Use the Rift's own accessory bag introduced in 0.27.3.
@@ -38,7 +38,7 @@ Entry at SkyBlock 12 is verified. The eight charms in order are Supreme, Chicken
 
 Free Dimensional Infusion regenerates every four hours and stores at most three. If the stored count is two, four more hours can fill the third; further waiting at cap does not add a fourth. Paid entry alternatives include 32 Grand Experience Bottles or 200 Bits; compare actual available resources and use free stock first. Entry is consumed when leaving the Rift Wizard Tower, not merely portaling in. The Rift Prism and eligible Tal Ker offer are alternate access routes.
 
-At SkyBlock level 12, prioritize Supreme Timecharm and claim Rift Necklace; progress the eight charms in order. Secure Globulate for Stillgore Château access and check the Sven III completion requirement before local Slayer. Eight charms award 800 SkyBlock XP (eight levels worth), not eight skill levels. Overworld healing and AP do not substitute for local gear. [Rift Dimension](https://hypixelskyblock.minecraft.wiki/w/Rift_Dimension), [Riftstalker Bloodfiend](https://hypixelskyblock.minecraft.wiki/w/Riftstalker_Bloodfiend).
+At SkyBlock level 12, prioritize Supreme Timecharm and claim the [Rift Necklace (inside)](/items/RIFT_NECKLACE_INSIDE/) from Elise. Then speak to Elise at the Hub Wizard Tower using CARAMEL for the [outside version](/items/RIFT_NECKLACE_OUTSIDE/); progress the eight charms in order. Secure Globulate for Stillgore Château access and check the Sven III completion requirement before local Slayer. Eight charms award 800 SkyBlock XP (eight levels worth), not eight skill levels. Overworld healing and AP do not substitute for local gear. [Rift Dimension](https://hypixelskyblock.minecraft.wiki/w/Rift_Dimension), [Riftstalker Bloodfiend](https://hypixelskyblock.minecraft.wiki/w/Riftstalker_Bloodfiend).
 
 ## Related guides
 

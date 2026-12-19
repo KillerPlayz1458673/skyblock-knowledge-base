@@ -65,3 +65,45 @@ class ReferenceTests(unittest.TestCase):
         _,counts,issues=annotate("<p><strong>Normal:</strong> Example Pet</p>",self.matcher)
         self.assertEqual(counts,{})
         self.assertEqual([issue["reason"] for issue in issues],["ambiguous"])
+
+    def test_same_name_starred_pairs_prefer_base_in_either_order(self):
+        for base, name in (("TERMINATOR","Terminator"),("BAT_WAND","Spirit Sceptre"),
+                           ("STONE_BLADE","Adaptive Blade"),("AXE_OF_THE_SHREDDED","Halberd of the Shredded")):
+            rows=[{"id":base,"name":name},{"id":"STARRED_"+base,"name":name}]
+            for ordered in (rows,rows[::-1]):
+                with self.subTest(base=base,ordered=ordered):
+                    m=Matcher(ordered)
+                    _,counts,issues=annotate(f'<p>{name} and starred {name}. <a href="/items/STARRED_{base}/">Explicit upgrade</a></p>',m)
+                    self.assertEqual(counts,{base:1,"STARRED_"+base:2})
+                    self.assertEqual(issues,[])
+
+    def test_exact_reviewed_variant_groups_only(self):
+        for name, preferred, other in (("God Potion","GOD_POTION_2","GOD_POTION"),
+            ("Melon","MELON_BLOCK","BUILDER_MELON"),("Cactus","CACTUS","BUILDER_CACTUS"),
+            ("Brown Mushroom","BROWN_MUSHROOM","BUILDER_BROWN_MUSHROOM")):
+            rows=[{"id":other,"name":name},{"id":preferred,"name":name}]
+            m=Matcher(rows)
+            _,counts,issues=annotate(f'<td>{name}</td><p><a href="/items/{other}/">Other variant</a></p>',m)
+            self.assertEqual(counts,{preferred:1,other:1})
+            self.assertEqual(issues,[])
+            m=Matcher(rows+[{"id":"UNKNOWN","name":name}])
+            _,counts,issues=annotate(f'<td>{name}</td>',m)
+            self.assertEqual(counts,{})
+            self.assertEqual(issues[0]["reason"],"ambiguous")
+
+    def test_rift_and_scarf_variants_are_not_globally_guessed(self):
+        rows=[{"id":i,"name":name} for name,ids in (
+            ("Rift Necklace",("RIFT_NECKLACE_INSIDE","RIFT_NECKLACE_OUTSIDE")),
+            ("Anti-Bite Scarf",("ANTI_BITE_SCARF","ANTI_BITE_SCARF_2"))) for i in ids]
+        m=Matcher(rows)
+        _,counts,issues=annotate('<p>Rift Necklace and Anti-Bite Scarf.</p><p>'
+            '<a href="/items/RIFT_NECKLACE_INSIDE/">Inside</a> <a href="/items/RIFT_NECKLACE_OUTSIDE/">Outside</a>'
+            ' <a href="/items/ANTI_BITE_SCARF/">Scarf</a></p>',m)
+        self.assertEqual(counts,{"RIFT_NECKLACE_INSIDE":1,"RIFT_NECKLACE_OUTSIDE":1,"ANTI_BITE_SCARF":1})
+        self.assertEqual(len(issues),2)
+
+    def test_starred_pair_with_third_candidate_stays_ambiguous(self):
+        rows=[{"id":i,"name":"Terminator"} for i in ("TERMINATOR","STARRED_TERMINATOR","OTHER_TERMINATOR")]
+        _,counts,issues=annotate("<p>Terminator</p>",Matcher(rows))
+        self.assertEqual(counts,{})
+        self.assertEqual(issues[0]["reason"],"ambiguous")

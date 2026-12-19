@@ -68,7 +68,7 @@ Reforge stones and enchants have separate requirements; use inexpensive eligible
 
 ### Equipment and hotbar
 
-Adaptive Belt, Bone Necklace for survival or Rift Necklace for damage, Shadow Assassin Cloak after F5, Soulweaver Gloves after F6.
+Adaptive Belt, Bone Necklace for survival or [Rift Necklace](/items/RIFT_NECKLACE_OUTSIDE/) for damage, Shadow Assassin Cloak after F5, Soulweaver Gloves after F6.
 Bring AOTE/AOTV for mobility, an eligible healing wand, Radiant/Mana Flux or better if unlocked, and Zombie/Ornate Zombie Sword (Florid requires Healing Tissue from F5+ for Ironman). Carry Superboom TNT, Spirit Leaps and arrows as applicable. Dungeonbreaker after F3 helps with legitimate secret routes. F7 mobility: Bonzo's Staff, optional Jerry-chine Gun and Wither Cloak Sword after its own unlock; keep Bonzo's Mask for emergency survival.
 
 ## Clearing and score
