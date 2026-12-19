@@ -15,6 +15,8 @@ The script compares the checkout's guide sources with deployed catalog routes, f
 
 To review remaining ambiguous/unmatched labels, use `python3 scripts/audit-wiki.py --base http://192.168.50.16`. Candidate counts include non-items. Review actual guide context before creating aliases.
 
+**Status (2026-12-19):** passed on deployed revision `8033b2b51382d0985a15a0633f651920accfdd8b`: 116/116 pages, 503 referenced items, 2,722 mentions, 12 detail samples, zero candidates and zero errors. Re-run following substantive changes.
+
 ## 2. Visual evidence
 
 On desktop and narrow/mobile viewport, inspect the homepage, all eight skill hubs, both profile variants of a representative progression guide for each skill, a Slayer page and a system page. Check headings, navigation, long tables, readable images, dark/light styling and item hover tooltips. Open a drill recipe, expand Drill Motor and Golden Plate, verify counts and the item detail links; open armor set previews and confirm the depicted set matches the label. Capture a screenshot or URL and a short pass/fail note for each defect. Check dashboard unknown values using a real profile only when the owner explicitly chooses to do so; do not collect private profile details for the audit.
