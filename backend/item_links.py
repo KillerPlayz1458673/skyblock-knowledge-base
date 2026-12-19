@@ -91,6 +91,10 @@ EDITORIAL_LABELS = frozenset(label.casefold() for label in (
     "Hotbar:", "Required:", "Optional:", "Provisional:", "Equipment priority:",
     "Rift-specific hotbar:", "Patch 0.28:", "Weapon order:", "Farm building rule:",
     "Reforges:", "Method:", "Goal:", "Execution:",
+    "Default budget strategy:", "HOTM build ideas (HOTM 7):", "Location choices:",
+    "HOTM build ideas (HOTM 7; enhanced HOTM 9+):", "HOTM build ideas:",
+    "Loop:", "Limitations:", "Default Ironman strategy:",
+    "Consolidated X655 materials", "Next:",
 ))
 COLOR = re.compile(r"§[0-9a-fk-or]", re.I)
 WORDS = re.compile(r"[\w]+(?:['’][\w]+)*", re.UNICODE)

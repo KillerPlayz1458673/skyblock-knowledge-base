@@ -107,3 +107,19 @@ class ReferenceTests(unittest.TestCase):
         _,counts,issues=annotate("<p>Terminator</p>",Matcher(rows))
         self.assertEqual(counts,{})
         self.assertEqual(issues[0]["reason"],"ambiguous")
+
+    def test_final_owner_reported_structural_labels(self):
+        labels = (
+            "Default budget strategy:", "HOTM build ideas (HOTM 7):",
+            "Location choices:", "HOTM build ideas (HOTM 7; enhanced HOTM 9+):",
+            "HOTM build ideas:", "Loop:", "Limitations:", "Default Ironman strategy:",
+            "Consolidated X655 materials", "Next:",
+        )
+        markup = "".join(f"<p><strong>{label}</strong></p>" for label in labels)
+        markup += '<p><strong>Unknown Artifact:</strong> <a href="/items/MISSING_ID/">Missing</a></p>'
+        html, counts, issues = annotate(markup, self.matcher)
+        self.assertEqual(counts, {})
+        self.assertEqual({(i["name"], i["reason"]) for i in issues},
+                         {("Unknown Artifact:", "unmatched label"), ("MISSING_ID", "unknown explicit ID")})
+        for label in labels:
+            self.assertIn(label, html)
