@@ -19,7 +19,7 @@ from fastapi import APIRouter, HTTPException, Response
 from pydantic import BaseModel
 
 router = APIRouter(prefix="/api/profile")
-TTL = 600
+TTL = 3600
 MAX_CACHE = 24
 MAX_NBT = 4 * 1024 * 1024
 MAX_RESPONSE = 32 * 1024 * 1024
@@ -29,6 +29,7 @@ NAME = re.compile(r"[A-Za-z0-9_]{1,16}")
 _cache = OrderedDict()
 _aliases = OrderedDict()
 _museums = OrderedDict()
+_gardens = OrderedDict()
 _lock = threading.Lock()
 _calls = []
 _cooldown = 0
@@ -58,7 +59,7 @@ def fetch(url, key=None):
     if now < _cooldown or len(_calls) >= 12:
         raise HTTPException(429, "Lookup rate limit reached. Try again later.")
     _calls.append(now)
-    headers = {"User-Agent": "SkyBlockAtlas/0.6", "Accept": "application/json"}
+    headers = {"User-Agent": "SkyBlockAtlas/0.7", "Accept": "application/json"}
     if key:
         headers["API-Key"] = key
     try:
@@ -199,14 +200,47 @@ def decode_inventory(blob):
         return {"status":"invalid", "items":[], "unresolved":0}
 
 
+def strings(value):
+    return sorted({v for v in value if isinstance(v, str) and 0 < len(v) <= 120}) if isinstance(value, list) else None
+
+
+def tree_experience(tree, aliases):
+    # Current skill-tree IDs may differ in case and underscore spelling.
+    normalized = {re.sub(r"[^a-z0-9]", "", k.lower()): v for k,v in numeric_map(tree).items()}
+    return next((normalized[k] for k in aliases if k in normalized), None)
+
+
+def summarize_garden(raw):
+    garden = mapping(raw.get("garden"))
+    if not garden:
+        return {"status":"unavailable"}
+    commissions = mapping(garden.get("commission_data"))
+    return {"status":"observed", "xp":number(garden.get("garden_experience")),
+            "plots":strings(garden.get("unlocked_plots_ids")),
+            "visitors_completed":number(commissions.get("total_completed")),
+            "unique_visitors":number(commissions.get("unique_npcs_served")),
+            "visits":numeric_map(commissions.get("visits")),
+            "completed":numeric_map(commissions.get("completed")),
+            "crops":numeric_map(garden.get("resources_collected")),
+            "crop_upgrades":numeric_map(garden.get("crop_upgrade_levels")),
+            "composter_upgrades":numeric_map(mapping(garden.get("composter_data")).get("upgrades")),
+            "garden_upgrades":numeric_map(garden.get("garden_upgrades"))}
+
+
 def summarize(profile, uuid):
     member = mapping(mapping(profile.get("members")).get(uuid))
     player = mapping(member.get("player_data"))
     inventory = mapping(member.get("inventory"))
     compartments = {label:decode_inventory(inventory.get(key)) for label,key in {
         "main":"inv_contents","armor":"inv_armor","equipment":"equipment_contents",
-        "ender_chest":"ender_chest_contents"}.items()}
+        "ender_chest":"ender_chest_contents","wardrobe":"wardrobe_contents","personal_vault":"personal_vault_contents"}.items()}
     compartments["accessories"] = decode_inventory(mapping(inventory.get("bag_contents")).get("talisman_bag"))
+    backpacks = inventory.get("backpack_contents")
+    if isinstance(backpacks,dict):
+        for slot, blob in list(backpacks.items())[:100]:
+            if isinstance(slot,str) and slot.isdigit() and len(slot) <= 3:
+                compartments["backpack_"+slot] = decode_inventory(blob)
+    compartments["rift_main"] = decode_inventory(mapping(mapping(member.get("rift")).get("inventory")).get("inv_contents"))
     sacks = inventory.get("sacks_counts")
     if not isinstance(sacks, dict):
         sacks = member.get("sack_counts")
@@ -224,16 +258,37 @@ def summarize(profile, uuid):
     mining = mapping(member.get("mining_core"))
     powers = mapping(member.get("accessory_bag_storage"))
     trees = mapping(mapping(member.get("skill_tree")).get("experience"))
-    hotm = next((n for k in ("HOTM","MINING","HEART_OF_THE_MOUNTAIN") if (n:=number(trees.get(k))) is not None), number(mining.get("experience")))
+    hotm = tree_experience(trees, ("hotm","mining","heartofthemountain","miningcore"))
+    if hotm is None:
+        hotm = number(mining.get("experience"))
+    hotf = tree_experience(trees, ("hotf","foraging","heartoftheforest"))
+    rift = mapping(member.get("rift"))
+    gallery = mapping(rift.get("gallery")).get("secured_trophies")
+    trophies = None if not isinstance(gallery,list) else sorted({v["type"] for v in gallery if isinstance(v,dict) and isinstance(v.get("type"),str) and len(v["type"]) <= 120})
+    bestiary = mapping(member.get("bestiary")).get("kills")
+    garden = mapping(member.get("garden_player_data"))
+    skill_names = {"combat","farming","fishing","mining","foraging","enchanting","alchemy","carpentry","runecrafting","taming","social","hunting"}
     crafted = player.get("crafted_generators")
     return {
         "id":profile["profile_id"], "name":clean(profile.get("cute_name")) or "Unnamed",
         "mode":clean(profile.get("game_mode")) or "normal", "selected":profile.get("selected") is True,
-        "skills":{k[6:].lower():v for k,v in numeric_map(player.get("experience")).items() if k.startswith("SKILL_")},
+        "skills":{k[6:].lower():v for k,v in numeric_map(player.get("experience")).items() if k.startswith("SKILL_") and k[6:].lower() in skill_names},
         "skyblock_xp":number(mapping(member.get("leveling")).get("experience")),
         "purse":number(mapping(member.get("currencies")).get("coin_purse")),
         "highest_magical_power":number(powers.get("highest_magical_power")), "selected_power":clean(powers.get("selected_power")),
-        "unique_minion_tiers":len(set(x for x in crafted if isinstance(x,str))) if isinstance(crafted,list) else None,
+        "unique_minion_tiers":len(strings(crafted)) if isinstance(crafted,list) else None,
+        "crafted_minions":strings(crafted),
+        "unlocked_powers":strings(powers.get("unlocked_powers")),
+        "bag_upgrades":number(powers.get("bag_upgrades_purchased")),
+        "skill_tree_xp":numeric_map(trees), "hotf_xp":hotf,
+        "bestiary":numeric_map(bestiary) if isinstance(bestiary,dict) else None,
+        "rift":{"trophies":trophies,"enigma_souls":strings(mapping(rift.get("enigma")).get("found_souls")),
+                "killed_eyes":strings(mapping(rift.get("wither_cage")).get("killed_eyes")),
+                "grubber_stacks":number(mapping(rift.get("castle")).get("grubber_stacks"))},
+        "garden_player":{"copper":number(garden.get("copper")), "discovered_crops":strings(garden.get("discovered_greenhouse_crops")),
+                         "analyzed_crops":strings(garden.get("analyzed_greenhouse_crops"))},
+        "coverage":{"backpacks": "observed" if isinstance(backpacks,dict) else "unavailable",
+                    "slayers":"observed" if isinstance(mapping(member.get("slayer")).get("slayer_bosses"),dict) else "unavailable"},
         "slayers":{k:{"xp":number(v.get("xp")), "kills":{a:b for a,b in numeric_map(v).items() if a.startswith("boss_kills_tier_")}} for k,v in slayers.items() if isinstance(v,dict)},
         "catacombs":{"xp":number(cata.get("experience")), "completions":numeric_map(cata.get("tier_completions")), "classes":{k:number(v.get("experience")) for k,v in mapping(dungeons.get("player_classes")).items() if isinstance(v,dict)}},
         "mining":{"hotm_xp":hotm, **{k:number(mining.get(k)) for k in ("powder_mithril_total","powder_gemstone_total","powder_glacite_total")}},
@@ -304,5 +359,32 @@ def museum(body: MuseumLookup, response: Response):
             raise HTTPException(502,"Hypixel could not retrieve museum data.")
         member = mapping(mapping(raw.get("members")).get(uuid))
         items = member.get("items")
-        result = {"status":"observed" if isinstance(items,dict) else "unavailable","fetched_at":datetime.now(timezone.utc).isoformat(),"donations":[k for k in items if isinstance(k,str) and ID.fullmatch(k)] if isinstance(items,dict) else None}
+        result = {"status":"observed" if isinstance(items,dict) else "unavailable","fetched_at":datetime.now(timezone.utc).isoformat(),"donations":[k for k in items if isinstance(k,str) and ID.fullmatch(k)] if isinstance(items,dict) else None,
+                  "value":number(member.get("value")), "appraisal":member.get("appraisal") if isinstance(member.get("appraisal"),bool) else None,
+                  "special_count":len(member["special"]) if isinstance(member.get("special"),list) else None,
+                  "borrowed_count":sum(1 for v in items.values() if isinstance(v,dict) and v.get("borrowing") is True) if isinstance(items,dict) else None}
         return remember(_museums,cache_key,result)
+
+
+@router.post("/garden")
+def garden(body: MuseumLookup, response: Response):
+    response.headers["Cache-Control"] = "no-store"
+    key = configured()
+    if not key:
+        raise HTTPException(503,"Configure HYPIXEL_API_KEY on the server first.")
+    if not UUID.fullmatch(body.uuid) or not UUID.fullmatch(body.profile_id):
+        raise HTTPException(400,"Invalid profile selection.")
+    uuid = body.uuid.replace("-","").lower()
+    with _lock:
+        result = cached(_cache,uuid)
+        if result is None or not any(p["id"] == body.profile_id for p in result["profiles"]):
+            raise HTTPException(409,"Look up this player again before requesting Garden data.")
+        cache_key = (uuid,body.profile_id)
+        existing = cached(_gardens,cache_key)
+        if existing is not None:
+            return existing
+        raw = fetch("https://api.hypixel.net/v2/skyblock/garden?" + urlencode({"profile":body.profile_id}),key)
+        if raw.get("success") is not True:
+            raise HTTPException(502,"Hypixel could not retrieve Garden data.")
+        result = {**summarize_garden(raw),"fetched_at":datetime.now(timezone.utc).isoformat()}
+        return remember(_gardens,cache_key,result)

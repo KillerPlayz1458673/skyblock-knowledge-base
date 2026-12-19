@@ -159,6 +159,11 @@ def lookup(conn,item_id):
     recipes=data.get("recipes")
     if recipes is None:
         recipes=[{"type":"crafting","ingredients":data["ingredients"],"output_quantity":None}] if data.get("ingredients") else []
+    # NEU legacy minion tier crafting is one minion per grid; never infer
+    # a quantity for unrelated or forge recipes.
+    if re.fullmatch(r"[A-Z0-9_]+_GENERATOR_[1-9][0-9]?",item_id):
+        recipes=[{**r,"output_quantity":1,"output_quantity_basis":"single minion tier craft"}
+                 if r.get("type")=="crafting" and r.get("output_quantity") is None else r for r in recipes]
     ids=list({i["id"] for r in recipes for i in r["ingredients"]})
     names=conn.execute("SELECT id,name FROM game_items WHERE id=ANY(%s)",(ids,)).fetchall() if ids else []
     known={r["id"]:r["name"] for r in names}

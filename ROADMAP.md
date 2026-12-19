@@ -130,9 +130,13 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
-| P7-01 | Read-only profile lookup | Implemented; live verification pending | Review current official API access/policies first; opt-in profile selection and clear missing/disabled API fields. Keep secrets server-side and avoid excessive polling. No server-side tracker persistence is authorized by this task. |
-| P7-02 | Personal progression recommendations | Initial checkpoints implemented; advanced milestones pending P5 | Compare available skill, gear and account unlock data against verified P5 milestones. Explain why each suggestion appears and what remains unknown. Manual fallback for unavailable data. |
-| P7-03 | Ironman-aware tracking | Initial mode-aware guides and optional observed inventory implemented; live verification pending | Show profile-specific progress and material goals based on available data or manual inputs; no automatic inventory completeness claim. Browser-local tracker preferences. |
+| P7-01 | Read-only profile lookup | Core lookup verified on Papaya; expanded fields awaiting live verification | Review current official API access/policies first; opt-in profile selection and clear missing/disabled API fields. Keep secrets server-side and avoid excessive polling. No server-side tracker persistence is authorized by this task. |
+| P7-02 | Personal progression recommendations | Skill gates and gear paths implemented; exhaustive optimization pending P5 | Compare available skill, gear and account unlock data against verified P5 milestones. Explain why each suggestion appears and what remains unknown. Manual fallback for unavailable data. |
+| P7-03 | Ironman-aware tracking | Profile mode and inventory data live verified; expanded trackers pending live verification | Show profile-specific progress and material goals based on available data or manual inputs; no automatic inventory completeness claim. Browser-local tracker preferences. |
+| P7-04 | Collection completion | Implemented; live catalog verification pending | Compare reported amounts with current public collection tiers. Unknown values must not be zeroed. |
+| P7-05 | Accessory completion | Implemented; family coverage audit pending | Observed ownership, curated exact-ID upgrade families and searchable official accessory catalog. |
+| P7-06 | Minion tier tracker | Implemented; live catalog verification pending | Match recorded crafts to available IDs and link recorded acquisition recipes; preserve co-op and catalog limitations. |
+| P7-07 | Expanded account systems | Implemented; live verification pending | Backpack, wardrobe, vault, HOTM/HOTF diagnostic fields, Bestiary, Rift, Garden and Museum; no continuous polling. |
 
 ### P8 — Calculators and market tools
 

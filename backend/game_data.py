@@ -261,3 +261,26 @@ def supplement_status():
             count(*) FILTER (WHERE EXISTS (SELECT 1 FROM jsonb_array_elements(coalesce(n.data->'recipes','[]'::jsonb)) r WHERE r->>'type'='forge')) AS records_with_forge_recipes
             FROM neu_items n LEFT JOIN game_items g ON g.id=n.id""").fetchone()
     return {"source":"https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO",**(row or {}),"coverage":coverage}
+
+
+@router.get("/progression-catalog")
+def progression_catalog():
+    """Exact public item IDs, with provenance for minion recipe candidates."""
+    with connect() as conn:
+        snapshot = conn.execute("SELECT fetched_at FROM game_snapshots WHERE resource='items'").fetchone()
+        if not snapshot:
+            raise HTTPException(503,"Item catalog has not been synchronized yet")
+        accessories = conn.execute("SELECT id,name,rarity FROM game_items WHERE category='ACCESSORY' ORDER BY name,id").fetchall()
+        minions = conn.execute("""
+            SELECT id,name,'hypixel' AS source FROM game_items WHERE id ~ '^[A-Z0-9_]+_GENERATOR_[0-9]+$'
+            UNION ALL
+            SELECT n.id,n.data->>'name','neu' AS source FROM neu_items n
+            WHERE n.id ~ '^[A-Z0-9_]+_GENERATOR_[0-9]+$'
+              AND NOT EXISTS (SELECT 1 FROM game_items g WHERE g.id=n.id)
+            ORDER BY id
+        """).fetchall()
+        recipe_ids = conn.execute("SELECT id FROM neu_items WHERE id ~ '^[A-Z0-9_]+_GENERATOR_[0-9]+$' AND jsonb_typeof(data->'recipes')='array' AND data->'recipes' <> '[]'::jsonb").fetchall()
+        gear_names = ["Fig Hew","Figstone Splitter","Helix Chopper","Decent Axe","Canopy Helmet","Canopy Chestplate","Canopy Leggings","Canopy Boots","Fig Helmet","Fig Chestplate","Fig Leggings","Fig Boots","Helix Helmet","Helix Chestplate","Helix Leggings","Helix Boots","Abysmal Lasso","Vinerip Lasso","Entangler Lasso","Everstretch Lasso","Basic Net","Medium Net","Turbo Net","Gigantic Net","Experimentation Table","Brewing Stand"]
+        gear = conn.execute("SELECT id,name FROM game_items WHERE lower(name)=ANY(%s)",([n.lower() for n in gear_names],)).fetchall()
+    recipes = {r["id"] for r in recipe_ids}
+    return {"fetched_at":snapshot["fetched_at"],"accessories":accessories,"minions":[{**r,"recipe_recorded":r["id"] in recipes} for r in minions],"gear":gear}

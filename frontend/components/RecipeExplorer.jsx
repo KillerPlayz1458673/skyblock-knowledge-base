@@ -53,7 +53,7 @@ function RecipeList({recipes,required,ancestors,cache,crafttext}){
   return <section className="recipe-variant" key={j}>
    <h3>{r.type==='forge'?'Forge':'Crafting'}{recipes.length>1?' · '+(j+1):''}</h3>
    <div className="recipe-meta">
-    <span>{r.output_quantity!=null?'Output: '+number(r.output_quantity)+' per batch':'Output quantity not recorded'}</span>
+    <span>{r.output_quantity!=null?'Output: '+number(r.output_quantity)+' per batch':'Output quantity not recorded'}{r.output_quantity_basis?' ('+r.output_quantity_basis+')':''}</span>
     {plan.batches!==null?<span>{number(plan.batches)} {plan.batches===1?'batch':'batches'} · produces {number(plan.produced)}</span>:<span>Ingredient quantities per recorded batch (not scaled)</span>}
     {duration&&<span>Forge time: {duration} per batch</span>}
     {crafttext&&<span>{crafttext}</span>}
