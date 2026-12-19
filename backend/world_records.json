@@ -45,11 +45,13 @@
     },
     "related": [
       "npcs/dulin",
-      "locations/glacite-mineshafts"
+      "locations/glacite-mineshafts",
+      "locations/dwarven-base-camp"
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/dwarven-mines"
   },
   {
     "kind": "locations",
@@ -62,7 +64,18 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Mineshafts",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/glacite-tunnels",
+    "item_sources": [
+      {
+        "item_id": "SUSPICIOUS_SCRAP",
+        "item_name": "Suspicious Scrap",
+        "method": "Mining",
+        "detail": "Eligible ores, Dwarven metals and gemstones: initial base chance 0.5%; chance halves for later scraps.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Suspicious_Scrap",
+        "reviewed": "2026-12-19"
+      }
+    ]
   },
   {
     "kind": "locations",
@@ -93,7 +106,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/crystal-hollows"
   },
   {
     "kind": "locations",
@@ -166,7 +180,9 @@
     },
     "related": [
       "locations/glacite-tunnels",
-      "recipes/secret-railroad-pass"
+      "recipes/secret-railroad-pass",
+      "locations/hanging-court",
+      "locations/dwarven-base-camp"
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
@@ -412,7 +428,9 @@
     "fields": {},
     "related": [
       "locations/dwarven-mines",
-      "locations/crystal-hollows"
+      "locations/crystal-hollows",
+      "locations/royal-palace",
+      "locations/glacite-tunnels"
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Commissions",
@@ -483,7 +501,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -548,7 +567,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -561,7 +581,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -574,10 +595,12 @@
     },
     "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
     "related": [
-      "locations/golemforge"
+      "locations/golemforge",
+      "npcs/golemsmith-gabriel"
     ],
     "aliases": [],
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/golemforge"
   },
   {
     "kind": "locations",
@@ -682,7 +705,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -1364,7 +1388,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/dwarven-mines"
   },
   {
     "kind": "mobs",
@@ -1442,7 +1467,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Farm",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "npcs",
@@ -1664,7 +1690,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Wizard",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "npcs",
@@ -1799,7 +1826,9 @@
     },
     "related": [
       "locations/gold-mine",
-      "locations/deep-caverns"
+      "locations/deep-caverns",
+      "npcs/golemsmith-gabriel",
+      "npcs/smelter-sienna"
     ],
     "aliases": [
       "Old Gold Mine"
@@ -1874,7 +1903,8 @@
         "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
         "reviewed": "2026-12-16"
       }
-    ]
+    ],
+    "parent": "locations/golemforge"
   },
   {
     "kind": "locations",
@@ -1889,7 +1919,8 @@
     ],
     "aliases": [],
     "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "npcs",
@@ -2151,5 +2182,941 @@
         "requirement": "Wolf Slayer VIII"
       }
     ]
+  },
+  {
+    "kind": "locations",
+    "id": "copper-mine",
+    "name": "Copper Mine",
+    "description": "First Golemforge chapter and introduction to the mining island.",
+    "fields": {
+      "Chapter": "I"
+    },
+    "related": [
+      "npcs/golemsmith-gabriel"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/golemforge"
+  },
+  {
+    "kind": "locations",
+    "id": "iron-mine",
+    "name": "Iron Mine",
+    "description": "Second Golemforge mine, reached through chapter progression.",
+    "fields": {
+      "Chapter": "II"
+    },
+    "related": [
+      "npcs/golemsmith-gabriel"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/golemforge"
+  },
+  {
+    "kind": "locations",
+    "id": "lapis-quarry",
+    "name": "Lapis Quarry",
+    "description": "First layer, with Lapis Zombies and the Enchanted Cult.",
+    "fields": {
+      "Chapter": "I"
+    },
+    "related": [
+      "npcs/lift-operator"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/deep-caverns"
+  },
+  {
+    "kind": "locations",
+    "id": "redstone-caverns",
+    "name": "Redstone Caverns",
+    "description": "Second layer; contains the Piglin's Den and Redstone Piglins.",
+    "fields": {
+      "Chapter": "II"
+    },
+    "related": [
+      "npcs/lift-operator"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/deep-caverns"
+  },
+  {
+    "kind": "locations",
+    "id": "slimehill",
+    "name": "Slimehill",
+    "description": "Third layer of the rebuilt Deep Caverns.",
+    "fields": {
+      "Chapter": "III"
+    },
+    "related": [
+      "npcs/lift-operator"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/deep-caverns"
+  },
+  {
+    "kind": "locations",
+    "id": "diamond-reserve",
+    "name": "Diamond Reserve",
+    "description": "Final chapter; completion opens the next mining island.",
+    "fields": {
+      "Chapter": "IV"
+    },
+    "related": [
+      "npcs/lift-operator"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/deep-caverns"
+  },
+  {
+    "kind": "locations",
+    "id": "enchanted-cult",
+    "name": "Enchanted Cult",
+    "description": "Enchanting tutorial and starter supplies at the rear of the Lapis layer.",
+    "fields": {},
+    "related": [
+      "npcs/elder-paige",
+      "npcs/cultist-callum",
+      "shops/cult-enchanting-shop"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/lapis-quarry"
+  },
+  {
+    "kind": "locations",
+    "id": "piglins-den",
+    "name": "Piglin's Den",
+    "description": "Settlement within the redstone layer, with a bank and redstone engineering NPC.",
+    "fields": {},
+    "related": [
+      "npcs/mad-redstone-engineer"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "parent": "locations/redstone-caverns"
+  },
+  {
+    "kind": "npcs",
+    "id": "elder-paige",
+    "name": "Elder Paige",
+    "description": "Introduces enchanting.",
+    "fields": {},
+    "related": [
+      "locations/enchanted-cult"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "cultist-callum",
+    "name": "Cultist Callum",
+    "description": "Runs the enchanting supplies shop.",
+    "fields": {},
+    "related": [
+      "locations/enchanted-cult"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "mad-redstone-engineer",
+    "name": "Mad Redstone Engineer",
+    "description": "NPC relocated from the Hub in patch 0.28.",
+    "fields": {},
+    "related": [
+      "locations/piglins-den"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "redstone-miner",
+    "name": "Redstone Miner",
+    "description": "Introduces crafting a Personal Mining Compactor.",
+    "fields": {},
+    "related": [
+      "locations/redstone-caverns"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "shops",
+    "id": "cult-enchanting-shop",
+    "name": "Cult enchanting shop",
+    "description": "Starter enchanting supplies sold by Cultist Callum.",
+    "fields": {
+      "Lapis Lazuli": "1 coin each",
+      "Experience Bottle": "30 coins each",
+      "Enchantment Table": "256 coins each"
+    },
+    "related": [
+      "npcs/cultist-callum",
+      "locations/enchanted-cult"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "mobs",
+    "id": "lapis-zombie",
+    "name": "Lapis Zombie",
+    "description": "Hostile mob in the Lapis Quarry. Patch 0.28 moved the Lapis armor drop unlock to Lapis collection III.",
+    "fields": {
+      "Armor drop unlock": "Lapis Lazuli III"
+    },
+    "related": [
+      "locations/lapis-quarry"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "mobs",
+    "id": "redstone-piglin",
+    "name": "Redstone Piglin",
+    "description": "Renamed from Redstone Pigman in the Mining Remastered release.",
+    "fields": {},
+    "related": [
+      "locations/redstone-caverns"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "mobs",
+    "id": "sneaky-creeper",
+    "name": "Sneaky Creeper",
+    "description": "Found in hidden caverns behind cracked walls on the four Deep Caverns layers.",
+    "fields": {},
+    "related": [
+      "locations/lapis-quarry",
+      "locations/redstone-caverns",
+      "locations/slimehill",
+      "locations/diamond-reserve"
+    ],
+    "aliases": [],
+    "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "locations",
+    "id": "royal-mines",
+    "name": "Royal Mines",
+    "description": "Mithril and pure ore veins under the Palace Bridge.",
+    "fields": {
+      "Resources": "Mithril, titanium, pure coal, iron, gold, lapis, redstone, emerald and diamond"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Royal_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "cliffside-veins",
+    "name": "Cliffside Veins",
+    "description": "Mining veins along the cliffside.",
+    "fields": {
+      "Resources": "Mithril and titanium"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "ramparts-quarry",
+    "name": "Rampart's Quarry",
+    "description": "Mining area connected to Cliffside Veins, Upper Mines and Far Reserve.",
+    "fields": {
+      "Resources": "Mithril and titanium"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "upper-mines",
+    "name": "Upper Mines",
+    "description": "Connected mining sector above the quarry.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "far-reserve",
+    "name": "Far Reserve",
+    "description": "Junction connecting the quarry, Upper Mines and Goblin Burrows.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "divans-gateway",
+    "name": "Divan's Gateway",
+    "description": "Bridge between Cliffside Veins and the Great Ice Wall.",
+    "fields": {},
+    "related": [
+      "locations/cliffside-veins",
+      "locations/great-ice-wall"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "abandoned-quarry",
+    "name": "Abandoned Quarry",
+    "description": "Fishing and pure quartz mining area.",
+    "fields": {
+      "Resources": "Pure quartz"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "goblin-burrows",
+    "name": "Goblin Burrows",
+    "description": "Area populated by hostile goblins.",
+    "fields": {},
+    "related": [
+      "mobs/goblin"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "royal-palace",
+    "name": "Royal Palace",
+    "description": "The kings introduce mining commissions here.",
+    "fields": {},
+    "related": [
+      "activities/commissions"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "grand-library",
+    "name": "Grand Library",
+    "description": "Home of the Puzzler's daily challenge.",
+    "fields": {},
+    "related": [
+      "npcs/puzzler"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "hanging-court",
+    "name": "Hanging Court",
+    "description": "Dulin first appears here at HOTM VII.",
+    "fields": {},
+    "related": [
+      "npcs/dulin"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "forge",
+    "name": "The Forge",
+    "description": "Timed processing of mining materials and equipment.",
+    "fields": {
+      "Usage unlock": "HOTM II; two initial slots"
+    },
+    "related": [
+      "activities/forging",
+      "recipes/secret-railroad-pass"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Forge",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "forge-basin",
+    "name": "Forge Basin",
+    "description": "Entry area for the Forge.",
+    "fields": {},
+    "related": [
+      "locations/forge"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "mist",
+    "name": "The Mist",
+    "description": "Area inhabited by Ghosts.",
+    "fields": {},
+    "related": [
+      "mobs/ghost"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "dwarven-village",
+    "name": "Dwarven Village",
+    "description": "Settlement passed on the way to the Crystal Hollows entrance.",
+    "fields": {},
+    "related": [
+      "npcs/gwendolyn"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "activities",
+    "id": "forging",
+    "name": "Forging",
+    "description": "Process materials in time-based Forge slots; individual recipes have their own unlocks and durations.",
+    "fields": {
+      "Initial slots": "2 at HOTM II"
+    },
+    "related": [
+      "locations/forge"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Forge",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "puzzler",
+    "name": "Puzzler",
+    "description": "Daily challenge rewarding Mithril Powder.",
+    "fields": {},
+    "related": [
+      "locations/grand-library"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dwarven_Mines",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "mobs",
+    "id": "goblin",
+    "name": "Goblin",
+    "description": "Hostile goblin found in the Dwarven Mines.",
+    "fields": {},
+    "related": [
+      "locations/goblin-burrows"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Goblin_Egg",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "GOBLIN_EGG",
+        "item_name": "Goblin Egg",
+        "method": "Mob drop",
+        "detail": "Level 23 Goblin: base chance 1%.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Goblin_Egg",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "jungle",
+    "name": "Jungle",
+    "description": "Crystal Hollows mining region associated with Amethyst.",
+    "fields": {
+      "Gemstone": "Amethyst",
+      "Other gemstone": "Ruby"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "mithril-deposits",
+    "name": "Mithril Deposits",
+    "description": "Crystal Hollows mining region associated with Jade.",
+    "fields": {
+      "Gemstone": "Jade",
+      "Other gemstone": "Ruby"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows"
+  },
+  {
+    "kind": "locations",
+    "id": "precursor-remnants",
+    "name": "Precursor Remnants",
+    "description": "Crystal Hollows mining region associated with Sapphire.",
+    "fields": {
+      "Gemstone": "Sapphire",
+      "Other gemstone": "Ruby"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows"
+  },
+  {
+    "kind": "locations",
+    "id": "goblin-holdout",
+    "name": "Goblin Holdout",
+    "description": "Crystal Hollows mining region associated with Amber.",
+    "fields": {
+      "Gemstone": "Amber",
+      "Other gemstone": "Ruby"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows"
+  },
+  {
+    "kind": "locations",
+    "id": "magma-fields",
+    "name": "Magma Fields",
+    "description": "Crystal Hollows mining region associated with Topaz.",
+    "fields": {
+      "Gemstone": "Topaz",
+      "Other gemstone": "Ruby"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows"
+  },
+  {
+    "kind": "locations",
+    "id": "jungle-temple",
+    "name": "Jungle Temple",
+    "description": "Use a Jungle Key and clear the parkour.",
+    "fields": {
+      "Crystal": "Amethyst",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [
+      "mobs/key-guardian",
+      "npcs/odawa",
+      "activities/crystal-nucleus-runs"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/jungle"
+  },
+  {
+    "kind": "locations",
+    "id": "mines-of-divan",
+    "name": "Mines of Divan",
+    "description": "Find and return the four scavenged tools using the Metal Detector.",
+    "fields": {
+      "Crystal": "Jade",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [
+      "activities/crystal-nucleus-runs"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mithril-deposits"
+  },
+  {
+    "kind": "locations",
+    "id": "lost-precursor-city",
+    "name": "Lost Precursor City",
+    "description": "Hand in six different Automaton Parts or a Precursor Apparatus.",
+    "fields": {
+      "Crystal": "Sapphire",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [
+      "npcs/professor-robot",
+      "activities/crystal-nucleus-runs"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/precursor-remnants"
+  },
+  {
+    "kind": "locations",
+    "id": "goblin-queens-den",
+    "name": "Goblin Queen's Den",
+    "description": "Trade a Goblin Egg with King Yolkar to enter safely and reach the crystal.",
+    "fields": {
+      "Crystal": "Amber",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [
+      "npcs/king-yolkar",
+      "activities/crystal-nucleus-runs"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/goblin-holdout"
+  },
+  {
+    "kind": "locations",
+    "id": "khazad-dum",
+    "name": "Khazad-dûm",
+    "description": "Defeat Bal to collect the crystal.",
+    "fields": {
+      "Crystal": "Topaz",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [
+      "bosses/bal",
+      "activities/crystal-nucleus-runs"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/magma-fields"
+  },
+  {
+    "kind": "locations",
+    "id": "fairy-grotto",
+    "name": "Fairy Grotto",
+    "description": "A randomly placed structure where Jasper can be mined.",
+    "fields": {
+      "Gemstone": "Jasper",
+      "Coordinates": "Procedurally placed structure"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crystal-hollows"
+  },
+  {
+    "kind": "npcs",
+    "id": "odawa",
+    "name": "Odawa",
+    "description": "Trades Sludge Juice for Jungle Keys.",
+    "fields": {},
+    "related": [
+      "locations/jungle"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Jungle_Key",
+    "reviewed": "2026-12-19",
+    "item_sources": [
+      {
+        "item_id": "JUNGLE_KEY",
+        "item_name": "Jungle Key",
+        "method": "Shop purchase",
+        "detail": "Exchange Sludge Juice for a key.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Jungle_Key",
+        "reviewed": "2026-12-19",
+        "cost": "100 Sludge Juice"
+      }
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "professor-robot",
+    "name": "Professor Robot",
+    "description": "Accepts Automaton Parts or a Precursor Apparatus for access to the Sapphire Crystal.",
+    "fields": {},
+    "related": [
+      "locations/lost-precursor-city"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "king-yolkar",
+    "name": "King Yolkar",
+    "description": "Accepts a Goblin Egg to help the player reach the Amber Crystal.",
+    "fields": {},
+    "related": [
+      "locations/goblin-holdout"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "mobs",
+    "id": "key-guardian",
+    "name": "Key Guardian",
+    "description": "A Jungle miniboss that drops the temple entry key.",
+    "fields": {},
+    "related": [
+      "locations/jungle",
+      "locations/jungle-temple"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Key_Guardian",
+    "reviewed": "2026-12-19",
+    "item_sources": [
+      {
+        "item_id": "JUNGLE_KEY",
+        "item_name": "Jungle Key",
+        "method": "Mob drop",
+        "detail": "One key from a level 120 Key Guardian; base chance 100%.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Jungle_Key",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "sludge",
+    "name": "Sludge",
+    "description": "Hostile mob in the Jungle; source of Sludge Juice.",
+    "fields": {},
+    "related": [
+      "locations/jungle",
+      "npcs/odawa"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Sludge",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "SLUDGE_JUICE",
+        "item_name": "Sludge Juice",
+        "method": "Mob drop",
+        "detail": "Dropped by Sludges; quantities vary by mob level.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Sludge",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "bosses",
+    "id": "bal",
+    "name": "Bal",
+    "description": "Magma Fields boss guarding the Topaz Crystal.",
+    "fields": {},
+    "related": [
+      "locations/khazad-dum"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "activities",
+    "id": "crystal-nucleus-runs",
+    "name": "Crystal Nucleus runs",
+    "description": "Obtain and submit the five regional crystals to the Crystal Nucleus for repeatable rewards.",
+    "fields": {
+      "Crystals": "Amethyst, Jade, Sapphire, Amber, Topaz"
+    },
+    "related": [
+      "locations/crystal-nucleus",
+      "locations/jungle-temple",
+      "locations/mines-of-divan",
+      "locations/lost-precursor-city",
+      "locations/goblin-queens-den",
+      "locations/khazad-dum"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crystal_Hollows",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "dwarven-base-camp",
+    "name": "Dwarven Base Camp",
+    "description": "Railroad destination and access to the tunnels and fossil research.",
+    "fields": {
+      "Access": "HOTM VII; Beyond the Wall quest"
+    },
+    "related": [
+      "npcs/dulin",
+      "locations/glacite-tunnels"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dulin",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-mines"
+  },
+  {
+    "kind": "locations",
+    "id": "fossil-research-center",
+    "name": "Fossil Research Center",
+    "description": "Contains the Fossil Excavator and researchers.",
+    "fields": {
+      "Coordinates": "23, 120, 230"
+    },
+    "related": [
+      "npcs/dr-stone",
+      "activities/fossil-excavation"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fossil_Research_Center",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dwarven-base-camp"
+  },
+  {
+    "kind": "locations",
+    "id": "great-glacite-lake",
+    "name": "Great Glacite Lake",
+    "description": "Lake area inside the Glacite Tunnels.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
+    "reviewed": "2026-12-19",
+    "parent": "locations/glacite-tunnels"
+  },
+  {
+    "kind": "locations",
+    "id": "grandpa-wolfs-cave",
+    "name": "Grandpa Wolf's Cave",
+    "description": "Cave where Grandpa Wolf is found.",
+    "fields": {},
+    "related": [
+      "npcs/grandpa-wolf"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
+    "reviewed": "2026-12-19",
+    "parent": "locations/glacite-tunnels"
+  },
+  {
+    "kind": "npcs",
+    "id": "grandpa-wolf",
+    "name": "Grandpa Wolf",
+    "description": "NPC in the Glacite Tunnels' cave.",
+    "fields": {},
+    "related": [
+      "locations/grandpa-wolfs-cave"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "dr-stone",
+    "name": "Dr. Stone",
+    "description": "Introduces mineshafts, scraps and fossil excavation.",
+    "fields": {},
+    "related": [
+      "locations/fossil-research-center",
+      "activities/fossil-excavation"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fossil_Research_Center",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "activities",
+    "id": "fossil-excavation",
+    "name": "Fossil Excavation",
+    "description": "Use a chisel and a Suspicious Scrap at the Fossil Excavator to uncover rewards.",
+    "fields": {},
+    "related": [
+      "locations/fossil-research-center",
+      "locations/glacite-mineshafts",
+      "npcs/dr-stone"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fossil_Excavator",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "activities",
+    "id": "frozen-corpses",
+    "name": "Frozen Corpses",
+    "description": "Loot interactable frozen remains in mineshafts; requirements depend on corpse type.",
+    "fields": {},
+    "related": [
+      "locations/glacite-mineshafts"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Corpses",
+    "reviewed": "2026-12-19"
   }
 ]

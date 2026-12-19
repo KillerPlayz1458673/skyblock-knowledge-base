@@ -3,8 +3,8 @@ from pathlib import Path
 import unittest
 from types import SimpleNamespace
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"backend"))
-from world_data import load_records, acquisition_for, search_records, expand_recipe
-from item_links import ReferenceIndex
+from world_data import load_records, acquisition_for, search_records, expand_recipe, validate_hierarchy, location_context
+from item_links import ReferenceIndex, Matcher
 
 class WorldTests(unittest.TestCase):
     def setUp(self):
@@ -36,3 +36,28 @@ class WorldTests(unittest.TestCase):
             "/audit/":{"counts":{"X":20},"world_ids":{"mobs/x"},"source":"audits/x.md","path":"/audit/","title":"Audit","profile":"Shared"}}
         self.assertEqual([g["path"] for g in index.related_guides("item","X")],["/b/","/a/"])
         self.assertEqual([g["path"] for g in index.related_guides("world","mobs/x")],["/a/"])
+
+    def test_mining_hierarchy(self):
+        lookup={r["kind"]+"/"+r["id"]:r for r in self.records}
+        context=location_context(self.records,lookup["locations/deep-caverns"])
+        self.assertEqual({r["id"] for r in context["children"]},{"locations/lapis-quarry","locations/redstone-caverns","locations/slimehill","locations/diamond-reserve"})
+        self.assertEqual([r["id"] for r in location_context(self.records,lookup["locations/jungle-temple"])["ancestors"]],["locations/crystal-hollows","locations/jungle"])
+        self.assertIn("fossil-research-center",[r["id"] for r in search_records(self.records,"dwarven base camp fossil","locations")])
+        self.assertEqual(location_context(self.records,lookup["locations/obsidian-sanctuary"])["ancestors"],[])
+    def test_invalid_hierarchy(self):
+        a={"kind":"locations","id":"a","parent":"locations/b"}
+        b={"kind":"locations","id":"b","parent":"locations/a"}
+        with self.assertRaisesRegex(ValueError,"cycle"):
+            validate_hierarchy([a,b])
+        with self.assertRaisesRegex(ValueError,"parent"):
+            validate_hierarchy([a])
+        with self.assertRaisesRegex(ValueError,"parent"):
+            validate_hierarchy([{"kind":"npcs","id":"a","parent":"locations/b"},{"kind":"locations","id":"b"}])
+    def test_mining_acquisitions_and_name_conflicts(self):
+        self.assertEqual({r["world_id"] for r in acquisition_for(self.records,"JUNGLE_KEY")},{"mobs/key-guardian","npcs/odawa"})
+        self.assertEqual(acquisition_for(self.records,"SUSPICIOUS_SCRAP")[0]["world_id"],"locations/glacite-mineshafts")
+        self.assertEqual(acquisition_for(self.records,"GOBLIN_EGG")[0]["world_id"],"mobs/goblin")
+        matcher=Matcher([{"id":"TEST_BAL","name":"Bal"},{"id":"TEST_SLUDGE","name":"Sludge"}],self.records)
+        self.assertEqual([r["id"] for r in matcher.groups["bal"]],["TEST_BAL"])
+        self.assertEqual([r["id"] for r in matcher.groups["sludge"]],["TEST_SLUDGE"])
+        self.assertEqual(matcher.groups["jungle temple"][0]["world"],"locations/jungle-temple")

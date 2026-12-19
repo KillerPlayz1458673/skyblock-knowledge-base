@@ -93,7 +93,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 ### P3 — Interconnected world reference database (current priority)
 
-**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining while retaining P2 verification as a non-blocking maintenance backlog. Current baseline: 114 curated world records, including 40 locations. Extend existing canonical records and routes rather than rebuilding the system.
+**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining while retaining P2 verification as a non-blocking maintenance backlog. First Mining batch: 174 curated world records, including 78 locations (up from 114/40). Hierarchy, typed relationships and selected acquisition routes are implemented; production validation is pending. See [Mining batch notes](docs/P3-MINING.md). Extend existing canonical records and routes rather than rebuilding the system.
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | P3-05 | Enchantments, reforges, gemstones, upgrades | Planned | Structured type/tier, legal targets, prerequisites, effects, stacking rules, acquisition, costs and links where verified. |
 | P3-06 | Pets, accessories, power stones, attributes, equipment | Partial | Add canonical variant/tier handling, abilities/stats/requirements as available, source data and reciprocal progression references. Keep community-only or historical variants labeled. |
 | P3-07 | Activities, events, mayors and game mechanics reference | Partial | Link game activities to locations, NPCs, prerequisites, rewards and relevant guides; record true schedule rules with sources. |
-| P3-08 | Coverage dashboard and data audit | Planned | Show counts by entity kind, verified/partial/missing status, stale review dates, unresolved IDs, missing art and missing links. Identify actionable editorial queues; don't imply 100% coverage from import counts. |
+| P3-08 | Coverage dashboard and data audit | Partial | Show counts by entity kind, verified/partial/missing status, stale review dates, unresolved IDs, missing art and missing links. Identify actionable editorial queues; don't imply 100% coverage from import counts. |
 
 ### P4 — Item acquisition and recipes
 
@@ -199,7 +199,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 ### Immediate next tasks
 
-- **P3-01 (active):** expand the existing location/island reference, beginning with Mining and linked NPCs, activities and drops. Reuse canonical IDs, permalinks and sources; test search, parent/child links and related guides. No unrelated dashboard work is implied.
+- **P3-01–03/07 (active):** Mining first batch implemented; validate the deployed directory with `scripts/validate-p3.py`, then expand remaining Dwarven NPCs, shop inventory and loot routes and other islands. Preserve historical records and existing canonical routes. P3-08 now has a bounded smoke validator; full coverage dashboard remains pending.
 - P2-01–11 maintenance: the 116-route API validator passed; collect remaining visual, item-identity, gameplay and conflicting-source evidence as available without requiring the owner to grind or holding up P3.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.

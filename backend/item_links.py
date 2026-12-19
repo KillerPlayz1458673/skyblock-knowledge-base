@@ -116,6 +116,8 @@ class Matcher:
                 groups[normalized(name)].append(row)
         self.groups = groups
         for r in world:
+            if not r.get("auto_link", True):
+                continue
             # Entity names are distinct from item IDs. Conflicts remain ambiguous.
             row={"id":"world:"+r["kind"]+"/"+r["id"],"name":r["name"],"rarity":None,"world":r["kind"]+"/"+r["id"]}
             for name in dict.fromkeys(normalized(n) for n in [r["name"], *r.get("aliases",[])]):

@@ -22,12 +22,31 @@ export function RelatedGuides({kind,id}){
  if(state.loading||state.error||state.data?.status!=='ready'||!state.data.guides.length)return null;
  return <section><h2>Related guides</h2><ul>{state.data.guides.map(g=><li key={g.path}><a href={g.path}>{g.title}</a>{g.profile&&g.profile!=='Shared'?' · '+g.profile:''}</li>)}</ul></section>;
 }
+function EntityLink({entry}){
+ return <a data-world-id={entry.id} href={'/world/'+entry.id+'/'}>{entry.name}</a>;
+}
+function LocationTrail({record}){
+ if(!record.ancestors?.length)return null;
+ return <nav aria-label="Location hierarchy" className="muted">{record.ancestors.map(a=><span key={a.id}><EntityLink entry={a}/> / </span>)}{record.name}</nav>;
+}
+function RelatedEntries({record}){
+ const children=record.children||[];
+ const excluded=new Set([...(record.ancestors||[]),...children].map(e=>e.id));
+ const groups=new Map();
+ for(const entry of record.related_entries||[]){
+  if(excluded.has(entry.id))continue;
+  const kind=entry.id.split('/')[0];
+  if(!groups.has(kind))groups.set(kind,[]);
+  groups.get(kind).push(entry);
+ }
+ return <>{children.length>0&&<section><h2>Sub-locations</h2><ul>{children.map(e=><li key={e.id}><EntityLink entry={e}/></li>)}</ul></section>}{groups.size>0&&<section><h2>Related entries</h2>{[...groups].sort(([a],[b])=>a.localeCompare(b)).map(([kind,entries])=><div key={kind}><h3>{title(kind)}</h3><ul>{entries.map(e=><li key={e.id}><EntityLink entry={e}/></li>)}</ul></div>)}</section>}</>;
+}
 function Detail({kind,id}){
  const state=useWorld('/api/world/'+kind+'/'+id);
  if(state.loading)return <p>Loading…</p>;
  if(state.error)return <p>{state.error}</p>;
  const r=state.data;
- return <><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{kind==='recipes'&&Array.isArray(r.fields.Ingredients)&&<RecipeCalculator record={r}/>}{r.item_sources?.length>0&&<><h2>Items obtained here</h2><div className="table-wrap"><table className="wikitable"><thead><tr><th>Item</th><th>Method</th><th>Details / requirements</th><th>Cost</th></tr></thead><tbody>{r.item_sources.map((m,j)=><tr key={j}><td>{m.known?<a data-item-id={m.item_id} href={'/items/'+encodeURIComponent(m.item_id)+'/'}>{m.item_name}</a>:m.item_name}</td><td>{m.method}</td><td>{m.detail}{m.requirement&&<div>{m.requirement}</div>} <a href={m.source}>Source</a></td><td>{m.cost||'—'}</td></tr>)}</tbody></table></div></>}{r.related_entries?.length>0&&<><h2>Related entries</h2><ul>{r.related_entries.map(k=><li key={k.id}><a data-world-id={k.id} href={'/world/'+k.id+'/'}>{k.name}</a></li>)}</ul></>}<RelatedGuides kind="world" id={kind+'/'+id}/><h2>Source</h2><p><a href={r.source}>{r.source.startsWith("https://hypixel.net/")?"Hypixel patch notes":"Hypixel SkyBlock Wiki"}</a>{r.patch_source&&<> · <a href={r.patch_source}>Patch update</a></>} · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
+ return <><LocationTrail record={r}/><h1>{r.name}</h1><p>{r.description}</p><Fields record={r}/>{kind==='recipes'&&Array.isArray(r.fields.Ingredients)&&<RecipeCalculator record={r}/>}{r.item_sources?.length>0&&<><h2>Items obtained here</h2><div className="table-wrap"><table className="wikitable"><thead><tr><th>Item</th><th>Method</th><th>Details / requirements</th><th>Cost</th></tr></thead><tbody>{r.item_sources.map((m,j)=><tr key={j}><td>{m.known?<a data-item-id={m.item_id} href={'/items/'+encodeURIComponent(m.item_id)+'/'}>{m.item_name}</a>:m.item_name}</td><td>{m.method}</td><td>{m.detail}{m.requirement&&<div>{m.requirement}</div>} <a href={m.source}>Source</a></td><td>{m.cost||'—'}</td></tr>)}</tbody></table></div></>}<RelatedEntries record={r}/><RelatedGuides kind="world" id={kind+'/'+id}/><h2>Source</h2><p><a href={r.source}>{r.source.startsWith("https://hypixel.net/")?"Hypixel patch notes":"Hypixel SkyBlock Wiki"}</a>{r.patch_source&&<> · <a href={r.patch_source}>Patch update</a></>} · Reviewed {r.reviewed}</p><p className="muted">Curated record; fields not shown have not been verified.</p></>;
 }
 function Directory({kind='',query=''}){
  const [input,setInput]=useState(query),[q,setQ]=useState(query);
@@ -66,3 +85,4 @@ export default function WorldData({path}){
  const [,kind,id]=path.split('/').filter(Boolean);
  return id?<Detail kind={kind} id={id}/>:<Directory key={kind||'all'} kind={kind}/>;
 }
+

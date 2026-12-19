@@ -33,6 +33,7 @@ def load_records():
         for link in r["related"]:
             if tuple(link.split("/")) not in seen:
                 raise ValueError("Invalid related entity "+link)
+    validate_hierarchy(rows)
     return rows
 
 def initialize():
@@ -50,6 +51,37 @@ def initialize():
 def key_for(record):
     return record["kind"]+"/"+record["id"]
 
+def validate_hierarchy(records):
+    lookup={key_for(r):r for r in records}
+    for r in records:
+        key=key_for(r)
+        if "auto_link" in r and not isinstance(r["auto_link"],bool):
+            raise ValueError("Invalid automatic linking flag: "+key)
+        if "parent" in r:
+            if r["kind"]!="locations" or not isinstance(r["parent"],str) or not r["parent"].startswith("locations/") or r["parent"] not in lookup:
+                raise ValueError("Invalid location parent: "+key)
+    for r in records:
+        seen={key_for(r)}
+        parent=r.get("parent")
+        while parent:
+            if parent in seen:
+                raise ValueError("Location hierarchy cycle: "+parent)
+            seen.add(parent)
+            parent=lookup[parent].get("parent")
+
+def location_context(records,record):
+    lookup={key_for(r):r for r in records}
+    def summary(r):
+        return {"id":key_for(r),"name":r["name"]}
+    ancestors=[]
+    parent=record.get("parent")
+    while parent:
+        r=lookup[parent]
+        ancestors.append(summary(r))
+        parent=r.get("parent")
+    children=sorted((summary(r) for r in records if r.get("parent")==key_for(record)),key=lambda r:r["name"].casefold())
+    return {"ancestors":list(reversed(ancestors)),"children":children}
+
 def acquisition_for(records,item_id):
     """Only exact curated internal-ID matches; never infer a drop from prose."""
     return [{**entry,"world_id":key_for(r),"world_name":r["name"]}
@@ -59,6 +91,7 @@ def search_records(records,query="",kind=""):
     terms=re.findall(r"[\w]+",query.casefold())[:12]
     text=" ".join(terms)
     matches=[]
+    lookup={key_for(r):r for r in records}
     for r in records:
         if kind and r["kind"]!=kind:
             continue
@@ -66,6 +99,8 @@ def search_records(records,query="",kind=""):
         norm_names=[" ".join(re.findall(r"[\w]+",n.casefold())) for n in names]
         haystack=" ".join(norm_names+[r["description"].casefold(),r["id"],json.dumps(r["fields"],ensure_ascii=False).casefold(),
             " ".join(e["item_name"]+" "+e["item_id"]+" "+e["detail"] for e in r.get("item_sources",[])).casefold()])
+        if r.get("parent") in lookup:
+            haystack+=" "+lookup[r["parent"]]["name"].casefold()
         if not all(t in haystack for t in terms):
             continue
         score=100*(text in norm_names)+30*any(n.startswith(text) for n in norm_names)+sum(8 for t in terms if any(t in n for n in norm_names)) if text else 0
@@ -96,6 +131,8 @@ def detail(kind:str,entity_id:str):
     lookup={key_for(r):r["name"] for r in records}
     keys=list(dict.fromkeys([*record["related"],*(key_for(r["data"]) for r in refs)]))
     record["related_entries"]=[{"id":k,"name":lookup.get(k,k)} for k in keys]
+    if kind=="locations":
+        record.update(location_context(records,record))
     return record
 
 
