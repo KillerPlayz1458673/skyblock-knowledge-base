@@ -44,4 +44,4 @@ Review date: December 19, 2026. Owner priority: finish P2 validation before P3 d
 
 ## Decision
 
-Retain all P2 workstreams as partial. Finish the live checks and outstanding source conflicts before moving on to P3. Do not substitute hypothetical rates for observed data.
+Owner approved progressing to P3 without requiring unavailable activities at their present progression stage. Phase 2 development is delivered; retain remaining verification as a non-blocking maintenance backlog and do not claim every guide is fully verified. Resolve specific source conflicts and collect visual and empirical evidence opportunistically. Do not substitute hypothetical rates for observed data.

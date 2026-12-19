@@ -1,6 +1,6 @@
 # Phase 2 live validation
 
-P2 remains the active priority until its acceptance evidence is collected. Start with the inexpensive server checks; do not purchase gear, spend Bits or change a profile simply for testing. Unavailable activities may be marked blocked with the actual gate.
+Owner decision (2026-12-19): Phase 2 development is delivered and Phase 3 may proceed; outstanding verification is a maintenance backlog, not a prerequisite for P3. Collect evidence naturally as activities become accessible. Do not purchase gear, spend Bits or change a profile simply for testing. Mark unavailable activities blocked with the actual gate.
 
 ## 1. Server evidence
 

@@ -6,7 +6,7 @@ This file is the project backlog and decision log. The goal is a progression-fir
 
 ## How to use this roadmap
 
-- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-11 have received a second source/math pass; the owner directed Phase 2 validation to take precedence on December 19. Complete P2 acceptance evidence before resuming **P3-01: Location/island reference**. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
+- Resume the highest-priority unfinished workstream below unless the owner explicitly changes priorities. P2-01 through P2-11 received two source/math passes and the deployed automated checks passed. The owner elected to defer exhaustive in-game checks rather than require inaccessible progression. **P3-01: Location/island reference** is now the active development priority; P2 verification remains a maintenance backlog. The corpus-wide structure pass is shipped; no guide is marked fully verified without supporting evidence.
 - Keep stable IDs. Add new tasks here before starting them; record scope changes and deferred work instead of dropping them.
 - Statuses: **Done** = implementation delivered; **Partial** = implemented or written but scope/validation incomplete; **Planned** = not started or not established; **Deferred** = intentionally postponed. **Done** does not imply every game fact or deployment was independently verified.
 - Treat a written guide, imported item record, working calculator and verified game mechanic as separate milestones.
@@ -52,11 +52,11 @@ Status is based on the repository README, code releases and previously reported 
 
 Priority order is deliberate. Finish a coherent vertical slice before adding unrelated tools. Dependencies describe the data or validation needed; not every parent workstream must be fully complete before useful incremental releases.
 
-### P2 — Phase 2 progression-guide optimization (current priority)
+### P2 — Phase 2 progression-guide optimization (development delivered; validation backlog)
 
 **Goal:** Turn the existing guide corpus into actionable, tested, progression-first advice.
 
-**2026-12-19 validation checkpoint:** [Targeted source checks and corrections](audits/phase-2-validation-2026-12-19.md) and the [live validation protocol](docs/P2-LIVE-VALIDATION.md) are available. P2 remains open: owner confirmed the deployed corpus validator passed all 116 routes on revision `eab5197`; all 175 reported item ambiguities replay cleanly against a local exact-ID fixture. Owner-confirmed deployment of `bd565ae` passed 116 routes, 503 unique items, 2,722 mentions, zero errors and ten non-item editorial candidates. Final owner-confirmed revision `8033b2b` passed all 116 routes with zero remaining review candidates and zero errors. Automated reference-index gate complete; initial four-record Forge and artwork metadata checks implemented, including source-conflicted unlocks and variant artwork corrections. Owner-confirmed bounded media validator: four Forge recipes and eight artwork URLs verified, no errors; seven-plate drill total confirmed. Two Forge unlocks remain source-conflicted. Inspect remaining live display and collect gameplay evidence before P3.
+**2026-12-19 validation checkpoint:** [Targeted source checks and corrections](audits/phase-2-validation-2026-12-19.md) and the [live validation protocol](docs/P2-LIVE-VALIDATION.md) are available. P2 verification remains open: owner confirmed the deployed corpus validator passed all 116 routes on revision `eab5197`; all 175 reported item ambiguities replay cleanly against a local exact-ID fixture. Owner-confirmed deployment of `bd565ae` passed 116 routes, 503 unique items, 2,722 mentions, zero errors and ten non-item editorial candidates. Final owner-confirmed revision `8033b2b` passed all 116 routes with zero remaining review candidates and zero errors. Automated reference-index gate complete; initial four-record Forge and artwork metadata checks implemented, including source-conflicted unlocks and variant artwork corrections. Owner-confirmed bounded media validator: four Forge recipes and eight artwork URLs verified, no errors; seven-plate drill total confirmed. Two Forge unlocks remain source-conflicted. Inspect remaining live display and collect gameplay evidence opportunistically, without blocking P3.
 
 **2026-12-17 editorial release:** all 100 in-scope skill, activity, Slayer, system and index pages received uniform front matter, profile-specific action/exit criteria and activity measurement guidance. Both master drafts received a dependency reconciliation, not a full P5 rewrite. The [Phase 2 revision audit](audits/phase-2-revision-2026-12-17.md) records source checks and remaining verification gates; [Guide standard](docs/GUIDE-STANDARD.md) establishes the format. All P2 tasks remain Partial until independent mechanics/rate verification and live checks are evidenced. The [P2-09–11 follow-up](audits/phase-2-combat-systems-2026-12-18.md) records the Combat, system and cross-skill checks. The [P2-01–08 mechanics follow-up](audits/phase-2-mechanics-2026-12-17.md) records the second pass, calculable budgets and explicit unresolved gates.
 
@@ -83,9 +83,17 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 5. Profile-specific: distinguish Standard purchasing options from Ironman acquisition; identify relevant account constraints.
 6. Final validation: links, artwork, item IDs, presentation and navigation checked. Record sources/review date, test evidence and outstanding uncertainties.
 
-### P3 — Interconnected world reference database
+**Owner decision (2026-12-19):** move forward to Phase 3. The delivered guide/source/math work and automated reference validation will not be repeated wholesale. Keep the six-gate definition and the P2 rows' outstanding verification statuses; live gameplay cannot be required at the owner's current progression stage.
 
-**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining and extending alongside P2 whenever possible.
+**Non-blocking P2 maintenance backlog**
+- Confirm the source-conflicted Forge unlock levels and remaining specific mechanics from reliable evidence as available.
+- Collect representative gameplay rates as the owner naturally unlocks relevant activities; distinguish measured results from estimates.
+- Inspect remaining visual/rendering, tooltip, artwork, item-recall and recipe samples; correct reproducible defects.
+- Preserve earlier audit findings and apply targeted fixes when game patches or stronger evidence warrant them.
+
+### P3 — Interconnected world reference database (current priority)
+
+**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining while retaining P2 verification as a non-blocking maintenance backlog. Current baseline: 114 curated world records, including 40 locations. Extend existing canonical records and routes rather than rebuilding the system.
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
@@ -184,13 +192,14 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 | 2026-12-16 | Self-hosted wiki and data integration developed, including NEU supplement, item audit, artwork, expandable recipes and acquisition links. |
 | 2026-12-17 | Owner requested homepage daily tracker and then skipped server-side tracker storage in favor of calculations. v0.5.1 materials calculator and v0.5.2 browser-local upgrade planner shipped. |
 | 2026-12-17 | Owner flagged roadmap drift. Establish this living roadmap and resume the original progression/data objectives before further dashboard expansion. |
+| 2026-12-19 | Owner approved moving on to P3; P2 development is delivered and remaining live/exhaustive checks are retained in a non-blocking maintenance backlog. |
 | 2026-12-19 | Owner directed P2 validation first; corrected minion thresholds and Farming unlock wording, added deployed per-page checks and gameplay evidence protocol. |
 | 2026-12-18 | Completed the additional P2-09–11 source/math and dependency pass; Phase 2 development pass proceeds to P3 while empirical and exhaustive validation remains open. |
 | 2026-12-17 | Owner approved the full Phase 2 revision. All 100 in-scope pages structurally revised, two master drafts reconciled, selected patch/mechanics checked and corpus tests added. Empirical and exhaustive fact verification remains open; no dashboard expansion. |
 
 ### Immediate next tasks
 
-- P2-01–11: finish live appearance and item-identity tests; the 116-route deployed API validator passed on December 19. Obtain targeted gameplay samples and reconcile conflicting tool, perk or recipe records listed in both mechanics follow-up audits. These tasks are not fully closed against the six-gate definition.
-- P3-01 (after P2 validation): the next source/data workstream is the location/island reference, beginning with Mining and linked NPCs, activities and drops. No unrelated dashboard work is implied.
+- **P3-01 (active):** expand the existing location/island reference, beginning with Mining and linked NPCs, activities and drops. Reuse canonical IDs, permalinks and sources; test search, parent/child links and related guides. No unrelated dashboard work is implied.
+- P2-01–11 maintenance: the 116-route API validator passed; collect remaining visual, item-identity, gameplay and conflicting-source evidence as available without requiring the owner to grind or holding up P3.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.
