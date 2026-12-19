@@ -61,3 +61,53 @@ class WorldTests(unittest.TestCase):
         self.assertEqual([r["id"] for r in matcher.groups["bal"]],["TEST_BAL"])
         self.assertEqual([r["id"] for r in matcher.groups["sludge"]],["TEST_SLUDGE"])
         self.assertEqual(matcher.groups["jungle temple"][0]["world"],"locations/jungle-temple")
+
+    def test_expanded_world_hierarchy(self):
+        lookup={r["kind"]+"/"+r["id"]:r for r in self.records}
+        for key,ancestors in {
+            "locations/fusion-house":["locations/galatea","locations/moonglade-marsh","locations/tangleburg"],
+            "locations/desert-temple":["locations/galatea","locations/torrhus-canyon","locations/torrhus-springs","locations/spring-depths"],
+            "locations/arachnes-sanctuary":["locations/spiders-den","locations/arachnes-burrow"],
+            "locations/greenhouse":["locations/garden"],
+            "locations/windmill":["locations/barn"],
+        }.items():
+            self.assertEqual([r["id"] for r in location_context(self.records,lookup[key])["ancestors"]],ancestors)
+        self.assertIn("desert-temple",[r["id"] for r in search_records(self.records,"galatea desert temple","locations")])
+        # Separate instances retain related links rather than pretending to be subzones.
+        for key in ("locations/critter-safari","locations/kuudras-hollow","locations/lotus-atoll"):
+            self.assertEqual(location_context(self.records,lookup[key])["ancestors"],[])
+
+    def test_expanded_acquisition_routes(self):
+        for item_id,world_id in {
+            "COMPOST":"activities/composting",
+            "GREENHOUSE_BLUEPRINT":"npcs/carpenter",
+            "DECENT_AXE":"shops/swampcut-shop",
+            "PELT_BELT":"shops/talbot-shop",
+            "PESTHUNTERS_GLOVES":"shops/pesthunter-shop",
+            "CRITTER_CAPSULE":"npcs/safari-manager",
+            "SOUL_STRING":"bosses/arachne",
+            "DRAGON_SHORTBOW":"mobs/seer",
+            "VOID_SWORD":"npcs/lone-adventurer",
+        }.items():
+            self.assertIn(world_id,{r["world_id"] for r in acquisition_for(self.records,item_id)})
+        self.assertEqual(acquisition_for(self.records,"VOID_SWORD")[0]["cost"],"200,000 Coins")
+
+    def test_curated_guide_links_are_valid_and_independent_of_item_snapshot(self):
+        from catalog import Catalog
+        catalog=Catalog(Path(__file__).resolve().parents[1])
+        for r in self.records:
+            for path in r.get("guide_paths",[]):
+                self.assertIn(path,catalog.by_path)
+        index=ReferenceIndex(catalog,None)
+        index.refresh=lambda:None
+        path="/skills/hunting/activities/critter-safari/"
+        self.assertIn(path,[g["path"] for g in index.related_guides("world","locations/critter-safari")])
+        index.pages[path]={"counts":{},"world_ids":{"locations/critter-safari"},"source":"skills/hunting/activities/critter-safari.md","path":path,"title":"Safari","profile":"Shared"}
+        matches=index.related_guides("world","locations/critter-safari")
+        self.assertEqual(len(matches),1)
+        self.assertEqual(matches[0]["references"],1)
+
+    def test_bad_guide_links_rejected(self):
+        for paths in (["https://example.com/"],["/audits/x/"],["/skills/x/","/skills/x/"],"bad"):
+            with self.assertRaisesRegex(ValueError,"guide paths"):
+                validate_hierarchy([{"kind":"locations","id":"test","guide_paths":paths}])

@@ -360,12 +360,22 @@ class ReferenceIndex:
 
     def related_guides(self,kind,entity_id):
         self.refresh()
-        matches=[]
+        matches={}
         for p in self.pages.values():
             count=p["counts"].get(entity_id,0) if kind=="item" else int(entity_id in p["world_ids"])
             if count and not p["source"].startswith("audits/"):
-                matches.append({"title":p["title"],"path":p["path"],"profile":p["profile"],"references":count})
-        return sorted(matches,key=lambda m:(-m["references"],m["title"].casefold(),m["path"]))
+                matches[p["path"]]={"title":p["title"],"path":p["path"],"profile":p["profile"],"references":count}
+        if kind=="world":
+            # Curated links also work before the live item index is ready, and
+            # are never counted as automatically rendered item/world mentions.
+            from world_data import load_records, key_for
+            record=next((r for r in load_records() if key_for(r)==entity_id),None)
+            for path in (record or {}).get("guide_paths",[]):
+                guide=getattr(self.catalog,"by_path",{}).get(path)
+                if guide and not guide.source.startswith("audits/"):
+                    matches.setdefault(path,{"title":guide.title,"path":path,"profile":guide.profile,"references":0})
+                    matches[path]["curated"]=True
+        return sorted(matches.values(),key=lambda m:(-m.get("curated",False),-m["references"],m["title"].casefold(),m["path"]))
 
     def report(self):
         self.refresh()

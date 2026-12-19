@@ -93,7 +93,12 @@
       "Garden"
     ],
     "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "guide_paths": [
+      "/skills/farming/normal/",
+      "/skills/farming/ironman/",
+      "/skills/farming/activities/crop-farming/"
+    ]
   },
   {
     "kind": "locations",
@@ -135,7 +140,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Mushroom_Desert",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/mushroom-desert"
   },
   {
     "kind": "locations",
@@ -148,7 +154,8 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Combat_Settlement",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "npcs",
@@ -448,7 +455,10 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "guide_paths": [
+      "/skills/farming/activities/visitors/"
+    ]
   },
   {
     "kind": "quests",
@@ -515,7 +525,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/village"
   },
   {
     "kind": "locations",
@@ -528,7 +539,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -539,9 +551,16 @@
       "Island": "Hub Island"
     },
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
-    "related": [],
+    "related": [
+      "bosses/revenant-horror"
+    ],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island",
+    "guide_paths": [
+      "/skills/combat/slayers/zombie/",
+      "/skills/combat/slayers/zombie-ironman/"
+    ]
   },
   {
     "kind": "locations",
@@ -625,11 +644,17 @@
     "id": "spiders-den",
     "name": "Spider's Den",
     "description": "Combat island.",
-    "fields": {},
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "fields": {
+      "Access": "Combat I"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/combat/normal/",
+      "/skills/combat/ironman/"
+    ]
   },
   {
     "kind": "locations",
@@ -639,10 +664,14 @@
     "fields": {
       "Access": "Combat XII"
     },
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/combat/normal/",
+      "/skills/combat/ironman/"
+    ]
   },
   {
     "kind": "locations",
@@ -652,21 +681,36 @@
     "fields": {
       "Access": "Combat XXV"
     },
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
-    "related": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "related": [
+      "bosses/voidgloom-seraph"
+    ],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-end",
+    "guide_paths": [
+      "/skills/combat/slayers/enderman/",
+      "/skills/combat/slayers/enderman-ironman/"
+    ]
   },
   {
     "kind": "locations",
     "id": "crimson-isle",
     "name": "Crimson Isle",
     "description": "Combat island.",
-    "fields": {},
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "fields": {
+      "Access": "Combat XXII"
+    },
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/combat/normal/",
+      "/skills/combat/ironman/",
+      "/skills/combat/slayers/blaze/",
+      "/skills/combat/slayers/blaze-ironman/"
+    ]
   },
   {
     "kind": "locations",
@@ -689,10 +733,16 @@
     "fields": {
       "Access": "Foraging XII"
     },
-    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-19",
+    "parent": "locations/galatea",
+    "guide_paths": [
+      "/skills/foraging/normal/",
+      "/skills/foraging/chapters/",
+      "/skills/hunting/activities/forest-hunting/"
+    ]
   },
   {
     "kind": "locations",
@@ -703,7 +753,9 @@
       "Recommendation": "Combat III"
     },
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
-    "related": [],
+    "related": [
+      "bosses/sven-packmaster"
+    ],
     "aliases": [],
     "reviewed": "2026-12-15",
     "parent": "locations/hub-island"
@@ -721,7 +773,8 @@
     "aliases": [
       "Blacksmith"
     ],
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -734,7 +787,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "locations",
@@ -747,7 +801,8 @@
     "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
     "related": [],
     "aliases": [],
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-15",
+    "parent": "locations/hub-island"
   },
   {
     "kind": "npcs",
@@ -1626,7 +1681,13 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Galatea",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "guide_paths": [
+      "/skills/foraging/normal/",
+      "/skills/foraging/ironman/",
+      "/skills/hunting/normal/",
+      "/skills/hunting/ironman/"
+    ]
   },
   {
     "kind": "locations",
@@ -1642,7 +1703,14 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-19",
+    "parent": "locations/galatea",
+    "guide_paths": [
+      "/skills/foraging/normal/",
+      "/skills/foraging/chapters/",
+      "/skills/foraging/honeyhives/",
+      "/skills/hunting/activities/water-hunting/"
+    ]
   },
   {
     "kind": "locations",
@@ -1653,11 +1721,17 @@
       "Access": "Foraging XII, Hunting XV and Heart of the Forest IV"
     },
     "related": [
-      "locations/torrhus-canyon"
+      "locations/torrhus-canyon",
+      "locations/critter-safari-entrance",
+      "npcs/safari-manager",
+      "activities/safari-captures"
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Critter_Safari",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "guide_paths": [
+      "/skills/hunting/activities/critter-safari/"
+    ]
   },
   {
     "kind": "locations",
@@ -1758,7 +1832,10 @@
     ],
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Odger",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "guide_paths": [
+      "/skills/fishing/activities/trophy-fishing/"
+    ]
   },
   {
     "kind": "events",
@@ -1774,7 +1851,10 @@
       "Farming Contest"
     ],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Jacob%27s_Contest",
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-16",
+    "guide_paths": [
+      "/skills/farming/activities/jacobs-contests/"
+    ]
   },
   {
     "kind": "shops",
@@ -1920,7 +2000,11 @@
     "aliases": [],
     "source": "https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/",
     "reviewed": "2026-12-16",
-    "parent": "locations/hub-island"
+    "parent": "locations/hub-island",
+    "guide_paths": [
+      "/skills/fishing/normal/",
+      "/skills/fishing/ironman/"
+    ]
   },
   {
     "kind": "npcs",
@@ -3118,5 +3202,2475 @@
     "aliases": [],
     "source": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Corpses",
     "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "locations",
+    "id": "barn",
+    "name": "The Barn",
+    "description": "Public farming island for starter crops and livestock.",
+    "fields": {
+      "Access": "Farming I",
+      "Resources": "Wheat, carrots, potatoes, melons, pumpkins and livestock"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/farming/normal/",
+      "/skills/farming/ironman/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "windmill",
+    "name": "Windmill",
+    "description": "Farming supply vendor inside the public Barn.",
+    "fields": {},
+    "related": [
+      "npcs/windmill-operator"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/barn",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "mushroom-desert",
+    "name": "Mushroom Desert",
+    "description": "Second public farming island; desert crops, sand and animals.",
+    "fields": {
+      "Access": "Farming V",
+      "Resources": "Cactus, sugar cane, cocoa beans, mushrooms and sand"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/farming/normal/",
+      "/skills/farming/ironman/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "desert-mountain",
+    "name": "Desert Mountain",
+    "description": "Path toward Jake’s House.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "jakes-house",
+    "name": "Jake's House",
+    "description": "Jake exchanges animals brought to him for access to specialty merchandise.",
+    "fields": {},
+    "related": [
+      "npcs/jake"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "oasis",
+    "name": "Oasis",
+    "description": "Water fishing location with local sheep and rabbits.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "shepherds-keep",
+    "name": "Shepherd's Keep",
+    "description": "Return sheep to the Shepherd for Pelts.",
+    "fields": {},
+    "related": [
+      "npcs/shepherd"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "trappers-den",
+    "name": "Trapper's Den",
+    "description": "Pelts, hunting requests and tier XII farming minion shop.",
+    "fields": {},
+    "related": [
+      "npcs/trevor",
+      "npcs/talbot",
+      "npcs/tony"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "mushroom-gorge",
+    "name": "Mushroom Gorge",
+    "description": "Mushrooms and Mushroom Cows.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "overgrown-mushroom-cave",
+    "name": "Overgrown Mushroom Cave",
+    "description": "Mushroom gathering cave near the gorge.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "glowing-mushroom-cave",
+    "name": "Glowing Mushroom Cave",
+    "description": "Mushroom gathering and route toward the Underground Lab.",
+    "fields": {},
+    "related": [
+      "npcs/moby"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert"
+  },
+  {
+    "kind": "locations",
+    "id": "underground-lab",
+    "name": "Underground Lab",
+    "description": "Location linked to Beth’s Garden quest.",
+    "fields": {},
+    "related": [
+      "npcs/beth"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/mushroom-desert",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "jake",
+    "name": "Jake",
+    "description": "Offers creature-dependent items.",
+    "fields": {},
+    "related": [
+      "locations/jakes-house"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "shepherd",
+    "name": "Shepherd",
+    "description": "Rewards sheep retrieval with Pelts.",
+    "fields": {},
+    "related": [
+      "locations/shepherds-keep"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "trevor",
+    "name": "Trevor",
+    "description": "Assigns animal tracking requests.",
+    "fields": {},
+    "related": [
+      "locations/trappers-den"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "talbot",
+    "name": "Talbot",
+    "description": "Trades Pelts for shop items.",
+    "fields": {},
+    "related": [
+      "locations/trappers-den"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "tony",
+    "name": "Tony",
+    "description": "Sells tier XII farming minions.",
+    "fields": {},
+    "related": [
+      "locations/trappers-den"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "moby",
+    "name": "Moby",
+    "description": "Runs a shop in the Glowing Mushroom Cave.",
+    "fields": {},
+    "related": [
+      "locations/glowing-mushroom-cave"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "garden-barn",
+    "name": "Garden Barn",
+    "description": "Central plot housing the Garden Desk and services.",
+    "fields": {},
+    "related": [
+      "shops/skymart",
+      "activities/composting",
+      "activities/garden-visitors",
+      "npcs/sam"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
+    "reviewed": "2026-12-19",
+    "parent": "locations/garden",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "greenhouse",
+    "name": "Greenhouse",
+    "description": "Special Garden plot unlocked with the blueprint.",
+    "fields": {
+      "Access": "Garden VII; serve Carpenter and give blueprint to Sam"
+    },
+    "related": [
+      "npcs/carpenter",
+      "npcs/sam",
+      "activities/greenhouse-crops"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farming",
+    "reviewed": "2026-12-19",
+    "parent": "locations/garden",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/farming/activities/greenhouse/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "greenhouse-crops",
+    "name": "Greenhouse cultivation",
+    "description": "Cultivate special crops within the Greenhouse.",
+    "fields": {},
+    "related": [
+      "locations/greenhouse"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farming",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/farming/activities/greenhouse/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "composting",
+    "name": "Composting",
+    "description": "Convert organic matter and machine fuel to Compost to unlock plots.",
+    "fields": {
+      "Base time": "10 minutes per Compost",
+      "Base input": "4,000 Organic Matter; 2,000 Fuel"
+    },
+    "related": [
+      "locations/garden-barn"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/farming/activities/composter-and-plots/"
+    ],
+    "item_sources": [
+      {
+        "item_id": "COMPOST",
+        "item_name": "Compost",
+        "method": "Processing",
+        "detail": "Process organic matter using fuel in the Composter.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Compost",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "garden-pests",
+    "name": "Garden Pest farming",
+    "description": "Spawn and capture pests with vacuums; active pests reduce Farming Fortune.",
+    "fields": {
+      "Unlock": "Garden V"
+    },
+    "related": [
+      "locations/garden",
+      "npcs/pesthunter-phillip"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farming",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/farming/activities/pest-farming/"
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "pesthunter-phillip",
+    "name": "Pesthunter Phillip",
+    "description": "Exchanges pests for temporary Farming Fortune and pest-related rewards.",
+    "fields": {},
+    "related": [
+      "locations/garden",
+      "activities/garden-pests"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Farming",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/farming/activities/pest-farming/"
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "carpenter",
+    "name": "Carpenter",
+    "description": "Garden visitor whose first completed request awards the Greenhouse Blueprint.",
+    "fields": {},
+    "related": [
+      "locations/greenhouse",
+      "activities/garden-visitors"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Greenhouse_Blueprint",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "GREENHOUSE_BLUEPRINT",
+        "item_name": "Greenhouse Blueprint",
+        "method": "Visitor reward",
+        "detail": "Serve the Carpenter for the first time on the Garden.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Greenhouse_Blueprint",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "backwater-bayou",
+    "name": "Backwater Bayou",
+    "description": "Fishing island featuring junk, rod customization and local sea creatures.",
+    "fields": {
+      "Access": "Fishing V; Fishing Outpost travel unlock"
+    },
+    "related": [
+      "npcs/captain-baha",
+      "npcs/hattie",
+      "npcs/junker-joel",
+      "npcs/roddy",
+      "npcs/jonesy"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Bayou",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/normal/",
+      "/skills/fishing/ironman/",
+      "/skills/fishing/activities/hotspot-fishing/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "lotus-atoll",
+    "name": "Lotus Atoll",
+    "description": "Fishing island centered on frog research and Lotus collection.",
+    "fields": {
+      "Access": "Fishing X; speak to Researcher Gilbert in Backwater Bayou"
+    },
+    "related": [
+      "npcs/researcher-ribery",
+      "npcs/researcher-betty",
+      "activities/trophy-frogs",
+      "npcs/researcher-gilbert"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Lotus_Atoll",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/trophy-frogs/"
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "hattie",
+    "name": "Hattie",
+    "description": "Introduces Fishing Hotspots.",
+    "fields": {},
+    "related": [
+      "locations/backwater-bayou"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Hotspots",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "junker-joel",
+    "name": "Junker Joel",
+    "description": "Teaches junk fishing and exchanges junk.",
+    "fields": {},
+    "related": [
+      "locations/backwater-bayou"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Bayou",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "roddy",
+    "name": "Roddy",
+    "description": "Installs and removes rod parts.",
+    "fields": {},
+    "related": [
+      "locations/backwater-bayou"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Bayou",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "jonesy",
+    "name": "Jonesy",
+    "description": "Manages Bayou chapter tasks.",
+    "fields": {},
+    "related": [
+      "locations/backwater-bayou"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Backwater_Bayou",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "researcher-ribery",
+    "name": "Researcher Ribery",
+    "description": "Tracks frog catches and exchanges frogs for Lotus.",
+    "fields": {},
+    "related": [
+      "locations/lotus-atoll"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Lotus_Atoll",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "researcher-betty",
+    "name": "Researcher Betty",
+    "description": "Manages Lotus Atoll chapters.",
+    "fields": {},
+    "related": [
+      "locations/lotus-atoll"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Lotus_Atoll",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "activities",
+    "id": "fishing-hotspots",
+    "name": "Fishing Hotspots",
+    "description": "Fish within moving rings for bonuses and special catch pools.",
+    "fields": {
+      "Unlock": "Speak to Hattie",
+      "Duration": "Approximately four minutes per hotspot"
+    },
+    "related": [
+      "npcs/hattie",
+      "locations/backwater-bayou",
+      "locations/lotus-atoll",
+      "locations/torrhus-canyon",
+      "locations/spiders-den",
+      "locations/crimson-isle"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Hotspots",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/hotspot-fishing/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "trophy-frogs",
+    "name": "Trophy Frogs",
+    "description": "Catch species under individual conditions; each has four trophy rarities.",
+    "fields": {
+      "Tiers": "Bronze, Silver, Gold, Diamond"
+    },
+    "related": [
+      "locations/lotus-atoll",
+      "npcs/researcher-ribery"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Trophy_Frogs",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/trophy-frogs/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "jerrys-workshop",
+    "name": "Jerry's Workshop",
+    "description": "Seasonal island with winter fishing locations.",
+    "fields": {
+      "Access": "Late Winter or real-world December"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/winter-fishing/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "jerry-pond",
+    "name": "Jerry Pond",
+    "description": "Water fishing area with winter-specific sea creatures.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "parent": "locations/jerrys-workshop",
+    "guide_paths": [
+      "/skills/fishing/activities/winter-fishing/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "hot-springs",
+    "name": "Hot Springs",
+    "description": "Alternative winter fishing area.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "parent": "locations/jerrys-workshop",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "mountain-lake",
+    "name": "Mountain Lake",
+    "description": "Fishing water near the Hub mountain.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "parent": "locations/hub-island"
+  },
+  {
+    "kind": "activities",
+    "id": "worm-fishing",
+    "name": "Worm Fishing",
+    "description": "Fish for region-specific worms in the Crystal Hollows.",
+    "fields": {
+      "Water worms": "Goblin Holdout",
+      "Flaming Worm": "Precursor Remnants lava"
+    },
+    "related": [
+      "locations/goblin-holdout",
+      "locations/precursor-remnants"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/worm-fishing/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "lava-fishing",
+    "name": "Lava Fishing",
+    "description": "Fish for lava sea creatures and distinct treasure pools.",
+    "fields": {},
+    "related": [
+      "locations/crimson-isle",
+      "locations/magma-fields",
+      "locations/precursor-remnants"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/fishing/activities/lava-fishing/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "birch-park",
+    "name": "Birch Park",
+    "description": "Wood gathering zone in the Park.",
+    "fields": {
+      "Access": "Foraging I",
+      "Resource": "Birch logs"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "spruce-woods",
+    "name": "Spruce Woods",
+    "description": "Wood gathering zone in the Park.",
+    "fields": {
+      "Access": "Foraging II",
+      "Resource": "Spruce logs"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "dark-thicket",
+    "name": "Dark Thicket",
+    "description": "Wood gathering zone in the Park.",
+    "fields": {
+      "Access": "Foraging III",
+      "Resource": "Dark oak logs"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "savanna-woodland",
+    "name": "Savanna Woodland",
+    "description": "Wood gathering zone in the Park.",
+    "fields": {
+      "Access": "Foraging IV",
+      "Resource": "Acacia logs"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "jungle-island",
+    "name": "Jungle Island",
+    "description": "Wood gathering zone in the Park.",
+    "fields": {
+      "Access": "Foraging V",
+      "Resource": "Jungle logs"
+    },
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "viking-longhouse",
+    "name": "Viking Longhouse",
+    "description": "Melancholic Viking’s merchant area.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spruce-woods"
+  },
+  {
+    "kind": "locations",
+    "id": "howling-cave",
+    "name": "Howling Cave",
+    "description": "Wolf combat and Wolf Slayer spawning.",
+    "fields": {},
+    "related": [
+      "bosses/sven-packmaster"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dark-thicket",
+    "guide_paths": [
+      "/skills/combat/slayers/wolf/",
+      "/skills/combat/slayers/wolf-ironman/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "soul-cave",
+    "name": "Soul Cave",
+    "description": "Wolf combat area.",
+    "fields": {},
+    "related": [
+      "bosses/sven-packmaster"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/savanna-woodland"
+  },
+  {
+    "kind": "locations",
+    "id": "spirit-cave",
+    "name": "Spirit Cave",
+    "description": "Wolf combat area.",
+    "fields": {},
+    "related": [
+      "bosses/sven-packmaster"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/jungle-island"
+  },
+  {
+    "kind": "locations",
+    "id": "trials-of-fire",
+    "name": "Trials of Fire",
+    "description": "Campfire Badge challenges.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "melodys-plateau",
+    "name": "Melody's Plateau",
+    "description": "Harp activity with Melody.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Locations",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-park"
+  },
+  {
+    "kind": "locations",
+    "id": "tangleburg",
+    "name": "Tangleburg",
+    "description": "Starting settlement for learning Foraging and Hunting.",
+    "fields": {},
+    "related": [
+      "npcs/david-hunterborough"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "fusion-house",
+    "name": "Fusion House",
+    "description": "Combine shards at the Fusion Machine.",
+    "fields": {},
+    "related": [
+      "npcs/kysha",
+      "activities/shard-fusion"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/tangleburg"
+  },
+  {
+    "kind": "locations",
+    "id": "swampcut-inc",
+    "name": "SwampCut Inc.",
+    "description": "Merchant for early Galatea axes and Canopy Armor.",
+    "fields": {},
+    "related": [
+      "npcs/amaury"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/tangleburg"
+  },
+  {
+    "kind": "locations",
+    "id": "tangleburgs-path",
+    "name": "Tangleburg's Path",
+    "description": "Path toward the island entrance and Hina’s skill-tree introduction.",
+    "fields": {},
+    "related": [
+      "npcs/hina"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "evergreen-plateau",
+    "name": "Evergreen Plateau",
+    "description": "Fig wood and introductory forest hunting.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "south-reaches",
+    "name": "South Reaches",
+    "description": "Fig and Lushlilac gathering with the beacon and Blue Flames trial.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "south-wetlands",
+    "name": "South Wetlands",
+    "description": "Mangrove gathering and access to Tomb Floodway.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "west-reaches",
+    "name": "West Reaches",
+    "description": "Fig and Lushlilac gathering.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "verdant-summit",
+    "name": "Verdant Summit",
+    "description": "Fig and Lushlilac gathering.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "westbound-wetlands",
+    "name": "Westbound Wetlands",
+    "description": "Mangrove gathering along the route to Tranquil Pass.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "murkwater-outpost",
+    "name": "Murkwater Outpost",
+    "description": "Exchange Forest Essence for perks.",
+    "fields": {},
+    "related": [
+      "npcs/rosemary"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "murkwater-loch",
+    "name": "Murkwater Loch",
+    "description": "Mangrove trees.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "north-reaches",
+    "name": "North Reaches",
+    "description": "Fig and Lushlilac gathering area.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "north-wetlands",
+    "name": "North Wetlands",
+    "description": "Mangrove gathering and the Red House.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "red-house",
+    "name": "Red House",
+    "description": "Coral accepts special fish items for progression rewards.",
+    "fields": {},
+    "related": [
+      "npcs/coral"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/north-wetlands",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "ancient-ruins",
+    "name": "Ancient Ruins",
+    "description": "Underwater puzzle entrance to the Forest Temple.",
+    "fields": {},
+    "related": [
+      "locations/forest-temple"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "forest-temple",
+    "name": "Forest Temple",
+    "description": "Offer coins and Enchanted Fig Logs to progress temple benefits.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh",
+    "guide_paths": [
+      "/skills/foraging/temples/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "reefguard-pass",
+    "name": "Reefguard Pass",
+    "description": "Underwater route to the Drowned Reliquary.",
+    "fields": {},
+    "related": [
+      "locations/drowned-reliquary"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "drowned-reliquary",
+    "name": "Drowned Reliquary",
+    "description": "Underwater hunting area.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "squid-cave",
+    "name": "Squid Cave",
+    "description": "Lumisquid habitat and route toward the Dragon’s Lair.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "locations",
+    "id": "dragons-lair",
+    "name": "Dragon's Lair",
+    "description": "Location where Jade Dragon Eggs are sold.",
+    "fields": {},
+    "related": [
+      "npcs/jade-dragon"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "tomb-floodway",
+    "name": "Tomb Floodway",
+    "description": "Water fishing location for Flexbones.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing",
+    "reviewed": "2026-12-19",
+    "parent": "locations/moonglade-marsh"
+  },
+  {
+    "kind": "npcs",
+    "id": "david-hunterborough",
+    "name": "David Hunterborough",
+    "description": "Resident associated with introductory hunting.",
+    "fields": {},
+    "related": [
+      "locations/tangleburg"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "kysha",
+    "name": "Kysha",
+    "description": "Operates the shard fusion area.",
+    "fields": {},
+    "related": [
+      "locations/fusion-house"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "amaury",
+    "name": "Amaury",
+    "description": "Sells early foraging equipment.",
+    "fields": {},
+    "related": [
+      "locations/swampcut-inc"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "hina",
+    "name": "Hina",
+    "description": "Unlocks Heart of the Forest.",
+    "fields": {},
+    "related": [
+      "locations/tangleburgs-path"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "rosemary",
+    "name": "Rosemary",
+    "description": "Forest Essence upgrade merchant.",
+    "fields": {},
+    "related": [
+      "locations/murkwater-outpost"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "coral",
+    "name": "Coral",
+    "description": "Accepts fish donations.",
+    "fields": {},
+    "related": [
+      "locations/red-house"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "jade-dragon",
+    "name": "Jade Dragon",
+    "description": "Sells the Jade Dragon Egg.",
+    "fields": {},
+    "related": [
+      "locations/dragons-lair"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "helia",
+    "name": "Helia",
+    "description": "Introduces Torrhus chapter progression.",
+    "fields": {},
+    "related": [
+      "locations/torrhus-canyon"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Changelog/2026/August_4",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "miria",
+    "name": "Miria",
+    "description": "Hosts Torrhus Starlyn Contests.",
+    "fields": {},
+    "related": [
+      "locations/mirias-hut"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "critter-safari-entrance",
+    "name": "Critter Safari Entrance",
+    "description": "Introduction and portal to the Safari instance.",
+    "fields": {},
+    "related": [
+      "locations/critter-safari",
+      "npcs/safari-manager"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "mirias-hut",
+    "name": "Miria's Hut",
+    "description": "Starlyn Contest host location.",
+    "fields": {},
+    "related": [
+      "npcs/miria",
+      "events/starlyn-contests"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "pangolin-hideaway",
+    "name": "Pangolin Hideaway",
+    "description": "Occasional Pangolin spawns.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "torrhus-heights",
+    "name": "Torrhus Heights",
+    "description": "Helix Tree harvesting and critter hunting.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "spring-path",
+    "name": "Spring Path",
+    "description": "Path leading to the Torrhus Springs.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "torrhus-springs",
+    "name": "Torrhus Springs",
+    "description": "Large spring for fishing and aquatic hunting.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-canyon"
+  },
+  {
+    "kind": "locations",
+    "id": "spring-shallows",
+    "name": "Spring Shallows",
+    "description": "Upper spring with Solars.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-springs"
+  },
+  {
+    "kind": "locations",
+    "id": "spring-depths",
+    "name": "Spring Depths",
+    "description": "Deeper water requiring greater underwater survival stats.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/torrhus-springs"
+  },
+  {
+    "kind": "locations",
+    "id": "ants-cave",
+    "name": "Ant's Cave",
+    "description": "Ant habitat accessed from Spring Depths.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spring-depths"
+  },
+  {
+    "kind": "locations",
+    "id": "hotspot-haven",
+    "name": "Hotspot Haven",
+    "description": "Underwater path to special fishing hotspot.",
+    "fields": {},
+    "related": [
+      "activities/fishing-hotspots"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spring-depths"
+  },
+  {
+    "kind": "locations",
+    "id": "desert-temple",
+    "name": "Desert Temple",
+    "description": "Reached via a color puzzle beyond Spring Depths.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spring-depths",
+    "guide_paths": [
+      "/skills/foraging/temples/"
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "safari-manager",
+    "name": "Safari Manager",
+    "description": "Provides Safari entry supplies based on ticket tier.",
+    "fields": {},
+    "related": [
+      "locations/critter-safari-entrance",
+      "locations/critter-safari"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Critter_Capsule",
+    "reviewed": "2026-12-19",
+    "item_sources": [
+      {
+        "item_id": "CRITTER_CAPSULE",
+        "item_name": "Critter Capsule",
+        "method": "Entry supplies",
+        "detail": "Capsules supplied for the selected Safari experience: 32/40/48/56 before perk bonuses.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Critter_Capsule",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "safari-captures",
+    "name": "Safari Captures",
+    "description": "Catch local critters using capsules rather than ordinary hunting tools.",
+    "fields": {},
+    "related": [
+      "locations/critter-safari",
+      "npcs/safari-manager"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Critter_Safari",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/hunting/activities/critter-safari/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "shard-fusion",
+    "name": "Shard Fusion",
+    "description": "Combine Attribute Shards using the Fusion Machine.",
+    "fields": {},
+    "related": [
+      "locations/fusion-house",
+      "npcs/kysha"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/hunting/activities/shard-fusion/",
+      "/skills/hunting/activities/attribute-progression/"
+    ]
+  },
+  {
+    "kind": "activities",
+    "id": "heart-of-the-forest",
+    "name": "Heart of the Forest",
+    "description": "Foraging and Hunting perk tree introduced by Hina.",
+    "fields": {},
+    "related": [
+      "locations/tangleburgs-path",
+      "npcs/hina"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Marsh",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "guide_paths": [
+      "/skills/foraging/heart-of-the-forest/"
+    ]
+  },
+  {
+    "kind": "events",
+    "id": "starlyn-contests",
+    "name": "Starlyn Contests",
+    "description": "Foraging contests hosted by Miria in Torrhus Canyon.",
+    "fields": {},
+    "related": [
+      "locations/mirias-hut",
+      "npcs/miria"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Torrhus_Canyon",
+    "reviewed": "2026-12-19",
+    "guide_paths": [
+      "/skills/foraging/contests/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "spider-mound",
+    "name": "Spider Mound",
+    "description": "Early spiders.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den"
+  },
+  {
+    "kind": "locations",
+    "id": "gravel-mines",
+    "name": "Gravel Mines",
+    "description": "Gravel gathering.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den"
+  },
+  {
+    "kind": "locations",
+    "id": "michaels-crib",
+    "name": "Michael's Crib",
+    "description": "Introductory mob-type information.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den"
+  },
+  {
+    "kind": "locations",
+    "id": "grandmas-house",
+    "name": "Grandma's House",
+    "description": "Bestiary introduction and Grandma Wolf pet.",
+    "fields": {},
+    "related": [
+      "npcs/bramass-beastslayer"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den"
+  },
+  {
+    "kind": "locations",
+    "id": "archaeologists-camp",
+    "name": "Archaeologist's Camp",
+    "description": "Introduction to collecting island relics.",
+    "fields": {},
+    "related": [
+      "npcs/archaeologist"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den"
+  },
+  {
+    "kind": "locations",
+    "id": "arachnes-burrow",
+    "name": "Arachne's Burrow",
+    "description": "Higher-level spiders for Slayer quests.",
+    "fields": {},
+    "related": [
+      "bosses/tarantula-broodfather"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/spiders-den",
+    "guide_paths": [
+      "/skills/combat/slayers/spider/",
+      "/skills/combat/slayers/spider-ironman/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "arachnes-sanctuary",
+    "name": "Arachne's Sanctuary",
+    "description": "Arena for summoning Arachne.",
+    "fields": {},
+    "related": [
+      "bosses/arachne"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "parent": "locations/arachnes-burrow"
+  },
+  {
+    "kind": "npcs",
+    "id": "bramass-beastslayer",
+    "name": "Bramass Beastslayer",
+    "description": "NPC associated with unlocking Bestiary.",
+    "fields": {},
+    "related": [
+      "locations/grandmas-house"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "archaeologist",
+    "name": "Archaeologist",
+    "description": "Introduces Spider’s Den relics.",
+    "fields": {},
+    "related": [
+      "locations/archaeologists-camp"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Spider%27s_Den",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "bosses",
+    "id": "arachne",
+    "name": "Arachne",
+    "description": "Summoned spider boss with two strength variants.",
+    "fields": {},
+    "related": [
+      "locations/arachnes-sanctuary"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Arachne",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "SOUL_STRING",
+        "item_name": "Soul String",
+        "method": "Boss drop",
+        "detail": "Possible loot from Arachne; amount depends on the encounter.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Soul_String",
+        "reviewed": "2026-12-19"
+      },
+      {
+        "item_id": "ARACHNE_FRAGMENT",
+        "item_name": "Arachne Fragment",
+        "method": "Boss drop",
+        "detail": "Loot from Arachne; distinct from the summoning item Arachne’s Calling.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Arachne_Fragment",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "dragons-nest",
+    "name": "Dragon's Nest",
+    "description": "Zealot hunting and Ender Dragon encounters.",
+    "fields": {},
+    "related": [
+      "mobs/zealot",
+      "mobs/special-zealot",
+      "mobs/seer",
+      "bosses/ender-dragon",
+      "bosses/endstone-protector"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-end",
+    "guide_paths": [
+      "/skills/combat/normal/",
+      "/skills/combat/ironman/"
+    ]
+  },
+  {
+    "kind": "locations",
+    "id": "void-slate",
+    "name": "Void Slate",
+    "description": "Contains the Draconic Altar, dragon essence merchant and hideout portal.",
+    "fields": {},
+    "related": [
+      "npcs/tyzzo",
+      "locations/zealot-bruiser-hideout"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-end"
+  },
+  {
+    "kind": "locations",
+    "id": "zealot-bruiser-hideout",
+    "name": "Zealot Bruiser Hideout",
+    "description": "Higher-level Zealot variant hunting.",
+    "fields": {
+      "Access": "Combat XX"
+    },
+    "related": [
+      "mobs/zealot-bruiser",
+      "mobs/special-zealot"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "parent": "locations/the-end"
+  },
+  {
+    "kind": "npcs",
+    "id": "lone-adventurer",
+    "name": "Lone Adventurer",
+    "description": "Introduces early End combat and equipment quests.",
+    "fields": {},
+    "related": [
+      "locations/the-end"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "item_sources": [
+      {
+        "item_id": "VOID_SWORD",
+        "item_name": "Void Sword",
+        "method": "Shop purchase",
+        "detail": "One-time quest offer after killing five Endermen.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Void_Sword",
+        "reviewed": "2026-12-19",
+        "cost": "200,000 Coins"
+      }
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "pearl-dealer",
+    "name": "Pearl Dealer",
+    "description": "Sells End-related supplies.",
+    "fields": {},
+    "related": [
+      "locations/the-end"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "tyzzo",
+    "name": "Tyzzo",
+    "description": "Dragon essence services.",
+    "fields": {},
+    "related": [
+      "locations/void-slate"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "guber",
+    "name": "Guber",
+    "description": "End Race rewards.",
+    "fields": {},
+    "related": [
+      "locations/the-end"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "gregory",
+    "name": "Gregory",
+    "description": "Sells a bow and arrows while a dragon is alive.",
+    "fields": {},
+    "related": [
+      "locations/dragons-nest"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "mobs",
+    "id": "enderman",
+    "name": "Enderman",
+    "description": "End combat mob found in several levels and used for early gear farming.",
+    "fields": {},
+    "related": [
+      "locations/the-end",
+      "npcs/lone-adventurer"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Enderman",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "ENDER_NECKLACE",
+        "item_name": "Ender Necklace",
+        "method": "Mob drop",
+        "detail": "Level 45 Enderman base chance 0.5%.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Enderman",
+        "reviewed": "2026-12-19",
+        "requirement": "Combat XII to use"
+      }
+    ]
+  },
+  {
+    "kind": "mobs",
+    "id": "seer",
+    "name": "Seer",
+    "description": "Dragon’s Nest mob involved in the Lone Adventurer quest.",
+    "fields": {},
+    "related": [
+      "locations/dragons-nest",
+      "npcs/lone-adventurer"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Dragon_Shortbow",
+    "reviewed": "2026-12-19",
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "DRAGON_SHORTBOW",
+        "item_name": "Dragon Shortbow",
+        "method": "Quest-gated drop",
+        "detail": "After completing the Pearl Dealer questline and the Lone Adventurer’s lost-bow step.",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Dragon_Shortbow",
+        "reviewed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "kind": "bosses",
+    "id": "ender-dragon",
+    "name": "Ender Dragon",
+    "description": "Summoned by placing a total of eight Summoning Eyes at the Ender Altar.",
+    "fields": {},
+    "related": [
+      "locations/dragons-nest"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Summoning_Eye",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "bosses",
+    "id": "endstone-protector",
+    "name": "Endstone Protector",
+    "description": "World boss encounter in the Dragon’s Nest.",
+    "fields": {},
+    "related": [
+      "locations/dragons-nest"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/The_End",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "locations",
+    "id": "stronghold",
+    "name": "Stronghold",
+    "description": "Entry area and first faction contacts.",
+    "fields": {},
+    "related": [
+      "npcs/elle"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "barbarian-outpost",
+    "name": "Barbarian Outpost",
+    "description": "Barbarian mob combat region.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "burning-desert",
+    "name": "Burning Desert",
+    "description": "Red sand, flaming spiders and trophy fishing.",
+    "fields": {},
+    "related": [
+      "activities/trophy-fishing"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "dragontail",
+    "name": "Dragontail",
+    "description": "Barbarian faction settlement.",
+    "fields": {},
+    "related": [
+      "activities/faction-quests"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "chiefs-hut",
+    "name": "Chief's Hut",
+    "description": "Seat of Chief Scorn.",
+    "fields": {},
+    "related": [
+      "npcs/chief-scorn"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dragontail"
+  },
+  {
+    "kind": "locations",
+    "id": "dragontail-blacksmith",
+    "name": "Dragontail Blacksmith",
+    "description": "Essence upgrades and salvaging.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/dragontail"
+  },
+  {
+    "kind": "locations",
+    "id": "mage-outpost",
+    "name": "Mage Outpost",
+    "description": "Fire Mage and Krondor Necromancer encounters.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "mystic-marsh",
+    "name": "Mystic Marsh",
+    "description": "Mycelium and Mushroom Bull combat.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "dojo",
+    "name": "Dojo",
+    "description": "Challenges progressing belt equipment.",
+    "fields": {},
+    "related": [
+      "npcs/master-tao",
+      "activities/dojo-challenges"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "courtyard",
+    "name": "Courtyard",
+    "description": "Mage Outlaw miniboss arena.",
+    "fields": {},
+    "related": [
+      "bosses/mage-outlaw"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "scarleton",
+    "name": "Scarleton",
+    "description": "Mage faction settlement.",
+    "fields": {},
+    "related": [
+      "activities/faction-quests"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "scarleton-blacksmith",
+    "name": "Scarleton Blacksmith",
+    "description": "Essence upgrades and item salvage.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/scarleton"
+  },
+  {
+    "kind": "locations",
+    "id": "magma-chamber",
+    "name": "Magma Chamber",
+    "description": "Magma Boss arena with Flares in surrounding areas.",
+    "fields": {},
+    "related": [
+      "bosses/magma-boss"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "plhlegblast-pool",
+    "name": "Plhlegblast Pool",
+    "description": "Lava fishing for Plhlegblasts.",
+    "fields": {},
+    "related": [
+      "activities/lava-fishing"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "matriarchs-lair",
+    "name": "Matriarch's Lair",
+    "description": "The Matriarch and Heavy Pearl activity.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "odgers-hut",
+    "name": "Odger's Hut",
+    "description": "Trophy Fishing reward and fish exchange location.",
+    "fields": {},
+    "related": [
+      "npcs/odger",
+      "activities/trophy-fishing"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "forgotten-skull",
+    "name": "Forgotten Skull",
+    "description": "Access point associated with Kuudra.",
+    "fields": {},
+    "related": [
+      "locations/kuudras-hollow"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "ruins-of-ashfang",
+    "name": "Ruins of Ashfang",
+    "description": "Area associated with Ashfang.",
+    "fields": {},
+    "related": [
+      "bosses/ashfang"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "blazing-volcano",
+    "name": "Blazing Volcano",
+    "description": "Volcanic area of the Crimson Isle.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "crimson-fields",
+    "name": "Crimson Fields",
+    "description": "Combat region in the Crimson Isle.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "wasteland",
+    "name": "The Wasteland",
+    "description": "Combat region in the Crimson Isle.",
+    "fields": {},
+    "related": [],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle",
+    "auto_link": false
+  },
+  {
+    "kind": "locations",
+    "id": "dukedom",
+    "name": "The Dukedom",
+    "description": "Barbarian Duke X miniboss arena.",
+    "fields": {},
+    "related": [
+      "bosses/barbarian-duke-x"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "auras-lab",
+    "name": "Aura's Lab",
+    "description": "Secret lab containing Aura.",
+    "fields": {},
+    "related": [
+      "npcs/aura"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "parent": "locations/crimson-isle"
+  },
+  {
+    "kind": "locations",
+    "id": "kuudras-hollow",
+    "name": "Kuudra's Hollow",
+    "description": "Instanced boss encounter accessed from the Crimson Isle.",
+    "fields": {},
+    "related": [
+      "locations/forgotten-skull",
+      "bosses/kuudra"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "elle",
+    "name": "Elle",
+    "description": "Guides Crimson Isle quest progression.",
+    "fields": {},
+    "related": [
+      "locations/stronghold"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "npcs",
+    "id": "chief-scorn",
+    "name": "Chief Scorn",
+    "description": "Barbarian faction leader.",
+    "fields": {},
+    "related": [
+      "locations/chiefs-hut"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "master-tao",
+    "name": "Master Tao",
+    "description": "Dojo challenge manager.",
+    "fields": {},
+    "related": [
+      "locations/dojo"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "npcs",
+    "id": "aura",
+    "name": "Aura",
+    "description": "NPC in the secret lab.",
+    "fields": {},
+    "related": [
+      "locations/auras-lab"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "bosses",
+    "id": "mage-outlaw",
+    "name": "Mage Outlaw",
+    "description": "Miniboss in the Courtyard.",
+    "fields": {},
+    "related": [
+      "locations/courtyard"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "bosses",
+    "id": "magma-boss",
+    "name": "Magma Boss",
+    "description": "World boss in the Magma Chamber.",
+    "fields": {},
+    "related": [
+      "locations/magma-chamber"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "bosses",
+    "id": "ashfang",
+    "name": "Ashfang",
+    "description": "Crimson Isle boss.",
+    "fields": {},
+    "related": [
+      "locations/ruins-of-ashfang"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "bosses",
+    "id": "barbarian-duke-x",
+    "name": "Barbarian Duke X",
+    "description": "Miniboss in the Dukedom.",
+    "fields": {},
+    "related": [
+      "locations/dukedom"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "kind": "bosses",
+    "id": "kuudra",
+    "name": "Kuudra",
+    "description": "Instanced Crimson Isle boss.",
+    "fields": {},
+    "related": [
+      "locations/kuudras-hollow"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "activities",
+    "id": "faction-quests",
+    "name": "Faction Quests",
+    "description": "Progress the Mage or Barbarian faction through its quests.",
+    "fields": {},
+    "related": [
+      "locations/scarleton",
+      "locations/dragontail"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "activities",
+    "id": "dojo-challenges",
+    "name": "Dojo Challenges",
+    "description": "Complete challenges with Master Tao to progress belt rewards.",
+    "fields": {},
+    "related": [
+      "locations/dojo",
+      "npcs/master-tao"
+    ],
+    "aliases": [],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Crimson_Isle",
+    "reviewed": "2026-12-19",
+    "auto_link": false
+  },
+  {
+    "kind": "shops",
+    "id": "swampcut-shop",
+    "name": "SwampCut equipment shop",
+    "description": "Starter Galatea axes and equipment sold by Amaury.",
+    "source": "https://hypixelskyblock.minecraft.wiki/w/SwampCut_Inc.",
+    "reviewed": "2026-12-19",
+    "fields": {
+      "Scope": "Selected verified stock; not full inventory"
+    },
+    "related": [
+      "npcs/amaury",
+      "locations/swampcut-inc"
+    ],
+    "aliases": [],
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "SERIOUSLY_DAMAGED_AXE",
+        "item_name": "Seriously Damaged Axe",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Seriously_Damaged_Axe",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from SwampCut equipment shop",
+        "cost": "5,000 Coins"
+      },
+      {
+        "item_id": "DECENT_AXE",
+        "item_name": "Decent Axe",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Decent_Axe",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from SwampCut equipment shop",
+        "cost": "Seriously Damaged Axe + 1,000,000 Coins"
+      }
+    ],
+    "guide_paths": [
+      "/skills/foraging/normal/",
+      "/skills/foraging/ironman/"
+    ]
+  },
+  {
+    "kind": "shops",
+    "id": "talbot-shop",
+    "name": "Talbot's pelt shop",
+    "description": "Pelt-funded farming upgrades.",
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Pelts",
+    "reviewed": "2026-12-19",
+    "fields": {
+      "Scope": "Selected verified stock; not full inventory"
+    },
+    "related": [
+      "npcs/talbot",
+      "locations/trappers-den"
+    ],
+    "aliases": [],
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "PELT_BELT",
+        "item_name": "Pelt Belt",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Pelt_Belt",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Talbot's pelt shop",
+        "cost": "250 Pelts"
+      },
+      {
+        "item_id": "TRAPPER_CREST",
+        "item_name": "Trapper Crest",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Trapper_Crest",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Talbot's pelt shop",
+        "cost": "340 Pelts"
+      }
+    ]
+  },
+  {
+    "kind": "shops",
+    "id": "pesthunter-shop",
+    "name": "Pesthunter Phillip's shop",
+    "description": "Equipment available by trading pests.",
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Set",
+    "reviewed": "2026-12-19",
+    "fields": {
+      "Scope": "Selected verified stock; not full inventory"
+    },
+    "related": [
+      "npcs/pesthunter-phillip",
+      "locations/garden"
+    ],
+    "aliases": [],
+    "auto_link": false,
+    "item_sources": [
+      {
+        "item_id": "PESTHUNTERS_NECKLACE",
+        "item_name": "Pesthunter's Necklace",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Set",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Pesthunter Phillip's shop",
+        "cost": "40 Pests"
+      },
+      {
+        "item_id": "PESTHUNTERS_CLOAK",
+        "item_name": "Pesthunter's Cloak",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Set",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Pesthunter Phillip's shop",
+        "cost": "40 Pests"
+      },
+      {
+        "item_id": "PESTHUNTERS_BELT",
+        "item_name": "Pesthunter's Belt",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Set",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Pesthunter Phillip's shop",
+        "cost": "40 Pests"
+      },
+      {
+        "item_id": "PESTHUNTERS_GLOVES",
+        "item_name": "Pesthunter's Gloves",
+        "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Set",
+        "reviewed": "2026-12-19",
+        "method": "Shop purchase",
+        "detail": "Purchase from Pesthunter Phillip's shop",
+        "cost": "40 Pests"
+      }
+    ],
+    "guide_paths": [
+      "/skills/farming/activities/pest-farming/"
+    ]
+  },
+  {
+    "kind": "npcs",
+    "id": "researcher-gilbert",
+    "name": "Researcher Gilbert",
+    "description": "Unlocks travel to Lotus Atoll at Fishing X.",
+    "fields": {
+      "Unlock": "Fishing X"
+    },
+    "related": [
+      "locations/backwater-bayou",
+      "locations/lotus-atoll"
+    ],
+    "source": "https://hypixelskyblock.minecraft.wiki/w/Lotus_Atoll",
+    "reviewed": "2026-12-19",
+    "aliases": []
   }
 ]

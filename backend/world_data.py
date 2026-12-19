@@ -57,6 +57,10 @@ def validate_hierarchy(records):
         key=key_for(r)
         if "auto_link" in r and not isinstance(r["auto_link"],bool):
             raise ValueError("Invalid automatic linking flag: "+key)
+        if "guide_paths" in r:
+            paths=r["guide_paths"]
+            if not isinstance(paths,list) or any(not isinstance(p,str) or not re.fullmatch(r"/(?:skills|systems|progression)/(?:[a-z0-9-]+/)*",p) for p in paths) or len(paths)!=len(set(paths)):
+                raise ValueError("Invalid guide paths: "+key)
         if "parent" in r:
             if r["kind"]!="locations" or not isinstance(r["parent"],str) or not r["parent"].startswith("locations/") or r["parent"] not in lookup:
                 raise ValueError("Invalid location parent: "+key)
@@ -99,8 +103,13 @@ def search_records(records,query="",kind=""):
         norm_names=[" ".join(re.findall(r"[\w]+",n.casefold())) for n in names]
         haystack=" ".join(norm_names+[r["description"].casefold(),r["id"],json.dumps(r["fields"],ensure_ascii=False).casefold(),
             " ".join(e["item_name"]+" "+e["item_id"]+" "+e["detail"] for e in r.get("item_sources",[])).casefold()])
-        if r.get("parent") in lookup:
-            haystack+=" "+lookup[r["parent"]]["name"].casefold()
+        parent=r.get("parent")
+        visited=set()
+        while parent in lookup and parent not in visited:
+            visited.add(parent)
+            ancestor=lookup[parent]
+            haystack+=" "+ancestor["name"].casefold()
+            parent=ancestor.get("parent")
         if not all(t in haystack for t in terms):
             continue
         score=100*(text in norm_names)+30*any(n.startswith(text) for n in norm_names)+sum(8 for t in terms if any(t in n for n in norm_names)) if text else 0

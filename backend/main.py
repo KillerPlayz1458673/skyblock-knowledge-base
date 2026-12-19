@@ -108,5 +108,5 @@ def related_guides(request: Request, kind: str=Query(...,pattern="^(item|world)$
     if not index:
         return {"status":"waiting","guides":[]}
     guides=index.related_guides(kind,entity_id)
-    return {"status":"ready" if index.revision else "waiting","guides":guides}
+    return {"status":"ready" if index.revision or guides else "waiting","guides":guides}
 

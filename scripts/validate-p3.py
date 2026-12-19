@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only deployed world directory and Mining hierarchy smoke checks."""
+"""Read-only deployed world directory and world hierarchy smoke checks."""
 import argparse
 from collections import Counter
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
-def validate(get, expected):
+def validate(get, expected, all_details=False):
     errors=[]
     records={r["kind"]+"/"+r["id"]:r for r in expected}
     checked=[]
@@ -25,6 +25,10 @@ def validate(get, expected):
     except Exception as exc:
         errors.append("Directory: "+str(exc))
     samples=["locations/golemforge","locations/deep-caverns","locations/jungle-temple","locations/dwarven-mines","locations/dwarven-base-camp","locations/glacite-mineshafts","npcs/odawa","mobs/key-guardian","mobs/goblin"]
+    samples += ["locations/mushroom-desert","locations/garden","locations/greenhouse","activities/composting","npcs/carpenter","shops/pesthunter-shop","shops/talbot-shop","locations/backwater-bayou","locations/lotus-atoll","locations/galatea","locations/fusion-house","locations/desert-temple","locations/critter-safari","npcs/safari-manager","shops/swampcut-shop","locations/arachnes-sanctuary","bosses/arachne","npcs/lone-adventurer","mobs/enderman","mobs/seer","locations/crimson-isle","locations/kuudras-hollow"]
+    samples=[k for k in samples if k in records]
+    if all_details:
+        samples=sorted(records)
     unknown=[]
     for key in samples:
         try:
@@ -48,6 +52,11 @@ def validate(get, expected):
             if {e["item_id"] for e in target.get("item_sources",[])}!={e["item_id"] for e in actual["item_sources"]}:
                 raise ValueError("Acquisition IDs differ")
             unknown.extend(e["item_id"] for e in actual["item_sources"] if not e["known"])
+            if target.get("guide_paths"):
+                payload=get("/api/related-guides?"+urlencode({"kind":"world","entity_id":key}))
+                found={g["path"] for g in payload["guides"]}
+                if not set(target["guide_paths"])<=found:
+                    raise ValueError("Curated guide links missing")
             checked.append(key)
         except Exception as exc:
             errors.append(key+": "+str(exc))
@@ -65,11 +74,12 @@ def validate(get, expected):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base",required=True)
+    parser.add_argument("--all",action="store_true",help="Check every record detail, not only representative samples")
     args=parser.parse_args()
     def get(path):
         with urlopen(args.base.rstrip("/")+path,timeout=20) as response:
             return json.load(response)
     expected=json.loads((Path(__file__).resolve().parents[1]/"backend/world_records.json").read_text())
-    result=validate(get,expected)
+    result=validate(get,expected,args.all)
     print(json.dumps(result,indent=2))
     raise SystemExit(1 if result["status"]=="fail" else 0)

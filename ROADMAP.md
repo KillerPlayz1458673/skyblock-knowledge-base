@@ -93,7 +93,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 ### P3 — Interconnected world reference database (current priority)
 
-**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining while retaining P2 verification as a non-blocking maintenance backlog. First Mining batch: 174 curated world records, including 78 locations (up from 114/40). Hierarchy, typed relationships and selected acquisition routes are implemented; production validation is pending. See [Mining batch notes](docs/P3-MINING.md). Extend existing canonical records and routes rather than rebuilding the system.
+**Dependencies:** public/supplement data and exact IDs already imported. Expand in research-backed batches, starting with Mining while retaining P2 verification as a non-blocking maintenance backlog. Mining and cross-skill batches: 334 curated world records, including 176 locations (up from the original 114/40). Hierarchy, typed relationships, 67 curated guide links and selected acquisition/shop routes are implemented; production validation is pending. See [Mining batch notes](docs/P3-MINING.md) and [cross-skill batch notes](docs/P3-WORLD.md). Extend existing canonical records and routes rather than rebuilding the system.
 
 | ID | Task | Status | Acceptance criteria |
 | --- | --- | --- | --- |
@@ -199,7 +199,7 @@ Priority order is deliberate. Finish a coherent vertical slice before adding unr
 
 ### Immediate next tasks
 
-- **P3-01–03/07 (active):** Mining first batch implemented; validate the deployed directory with `scripts/validate-p3.py`, then expand remaining Dwarven NPCs, shop inventory and loot routes and other islands. Preserve historical records and existing canonical routes. P3-08 now has a bounded smoke validator; full coverage dashboard remains pending.
+- **P3-01–03/07 (active):** Mining and cross-skill world expansion delivered (334 records). Validate on the deployed VM with `scripts/validate-p3.py`; remaining detailed NPCs, shop stock, loot tables, Rift subregions and art are pending. Start P3-04 collection unlock milestones next, then equipment and upgrades. Preserve historical records and canonical routes. P3-08 now has a representative smoke validator with optional exhaustive record detail checks; full coverage dashboard remains pending.
 - P2-01–11 maintenance: the 116-route API validator passed; collect remaining visual, item-identity, gameplay and conflicting-source evidence as available without requiring the owner to grind or holding up P3.
 
 The initial roadmap-only commit did not require deployment. The Phase 2 editorial/content release does require the established installer to import the revised guide snapshot; it does not change the application API version. Run the guide-corpus checks and live post-deployment validation.
